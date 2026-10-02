@@ -122,7 +122,17 @@ export default function SettingsScreen() {
     const result = mode === 'signIn' ? await signIn(email, password) : await signUp(email, password);
     setSubmitting(false);
     if (result.error) {
-      setAuthMessage(mode === 'signIn' ? t('auth.errorSignIn') : t('auth.errorSignUp'));
+      // Distinguer les causes : un serveur injoignable n'est pas un mauvais
+      // mot de passe, et le dire évite de chercher au mauvais endroit.
+      const message =
+        result.error === 'network'
+          ? t('auth.errorNetwork')
+          : result.error === 'weak_password'
+            ? t('auth.errorWeakPassword')
+            : mode === 'signIn'
+              ? t('auth.errorSignIn')
+              : t('auth.errorSignUp');
+      setAuthMessage(message);
       return;
     }
     if (result.needsConfirmation) {

@@ -1,5 +1,9 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import type { User } from '@supabase/supabase-js';
+import {
+  isAuthRetryableFetchError,
+  isAuthWeakPasswordError,
+  type User,
+} from '@supabase/supabase-js';
 import * as Linking from 'expo-linking';
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 
@@ -33,6 +37,22 @@ function toUser(user: User | null | undefined): AuthUser | null {
   return user
     ? { id: user.id, email: user.email ?? '', createdAt: user.created_at ?? null }
     : null;
+}
+
+// Traduit une erreur d'authentification en code stable, pour que l'interface
+// puisse dire ce qui s'est réellement passé.
+//
+// Sans cette distinction, l'écran affichait « Email ou mot de passe incorrect »
+// quel que soit l'échec — y compris quand le serveur était injoignable. Un
+// utilisateur cherchait alors une faute de frappe dans un mot de passe correct.
+function classerErreurAuth(erreur: unknown): string {
+  // Serveur injoignable, DNS en échec, hors-ligne, ou 5xx : rien à voir avec
+  // les identifiants saisis.
+  if (isAuthRetryableFetchError(erreur)) return 'network';
+  // Le mot de passe est bon mais ne satisfait plus la politique du serveur,
+  // durcie depuis la création du compte.
+  if (isAuthWeakPasswordError(erreur)) return 'weak_password';
+  return 'invalid';
 }
 
 export function AuthProvider({ children }: { children: ReactNode }) {
@@ -92,14 +112,14 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       signUp: async (email, password) => {
         if (!supabase) return { error: 'unavailable' };
         const { data, error } = await supabase.auth.signUp({ email: email.trim(), password });
-        if (error) return { error: error.message };
+        if (error) return { error: classerErreurAuth(error) };
         // Sans confirmation email : une session est créée immédiatement.
         return { error: null, needsConfirmation: !data.session };
       },
       signIn: async (email, password) => {
         if (!supabase) return { error: 'unavailable' };
         const { error } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
-        return { error: error ? error.message : null };
+        return { error: error ? classerErreurAuth(error) : null };
       },
       signOut: async () => {
         if (!supabase) return;

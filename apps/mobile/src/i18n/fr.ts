@@ -159,6 +159,10 @@ export const fr = {
   'auth.intro': 'Connecte-toi pour retrouver ta progression sur tous tes appareils.',
   'auth.errorFields': 'Renseigne un email et un mot de passe (6 caractères min.).',
   'auth.errorSignIn': 'Email ou mot de passe incorrect.',
+  'auth.errorNetwork':
+    "Connexion au serveur impossible. Vérifie ta connexion Internet et réessaie dans quelques minutes.",
+  'auth.errorWeakPassword':
+    "Ton mot de passe ne respecte plus nos règles de sécurité. Utilise « Mot de passe oublié ? » pour en choisir un nouveau.",
   'auth.errorSignUp': 'Inscription impossible (email déjà utilisé ou mot de passe trop court ?).',
   'auth.checkEmail': 'Vérifie ton email pour confirmer ton compte, puis connecte-toi.',
   'auth.forgot': 'Mot de passe oublié ?',
