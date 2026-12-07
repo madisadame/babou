@@ -13,19 +13,22 @@
 //   chargé UNE fois pour tout le lot : ne jamais appeler ce script segment par
 //   segment.
 //
-// ARABE — aucun moteur local de l'atelier ne gère l'arabe : Qwen3-TTS de
-//   VOICE-STUDIO ne déclare que 10 langues (chinois, anglais, allemand,
-//   italien, portugais, espagnol, japonais, coréen, français, russe). La voix
-//   « Majed » de macOS est donc utilisée À TITRE PROVISOIRE, pour les essais.
-//   ⚠️ Sa licence ne couvre pas clairement la diffusion publique d'audios
-//   produits avec elle : voir backend/production/LISEZMOI.md § Voix. À trancher
-//   avant toute publication.
+// ARABE — Piper + voix « ar_JO-clartts-medium » (/Volumes/DEV-TRAVAIL/OUTILS/PIPER),
+//   corpus ClArTTS d'arabe CLASSIQUE, CC BY 4.0 : diffusion commerciale
+//   autorisée, **attribution obligatoire** dans les crédits de l'application.
+//   Le moteur Piper est en GPL-3.0, qui porte sur le logiciel et non sur les
+//   sons produits. Ni VOICE-STUDIO ni Qwen3-TTS ne savent lire l'arabe.
+//   BABOU_MOTEUR_AR=majed repasse à la voix macOS (repli d'essai seulement :
+//   licence de diffusion non établie, et prononciation inférieure).
+//   ⚠️ La voix arabe n'est PAS acquittée par le propriétaire : sur l'essai du
+//   07/12/2026 elle a rendu « الأصغر » de façon douteuse, et mineur / majeur
+//   commande la règle. Faire écouter avant toute publication d'audio arabe.
 //
 // Les passages coraniques ne sont JAMAIS synthétisés : un segment marqué
 // « coran: true » dans le manifeste est ignoré et signalé.
 
-import { mkdir, readdir, rename, rm, stat, writeFile } from 'node:fs/promises';
-import { execFile } from 'node:child_process';
+import { mkdir, rm, stat, writeFile } from 'node:fs/promises';
+import { execFile, spawnSync } from 'node:child_process';
 import { promisify } from 'node:util';
 import path from 'node:path';
 import { ATELIER, lireJson, ecrireJson, gras, vert, rouge, jaune } from './commun.mjs';
@@ -45,7 +48,10 @@ const STUDIO = process.env.BABOU_VOICE_STUDIO ?? '/Volumes/DEV-TRAVAIL/OUTILS/VO
 const FFMPEG = process.env.BABOU_FFMPEG ??
   path.join(STUDIO, 'env/lib/python3.12/site-packages/imageio_ffmpeg/binaries/ffmpeg-macos-aarch64-v9.0');
 const VOIX_FR = process.env.BABOU_VOIX_FR ?? 'M01';
-const VOIX_AR = process.env.BABOU_VOIX_AR ?? 'Majed';
+const MOTEUR_AR = process.env.BABOU_MOTEUR_AR ?? 'clartts';
+const VOIX_AR_MACOS = process.env.BABOU_VOIX_AR ?? 'Majed';
+const PIPER = process.env.BABOU_PIPER ?? '/Volumes/DEV-TRAVAIL/OUTILS/PIPER';
+const MODELE_AR = path.join(PIPER, 'voix', 'ar_JO-clartts-medium.onnx');
 
 const DOSSIER = path.join(ATELIER, 'livres', slug);
 const AUDIO = path.join(DOSSIER, 'audio');
@@ -68,6 +74,7 @@ async function versMp3(entree, sortie) {
 }
 
 let produits = 0, sautes = 0, refuses = 0;
+let arabeDelegue = false;
 const anomalies = [];
 
 // ------------------------------------------------------------------ français
@@ -104,10 +111,27 @@ if (FR) {
 }
 
 // --------------------------------------------------------------------- arabe
-if (AR) {
-  const aFaire = segments.filter((s) => (s.arabe ?? '').trim());
-  console.log(gras(`\nArabe — voix ${VOIX_AR} (macOS, PROVISOIRE : licence de diffusion à trancher)`));
-  for (const s of aFaire) {
+// Le manifeste est écrit MAINTENANT : produire-arabe.py le relit, le complète
+// et le réécrit. L'écrire après l'appel effacerait son travail.
+await ecrireJson(fichierManifeste, manifeste);
+
+if (AR && MOTEUR_AR === 'clartts') {
+  // Délégué à Python : la sélection des prises a besoin de Whisper, et Whisper
+  // ne doit être chargé qu'une fois pour tout le lot.
+  arabeDelegue = true;
+  const { status } = spawnSync(
+    path.join(STUDIO, 'env/bin/python'),
+    [path.join(import.meta.dirname, 'produire-arabe.py'), slug, ...(FORCE ? ['--force'] : [])],
+    { stdio: 'inherit' },
+  );
+  if (status !== 0) anomalies.push('production arabe en échec (voir ci-dessus)');
+} else if (AR) {
+  // Repli d'essai : voix macOS, une seule prise, aucune vérification.
+  const manifeste2 = await lireJson(fichierManifeste);
+  const segments2 = (manifeste2.chapitres ?? []).flatMap((c) => c.segments ?? []);
+  console.log(gras(`\nArabe — ${VOIX_AR_MACOS} (macOS — REPLI D'ESSAI, licence de diffusion non établie)`));
+  for (const s of segments2) {
+    if (!(s.arabe ?? '').trim()) continue;
     if (s.coran) {
       refuses++;
       anomalies.push(`${s.id} : passage coranique — AUCUNE synthèse vocale, récitation authentique requise`);
@@ -118,26 +142,25 @@ if (AR) {
     if (!FORCE && (await existe(cible))) { s.audio_arabe = nom; sautes++; continue; }
     const aiff = path.join(TMP, `${s.id}-ar.aiff`);
     try {
-      // Pas de --data-format : « say » refuse d'ouvrir un AIFF avec un format
-      // imposé (« Opening output file failed: fmt? »). L'AIFF par défaut
-      // convient, ffmpeg s'occupe de la conversion.
-      await execF('say', ['-v', VOIX_AR, '-r', '130', '-o', aiff, s.arabe], { maxBuffer: 8 << 20 });
+      await execF('say', ['-v', VOIX_AR_MACOS, '-r', '130', '-o', aiff, s.arabe], { maxBuffer: 8 << 20 });
       await versMp3(aiff, cible);
       await rm(aiff, { force: true });
       s.audio_arabe = nom;
+      s.moteur_audio_arabe = 'majed';
       produits++;
     } catch (e) {
       anomalies.push(`${s.id} : synthèse arabe échouée (${e.message.split('\n')[0]})`);
     }
   }
+  await ecrireJson(fichierManifeste, manifeste2);
 }
 
-// Le manifeste porte désormais les noms de fichiers : l'import saura les trouver.
-await ecrireJson(fichierManifeste, manifeste);
-
 console.log('');
-console.log(`  ${produits} fichier(s) produit(s) · ${sautes} déjà présent(s)` +
+// Sans cette distinction, le résumé annoncerait « 0 fichier produit » alors que
+// produire-arabe.py vient d'en produire : un rapport faux est pire que pas de rapport.
+console.log(`  français : ${produits} fichier(s) produit(s) · ${sautes} déjà présent(s)` +
   (refuses ? ` · ${jaune(refuses + ' refusé(s) (coranique)')}` : ''));
+if (arabeDelegue) console.log('  arabe    : voir le compte rendu ci-dessus');
 for (const a of anomalies) console.log(jaune(`  ⚠ ${a}`));
 console.log(`  dossier : ${AUDIO}`);
 console.log(anomalies.length ? jaune('\n⚠ Terminé avec des réserves.\n') : vert('\n✅ Audios produits.\n'));

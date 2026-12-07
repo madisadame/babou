@@ -114,27 +114,37 @@ modèles restent sur DEV-TRAVAIL, `HF_HOME` les y envoie), mais : fermer les
 applications gourmandes, ne pas lancer un gros lot en même temps qu'un build
 Xcode ou un export Expo, et surveiller `df -h /`.
 
-**Arabe — NON RÉGLÉ, décision du propriétaire attendue.**
-Le studio local ne sait pas lire l'arabe : Qwen3-TTS n'y déclare que dix langues
-(chinois, anglais, allemand, italien, portugais, espagnol, japonais, coréen,
-français, russe), et VoxCPM2 vise le chinois et l'anglais. Faute de mieux,
-`produire-audio.mjs` emploie **`say -v Majed`** de macOS, à titre provisoire,
-pour les essais.
+**Arabe — moteur réglé, voix à faire écouter.** Piper + voix
+`ar_JO-clartts-medium`, dans `/Volumes/DEV-TRAVAIL/OUTILS/PIPER` (installé le
+07/12/2026). Corpus **ClArTTS** d'arabe **classique** lu par un homme, qui garde
+les désinences casuelles complètes — le registre même de Babou.
+**CC BY 4.0 : diffusion commerciale autorisée, attribution OBLIGATOIRE.**
+Le moteur est en GPL-3.0, qui porte sur le logiciel et non sur les sons produits ;
+la chaîne l'appelle comme programme externe, hors du dépôt, et cela doit rester ainsi.
 
-⚠️ La licence du logiciel macOS n'autorise clairement l'usage de ses voix que
-sur matériel Apple. Distribuer dans Babou des fichiers produits avec Majed n'est
-pas un usage établi comme permis. **Ne publier aucun audio arabe de Majed sans
-avoir tranché ce point.** Les pistes, dans l'ordre de préférence :
+Pourquoi ni VOICE-STUDIO ni macOS : Qwen3-TTS ne déclare que dix langues, l'arabe
+n'en fait pas partie, et VoxCPM2 vise le chinois et l'anglais. `say -v Majed` reste
+accessible par `BABOU_MOTEUR_AR=majed`, **en repli d'essai seulement** : sa licence
+de diffusion n'est pas établie et il prononce moins bien.
 
-1. **Un récitant humain** (le propriétaire ou un lecteur de Mayotte). Pour un
-   texte religieux, c'est la seule option qui garantisse la prononciation, les
-   lettres emphatiques, les prolongations et les pauses. Les fichiers déposés
-   dans `livres/<slug>/audio/` sous le nom `<segment>-ar.mp3` sont pris en
-   charge par la chaîne sans rien changer.
-2. **Un moteur libre installé exprès** : Piper (MIT) a une voix arabe
-   `ar_JO-kareem` (environ 75 Mo). À installer sur DEV-TRAVAIL, après
-   vérification de la licence du jeu de données de la voix.
-3. **Majed**, seulement après avis sur la licence.
+Vitesse : environ 1,2 s par segment. Un chapitre de cinquante segments se produit
+en une minute, contre une à deux heures pour le français.
+
+⚠️ **La voix n'est pas acquittée.** À l'essai du 07/12/2026, trois phrases
+transcrites par Whisper et comparées mot à mot : ClArTTS 92 % de moyenne contre
+83 % pour Majed, et ClArTTS réussit la phrase que Majed écorchait. Mais sur un
+segment, « الْأَصْغَرَ » (al-asghar, *mineur*) a été entendu « الأسهار ». La
+distinction mineur / majeur commande la règle : s'y tromper change le fiqh. La
+voix prononce peut-être mal, ou Whisper entend mal — **seule une oreille
+arabophone peut trancher, et c'est au propriétaire de le faire** avant qu'un
+audio arabe ne soit publié. Chiffres : `echantillons/comparaison-voix-arabes.json`.
+Licences détaillées : `/Volumes/DEV-TRAVAIL/OUTILS/PIPER/LICENCES.md`.
+
+**Attribution à ajouter avant publication** d'un audio arabe, dans les crédits
+de l'application :
+
+> Voix arabe de synthèse produite avec Piper (GPL-3.0) à partir du corpus
+> ClArTTS (clartts.com), sous licence CC BY 4.0.
 
 **Le Coran ne se synthétise pas.** Un segment marqué `coran: true` est refusé
 par `produire-audio.mjs`. Il faut une récitation authentique dont les droits

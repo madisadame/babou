@@ -55,6 +55,18 @@ if (PUBLIER) {
     console.error(rouge('\n✖ Publication refusée : droits.diffusion_autorisee n’est pas vrai dans le manifeste.\n'));
     process.exit(1);
   }
+  // Un audio arabe dont la meilleure prise reste douteuse ne part pas en
+  // production : la voix est de synthèse et le texte est religieux.
+  const aReecouter = chapitres.flatMap((c) => c.segments ?? [])
+    .filter((s) => s.statut_audio_arabe === 'a_reecouter');
+  if (aReecouter.length) {
+    console.error(rouge(`\n✖ Publication refusée : ${aReecouter.length} audio(s) arabe(s) à réécouter.`));
+    for (const s of aReecouter.slice(0, 5)) {
+      console.error(`   ${s.id} — correspondance ${Math.round((s.score_audio_arabe ?? 0) * 100)} %`);
+    }
+    console.error('   Réécoutez-les, puis retirez « statut_audio_arabe » du manifeste.\n');
+    process.exit(1);
+  }
 }
 const publie = PUBLIER;
 

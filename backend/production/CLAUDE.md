@@ -89,9 +89,12 @@ Deux fichiers par segment : un pour le texte arabe, un pour la traduction
 française, correspondant exactement à leur texte.
 
 - **Français** : voix `M01` de VOICE-STUDIO (VoxCPM2, Apache-2.0, local).
-- **Arabe** : aucun moteur local ne le gère. `say -v Majed` sert **aux essais
-  seulement**, sa licence ne couvrant pas clairement la diffusion. Le choix
-  définitif appartient au propriétaire (voir `LISEZMOI.md § Voix`).
+- **Arabe** : voix `ar_JO-clartts-medium` via Piper (`OUTILS/PIPER`), corpus
+  ClArTTS d'arabe classique, **CC BY 4.0 — attribution obligatoire dans les
+  crédits de l'application** avant toute publication d'audio arabe. La voix
+  **n'est pas encore acquittée** par le propriétaire : la faire écouter, un doute
+  subsistant sur « الأصغر » (voir `LISEZMOI.md § Voix`). `BABOU_MOTEUR_AR=majed`
+  revient à la voix macOS, essais seulement.
 - **Une voix arabe permanente et une voix française permanente**, pour la
   cohérence de Babou. Échantillons avant de figer.
 - **Aucun passage coranique n'est synthétisé** : `coran: true` le refuse. Il
