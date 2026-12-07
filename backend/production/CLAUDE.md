@@ -88,16 +88,21 @@ va dans `chapters.description`).
 Deux fichiers par segment : un pour le texte arabe, un pour la traduction
 française, correspondant exactement à leur texte.
 
-- **Français** : voix `M01` de VOICE-STUDIO (VoxCPM2, Apache-2.0, local).
+- **Français** : voix `M01` de VOICE-STUDIO (VoxCPM2, Apache-2.0, local),
+  **acquittée par le propriétaire le 07/12/2026** — voix permanente, ne pas
+  en changer sans son accord.
 - **Arabe** : voix `ar_JO-clartts-medium` via Piper (`OUTILS/PIPER`), corpus
   ClArTTS d'arabe classique, **CC BY 4.0 — attribution obligatoire**, portée
-  depuis le 07/12/2026 dans Réglages → À propos ; ne pas la retirer. La voix
-  **n'est pas encore acquittée** par le propriétaire : la faire écouter. Le
-  moteur s'effondre environ une prise sur cinq, d'où la sélection des prises
-  par Whisper (voir `LISEZMOI.md § Voix`). `BABOU_MOTEUR_AR=majed` revient à la
-  voix macOS, essais seulement.
+  depuis le 07/12/2026 dans Réglages → À propos ; ne pas la retirer.
+  **Acquittée par le propriétaire le 07/12/2026** — voix permanente, ne pas en
+  changer sans son accord. Le moteur s'effondre environ une prise sur cinq,
+  d'où la sélection des prises par Whisper (voir `LISEZMOI.md § Voix`), qu'il
+  ne faut pas supprimer. `BABOU_MOTEUR_AR=majed` revient à la voix macOS,
+  essais seulement.
 - **Une voix arabe permanente et une voix française permanente**, pour la
-  cohérence de Babou. Échantillons avant de figer.
+  cohérence de Babou. Les deux sont fixées depuis le 07/12/2026 : `M01` pour le
+  français, `ar_JO-clartts-medium` pour l'arabe. En changer exige l'accord du
+  propriétaire et de nouveaux échantillons.
 - **Aucun passage coranique n'est synthétisé** : `coran: true` le refuse. Il
   faut une récitation authentique aux droits vérifiés, ou une validation
   explicite.

@@ -98,8 +98,9 @@ read -rs SUPABASE_SERVICE_ROLE_KEY && export SUPABASE_SERVICE_ROLE_KEY
 
 ## Voix
 
-**Français — réglé.** VOICE-STUDIO, voix `M01` (variante V-M2 « narrateur
-documentaire »), moteur VoxCPM2 en MLX. Apache-2.0, usage commercial autorisé,
+**Français — réglé et acquitté par le propriétaire le 07/12/2026.** C'est la
+voix française permanente de Babou. VOICE-STUDIO, voix `M01` (variante V-M2
+« narrateur documentaire »), moteur VoxCPM2 en MLX. Apache-2.0, usage commercial autorisé,
 voix originale créée à partir d'une description écrite — ni une personne réelle,
 ni une voix commerciale. Local, hors ligne, gratuit.
 Coût machine : 60 à 90 s de chargement du modèle, puis 5 à 15 s de calcul par
@@ -114,7 +115,8 @@ modèles restent sur DEV-TRAVAIL, `HF_HOME` les y envoie), mais : fermer les
 applications gourmandes, ne pas lancer un gros lot en même temps qu'un build
 Xcode ou un export Expo, et surveiller `df -h /`.
 
-**Arabe — moteur réglé, voix à faire écouter.** Piper + voix
+**Arabe — réglé et acquitté par le propriétaire le 07/12/2026.** C'est la
+voix arabe permanente de Babou. Piper + voix
 `ar_JO-clartts-medium`, dans `/Volumes/DEV-TRAVAIL/OUTILS/PIPER` (installé le
 07/12/2026). Corpus **ClArTTS** d'arabe **classique** lu par un homme, qui garde
 les désinences casuelles complètes — le registre même de Babou.
@@ -130,15 +132,20 @@ de diffusion n'est pas établie et il prononce moins bien.
 Vitesse : environ 1,2 s par segment. Un chapitre de cinquante segments se produit
 en une minute, contre une à deux heures pour le français.
 
-⚠️ **La voix n'est pas acquittée.** À l'essai du 07/12/2026, trois phrases
-transcrites par Whisper et comparées mot à mot : ClArTTS 92 % de moyenne contre
-83 % pour Majed, et ClArTTS réussit la phrase que Majed écorchait. Mais sur un
-segment, « الْأَصْغَرَ » (al-asghar, *mineur*) a été entendu « الأسهار ». La
-distinction mineur / majeur commande la règle : s'y tromper change le fiqh. La
-voix prononce peut-être mal, ou Whisper entend mal — **seule une oreille
-arabophone peut trancher, et c'est au propriétaire de le faire** avant qu'un
-audio arabe ne soit publié. Chiffres : `echantillons/comparaison-voix-arabes.json`.
+**Acquittement.** Le propriétaire a écouté les trois échantillons
+(`echantillons/arabe/ClArTTS-1..3.mp3`) le 07/12/2026 et a retenu la voix. Mesures
+du même jour : ClArTTS 92 % de moyenne contre 83 % pour Majed, et ClArTTS réussit
+la phrase que Majed écorchait. Chiffres : `echantillons/comparaison-voix-arabes.json`.
 Licences détaillées : `/Volumes/DEV-TRAVAIL/OUTILS/PIPER/LICENCES.md`.
+
+⚠️ **Le moteur s'effondre environ une prise sur cinq.** Un doute avait d'abord
+porté sur la prononciation de « الْأَصْغَرَ » ; c'était une erreur d'analyse. Cinq
+prises de la même phrase donnent 25 %, 100 %, 100 %, 100 %, 100 % : le défaut est
+aléatoire, pas constant. C'est la raison d'être de `produire-arabe.py`, qui
+calcule jusqu'à quatre prises et retient la première au-dessus de 85 %. **Ne pas
+supprimer cette sélection** : sans elle, une prise sur cinq part en base avec des
+mots faux. Un segment resté sous 80 % est marqué `a_reecouter` et
+`importer.mjs --publier` refuse le livre entier.
 
 **Attribution CC BY 4.0 : faite** le 07/12/2026, dans Réglages → À propos
 (`apps/mobile/src/app/settings.tsx`, clés `settings.credits*` de
