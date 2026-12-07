@@ -1,0 +1,255 @@
+#!/usr/bin/env node
+//
+// Import d'un livre de l'atelier vers Supabase. Idempotent : relancé, il ne
+// crée aucun doublon et ne réécrit que ce qui a réellement changé.
+//
+//   read -rs SUPABASE_SERVICE_ROLE_KEY && export SUPABASE_SERVICE_ROLE_KEY
+//   node backend/production/importer.mjs <slug>              # simulation (rien n'est écrit)
+//   node backend/production/importer.mjs <slug> --appliquer
+//   node backend/production/importer.mjs <slug> --appliquer --audio
+//
+//   --audio      téléverse les fichiers audio et renseigne les URL
+//   --publier    publie livre et chapitres (refusé si un segment attend une validation)
+//   --ecraser    autorise à réécrire une ligne retouchée depuis l'espace d'administration
+//   --purger     supprime les lignes de ce livre absentes du manifeste
+//
+// Par défaut tout arrive EN BROUILLON (published = false) : invisible des
+// lecteurs, visible des seuls administrateurs. C'est la préproduction de Babou.
+//
+// Avant la moindre écriture, l'état actuel du livre est sauvegardé dans
+// l'atelier. Les contenus retouchés en administration ne sont jamais écrasés
+// sans --ecraser.
+
+import { readFile, stat } from 'node:fs/promises';
+import path from 'node:path';
+import {
+  ATELIER, URL_PROJET, BUCKET, COLONNES, cleService, entetes, lireTout, upsert, rest,
+  empreinte, identiques, lireJson, ecrireJson, horodatage, gras, vert, rouge, jaune,
+} from './commun.mjs';
+
+const slug = process.argv[2];
+const O = (n) => process.argv.includes(n);
+const APPLIQUER = O('--appliquer'), AVEC_AUDIO = O('--audio'), PUBLIER = O('--publier');
+const ECRASER = O('--ecraser'), PURGER = O('--purger');
+if (!slug || slug.startsWith('--')) {
+  console.error('Usage : node backend/production/importer.mjs <slug> [--appliquer] [--audio] [--publier] [--ecraser] [--purger]');
+  process.exit(2);
+}
+
+const cle = cleService();
+const DOSSIER = path.join(ATELIER, 'livres', slug);
+const JOURNAL = path.join(ATELIER, 'etat', 'empreintes', `${slug}.json`);
+const manifeste = await lireJson(path.join(DOSSIER, 'manifeste.json'));
+const livre = manifeste.livre;
+const chapitres = manifeste.chapitres ?? [];
+if (livre.id !== slug) { console.error(`✖ livre.id « ${livre.id} » ≠ dossier « ${slug} »`); process.exit(1); }
+
+const enAttente = chapitres.flatMap((c) => c.segments ?? []).filter((s) => s.statut !== 'valide');
+if (PUBLIER) {
+  if (enAttente.length) {
+    console.error(rouge(`\n✖ Publication refusée : ${enAttente.length} segment(s) attendent une validation humaine.`));
+    console.error(`   ${enAttente.slice(0, 5).map((s) => s.id).join(', ')}${enAttente.length > 5 ? '…' : ''}\n`);
+    process.exit(1);
+  }
+  if (!livre.droits?.diffusion_autorisee) {
+    console.error(rouge('\n✖ Publication refusée : droits.diffusion_autorisee n’est pas vrai dans le manifeste.\n'));
+    process.exit(1);
+  }
+}
+const publie = PUBLIER;
+
+// ------------------------------------------------- téléversement des audios
+const urlPublique = (chemin) => `${URL_PROJET}/storage/v1/object/public/${BUCKET}/${chemin}`;
+const TYPES = { mp3: 'audio/mpeg', m4a: 'audio/mp4', wav: 'audio/wav', ogg: 'audio/ogg',
+                png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp' };
+let televerses = 0, deja = 0;
+
+async function televerser(fichierLocal, chemin) {
+  const octets = await readFile(fichierLocal);
+  if (!octets.length) throw new Error(`fichier vide : ${fichierLocal}`);
+  const ext = path.extname(fichierLocal).slice(1).toLowerCase();
+  const r = await fetch(`${URL_PROJET}/storage/v1/object/${BUCKET}/${chemin}`, {
+    method: 'POST',
+    headers: { apikey: cle, Authorization: `Bearer ${cle}`,
+               'Content-Type': TYPES[ext] ?? 'application/octet-stream', 'x-upsert': 'true' },
+    body: octets,
+  });
+  if (!r.ok) throw new Error(`téléversement ${chemin} → ${r.status} ${await r.text()}`);
+  televerses++;
+  return urlPublique(chemin);
+}
+
+// Chemins déterministes, à la différence des noms aléatoires de l'espace
+// d'administration : c'est ce qui rend l'import rejouable sans doublon.
+const cheminAudio = (segmentId, suffixe, ext) => `audio/${slug}/${segmentId}-${suffixe}.${ext}`;
+const cheminCouverture = (ext) => `covers/${slug}.${ext}`;
+
+// --------------------------------------------------- construction des lignes
+const lignes = { books: [], chapters: [], chapter_segments: [], questions: [], question_choices: [] };
+
+const ligneLivre = {
+  id: livre.id,
+  title: livre.titre,
+  description: livre.description ?? '',
+  category: livre.categorie ?? '',
+  position: livre.position ?? 0,
+  published: publie,
+};
+if (livre.vitrine !== undefined) ligneLivre.showcase = !!livre.vitrine;
+lignes.books.push(ligneLivre);
+
+for (const ch of chapitres) {
+  lignes.chapters.push({
+    id: ch.id, book_id: livre.id, position: ch.position,
+    title: ch.titre, description: (ch.introduction_fr ?? '').trim(), published: publie,
+  });
+  for (const s of ch.segments ?? []) {
+    const r = {
+      id: s.id, chapter_id: ch.id, position: s.position,
+      arabic: s.arabe, translation_fr: s.traduction_fr ?? null,
+      explanation_fr: (s.explication_fr ?? '').trim() || null,
+    };
+    if (s.traduction_shimaore) r.translation_shimaore = s.traduction_shimaore;
+    if (AVEC_AUDIO) {
+      // Les colonnes audio ne sont touchées qu'avec --audio : sans ce drapeau,
+      // un import ne peut pas effacer une URL déjà en base.
+      r.audio_url = s.audio_arabe
+        ? await televerser(path.join(DOSSIER, 'audio', s.audio_arabe),
+            cheminAudio(s.id, 'ar', path.extname(s.audio_arabe).slice(1).toLowerCase()))
+        : null;
+      r.translation_audio_fr = s.audio_fr
+        ? await televerser(path.join(DOSSIER, 'audio', s.audio_fr),
+            cheminAudio(s.id, 'fr', path.extname(s.audio_fr).slice(1).toLowerCase()))
+        : null;
+    }
+    lignes.chapter_segments.push(r);
+  }
+  for (const q of ch.questions ?? []) {
+    lignes.questions.push({
+      id: q.id, chapter_id: ch.id, position: q.position, prompt_fr: q.enonce_fr,
+      correct_choice_key: q.bonne_reponse, explanation_fr: (q.explication_fr ?? '').trim() || null,
+    });
+    (q.choix ?? []).forEach((c, i) => lignes.question_choices.push({
+      id: `${q.id}-${c.cle}`, question_id: q.id, position: i + 1,
+      choice_key: c.cle, text_fr: c.texte_fr,
+    }));
+  }
+}
+
+if (AVEC_AUDIO && livre.couverture) {
+  const f = path.join(DOSSIER, livre.couverture);
+  try {
+    await stat(f);
+    ligneLivre.cover_url = await televerser(f, cheminCouverture(path.extname(f).slice(1).toLowerCase()));
+  } catch { console.log(jaune(`  ⚠ couverture introuvable : ${f}`)); }
+}
+
+// --------------------------------------------------------- état actuel en base
+const idsCh = chapitres.map((c) => c.id);
+const enBase = {
+  books: await lireTout(cle, 'books', `id=eq.${slug}`),
+  chapters: await lireTout(cle, 'chapters', `book_id=eq.${slug}`),
+};
+const idsChBase = [...new Set([...idsCh, ...enBase.chapters.map((c) => c.id)])];
+const filtreCh = idsChBase.length ? `chapter_id=in.(${idsChBase.join(',')})` : 'chapter_id=eq.__aucun__';
+enBase.chapter_segments = await lireTout(cle, 'chapter_segments', filtreCh);
+enBase.questions = await lireTout(cle, 'questions', filtreCh);
+const idsQ = [...new Set([...lignes.questions.map((q) => q.id), ...enBase.questions.map((q) => q.id)])];
+enBase.question_choices = idsQ.length
+  ? await lireTout(cle, 'question_choices', `question_id=in.(${idsQ.join(',')})`)
+  : [];
+
+const journal = await lireJson(JOURNAL).catch(() => ({ empreintes: {} }));
+
+// --------------------------------------------------------------- comparaison
+const plan = {}, conflits = [], orphelins = [];
+for (const table of Object.keys(lignes)) {
+  const parId = new Map(enBase[table].map((r) => [r.id, r]));
+  const nouveaux = [], modifies = [], inchanges = [];
+  for (const r of lignes[table]) {
+    const colonnes = Object.keys(r).filter((c) => COLONNES[table].includes(c));
+    const actuel = parId.get(r.id);
+    if (!actuel) { nouveaux.push(r); continue; }
+    if (identiques(actuel, r, colonnes)) { inchanges.push(r); continue; }
+    const attendue = journal.empreintes?.[`${table}:${r.id}`];
+    if (attendue && empreinte(actuel, colonnes) !== attendue) {
+      conflits.push(`${table} ${r.id} — retouché hors de cette chaîne (administration ?)`);
+    }
+    modifies.push(r);
+  }
+  plan[table] = { nouveaux, modifies, inchanges };
+  const voulus = new Set(lignes[table].map((r) => r.id));
+  for (const r of enBase[table]) if (!voulus.has(r.id)) orphelins.push({ table, id: r.id });
+}
+
+// ------------------------------------------------------------------- rapport
+console.log(gras(`\nImport — ${livre.titre} (${slug})`));
+console.log(`  base       : ${URL_PROJET}`);
+console.log(`  état cible : ${publie ? vert('PUBLIÉ') : jaune('BROUILLON (invisible des lecteurs)')}`);
+console.log(`  audios     : ${AVEC_AUDIO ? 'téléversés' : 'non touchés (--audio absent)'}`);
+if (enAttente.length) console.log(jaune(`  ${enAttente.length} segment(s) en attente de validation humaine`));
+console.log('');
+for (const [table, p] of Object.entries(plan)) {
+  console.log(`  ${table.padEnd(18)} +${String(p.nouveaux.length).padStart(4)} nouveau(x)` +
+    `  ~${String(p.modifies.length).padStart(4)} modifié(s)  =${String(p.inchanges.length).padStart(4)} inchangé(s)`);
+}
+if (orphelins.length) {
+  console.log(jaune(`\n  ${orphelins.length} ligne(s) en base absente(s) du manifeste :`));
+  for (const o of orphelins.slice(0, 10)) console.log(jaune(`    ${o.table} ${o.id}`));
+  if (orphelins.length > 10) console.log(jaune(`    … et ${orphelins.length - 10} autre(s)`));
+  console.log(jaune(PURGER ? '    → seront supprimées (--purger)' : '    → conservées. --purger pour les supprimer.'));
+}
+if (conflits.length) {
+  console.log(rouge(`\n  ${conflits.length} conflit(s) :`));
+  for (const c of conflits) console.log(rouge(`    ${c}`));
+  if (!ECRASER) {
+    console.log(rouge('\n✖ Import interrompu. Ces lignes ont changé en base depuis le dernier import.'));
+    console.log('   Reportez la correction dans le manifeste, ou relancez avec --ecraser.\n');
+    process.exit(1);
+  }
+  console.log(jaune('    → écrasées (--ecraser)'));
+}
+
+const aEcrire = Object.values(plan).reduce((n, p) => n + p.nouveaux.length + p.modifies.length, 0);
+if (!APPLIQUER) {
+  console.log(jaune(`\n⏸  Simulation. ${aEcrire} ligne(s) seraient écrites. Relancer avec --appliquer.\n`));
+  process.exit(0);
+}
+if (!aEcrire && !orphelins.length) { console.log(vert('\n✅ Base déjà conforme au manifeste. Rien à écrire.\n')); process.exit(0); }
+
+// ---------------------------------------------------------- sauvegarde puis écriture
+const ts = horodatage();
+const sauvegarde = path.join(ATELIER, 'rapports', 'sauvegardes', `${slug}-${ts}.json`);
+await ecrireJson(sauvegarde, { date: new Date().toISOString(), base: URL_PROJET, livre: slug, avant: enBase });
+console.log(`\n  sauvegarde de l'état actuel : ${sauvegarde}`);
+
+const ORDRE = ['books', 'chapters', 'chapter_segments', 'questions', 'question_choices'];
+for (const table of ORDRE) {
+  const lot = [...plan[table].nouveaux, ...plan[table].modifies];
+  if (!lot.length) continue;
+  for (let i = 0; i < lot.length; i += 200) await upsert(cle, table, lot.slice(i, i + 200));
+  console.log(`  ${table} : ${lot.length} ligne(s) écrite(s)`);
+}
+
+if (PURGER && orphelins.length) {
+  for (const table of [...ORDRE].reverse()) {
+    const ids = orphelins.filter((o) => o.table === table).map((o) => o.id);
+    if (!ids.length) continue;
+    await rest(cle, `${table}?id=in.(${ids.join(',')})`, { method: 'DELETE' });
+    console.log(`  ${table} : ${ids.length} ligne(s) supprimée(s)`);
+  }
+}
+
+// Empreintes de ce qui vient d'être écrit : base du contrôle anti-écrasement.
+const empreintes = {};
+for (const table of ORDRE) {
+  for (const r of lignes[table]) {
+    empreintes[`${table}:${r.id}`] = empreinte(r, Object.keys(r).filter((c) => COLONNES[table].includes(c)));
+  }
+}
+await ecrireJson(JOURNAL, { livre: slug, date: new Date().toISOString(), base: URL_PROJET, publie, empreintes });
+
+console.log(vert(`\n✅ Import terminé.`));
+console.log(`   ${aEcrire} ligne(s) écrite(s) · ${televerses} fichier(s) téléversé(s)${deja ? ` · ${deja} déjà présent(s)` : ''}`);
+console.log(`   ${publie ? 'Contenu PUBLIÉ' : 'Contenu en BROUILLON — visible des seuls administrateurs'}`);
+console.log(`   Contrôle : node backend/production/verifier.mjs ${slug}\n`);

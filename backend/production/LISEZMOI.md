@@ -1,0 +1,177 @@
+# Chaîne de production des contenus pédagogiques
+
+De photographies d'un livre arabe jusqu'au chapitre jouable dans Babou :
+transcription, traduction, segmentation, audios, QCM, import et contrôles.
+
+Les **règles permanentes** de cette mission sont dans `CLAUDE.md`, à côté de ce
+fichier. Ce fichier-ci décrit l'outillage et les commandes.
+
+## Où vivent les choses
+
+| Quoi | Où | Pourquoi |
+|---|---|---|
+| Scripts de la chaîne | `backend/production/` (ce dossier, dans Git) | Du code doit être versionné et rester en phase avec `backend/schema.sql`. Hors de Git, une erreur d'import serait irrattrapable. |
+| Atelier : photos, manifestes, audios, couvertures, rapports, sauvegardes | `/Volumes/DEV-TRAVAIL/Developpement/Babou-Production/` | Volumineux. Le disque interne du Mac n'a que quelques gigaoctets libres. |
+| Moteurs vocaux, modèles d'IA, Python | `/Volumes/DEV-TRAVAIL/OUTILS/VOICE-STUDIO/` | Déjà installé (11 Go). Réutilisé, pas redéployé. |
+| Clé `service_role` | **variable d'environnement uniquement** | DEV-TRAVAIL n'est pas chiffré : aucun secret n'y est écrit. |
+
+Carte de l'atelier :
+
+```
+Babou-Production/
+├── livres/<slug>/
+│   ├── sources/            photographies d'origine, jamais modifiées
+│   ├── manifeste.json      la vérité du livre : texte, traduction, QCM, audios
+│   ├── audio/              <segment>-ar.mp3 et <segment>-fr.mp3
+│   ├── couverture.png
+│   └── rapports/           validations, vérifications, contrôle audio
+├── etat/empreintes/<slug>.json   ce que le dernier import a écrit (anti-écrasement)
+├── rapports/sauvegardes/         état de la base avant chaque écriture
+├── glossaire/                    termes religieux arabe → français
+├── echantillons/                 essais de voix
+└── tmp/
+```
+
+## Le manifeste
+
+Un livre = un `manifeste.json`. Il porte **plus** de champs que la base : page
+source, statut de validation, école, niveau, droits, segment source d'une
+question. Ces champs servent à la production et au contrôle ; ils restent dans
+l'atelier. **Le schéma de Babou n'a pas été modifié** pour les accueillir.
+
+Correspondance avec la base :
+
+| Manifeste | Base |
+|---|---|
+| `livre.titre`, `.description`, `.categorie`, `.position` | `books.title`, `.description`, `.category`, `.position` |
+| `livre.couverture` (fichier) | `books.cover_url` (URL publique après téléversement) |
+| `chapitre.titre` | `chapters.title` |
+| `chapitre.introduction_fr` | `chapters.description` |
+| `segment.arabe`, `.traduction_fr`, `.explication_fr` | `chapter_segments.arabic`, `.translation_fr`, `.explanation_fr` |
+| `segment.audio_arabe`, `.audio_fr` | `chapter_segments.audio_url`, `.translation_audio_fr` |
+| `question.enonce_fr`, `.bonne_reponse`, `.explication_fr` | `questions.prompt_fr`, `.correct_choice_key`, `.explanation_fr` |
+| `question.choix[]` | `question_choices` (id = `<question>-<cle>`) |
+| `segment.page`, `.statut`, `.coran`, `question.segment_source`, `livre.droits`, `.auteur`, `.ecole`, `.niveau`, `.source` | — restent dans l'atelier |
+
+`segment.statut` vaut `valide` ou `a_verifier`. Un seul `a_verifier` **interdit
+la publication** (`--publier` est refusé) ; l'import en brouillon reste permis.
+`segment.coran: true` interdit la synthèse vocale de ce segment.
+
+## Les commandes, dans l'ordre
+
+```bash
+node backend/production/valider.mjs <slug>                 # contrôle qualité, hors ligne
+node backend/production/valider.mjs <slug> --audio         # + fichiers audio
+node backend/production/produire-audio.mjs <slug>          # audios arabe + français
+/Volumes/DEV-TRAVAIL/OUTILS/VOICE-STUDIO/env/bin/python \
+  backend/production/controler-audio.py <slug>             # l'audio dit-il son texte ?
+node backend/production/importer.mjs <slug>                # SIMULATION, rien n'est écrit
+node backend/production/importer.mjs <slug> --appliquer --audio
+node backend/production/verifier.mjs <slug> --anon          # relit la base, teste les médias
+```
+
+La clé d'écriture, sans la laisser dans l'historique du shell :
+
+```bash
+read -rs SUPABASE_SERVICE_ROLE_KEY && export SUPABASE_SERVICE_ROLE_KEY
+```
+
+## Ce qui protège les contenus déjà en place
+
+- **Simulation par défaut.** `importer.mjs` n'écrit rien sans `--appliquer`.
+- **Brouillon par défaut.** `published = false` : le contenu n'est visible que
+  des administrateurs. C'est la préproduction de Babou — il n'y a pas de second
+  projet Supabase. `--publier` est la seule bascule, et il refuse un livre dont
+  un segment attend une validation ou dont les droits ne sont pas tranchés.
+- **Sauvegarde avant écriture.** L'état des lignes du livre est écrit dans
+  `rapports/sauvegardes/<slug>-<horodatage>.json`.
+- **Anti-écrasement.** Chaque import mémorise l'empreinte de ce qu'il a écrit.
+  Si une ligne a changé en base depuis (retouche dans l'espace
+  d'administration), l'import s'arrête et nomme la ligne. `--ecraser` passe
+  outre, en connaissance de cause.
+- **Aucune suppression implicite.** Les lignes en base absentes du manifeste
+  sont signalées, jamais supprimées sans `--purger`.
+- **Idempotence.** Les identifiants et les chemins de stockage sont
+  déterministes (`audio/<slug>/<segment>-ar.mp3`), contrairement aux noms
+  aléatoires de l'espace d'administration. Rejouer un import ne crée donc aucun
+  doublon.
+
+## Voix
+
+**Français — réglé.** VOICE-STUDIO, voix `M01` (variante V-M2 « narrateur
+documentaire »), moteur VoxCPM2 en MLX. Apache-2.0, usage commercial autorisé,
+voix originale créée à partir d'une description écrite — ni une personne réelle,
+ni une voix commerciale. Local, hors ligne, gratuit.
+Coût machine : 60 à 90 s de chargement du modèle, puis 5 à 15 s de calcul par
+seconde de voix sur ce Mac M1 de 8 Go. Un chapitre de cinquante segments se
+produit en une à deux heures : lancer les lots longs en arrière-plan.
+
+⚠️ **Le Mac respire mal pendant ces calculs.** Charger un modèle de 3 Go sur
+8 Go de RAM fait gonfler le fichier d'échange, qui vit sur le disque interne :
+mesuré le 07/12/2026, l'espace libre de `/` est passé de 7,6 à 1,8 Go pendant la
+génération, puis est revenu. Rien n'est écrit durablement sur le Mac (les
+modèles restent sur DEV-TRAVAIL, `HF_HOME` les y envoie), mais : fermer les
+applications gourmandes, ne pas lancer un gros lot en même temps qu'un build
+Xcode ou un export Expo, et surveiller `df -h /`.
+
+**Arabe — NON RÉGLÉ, décision du propriétaire attendue.**
+Le studio local ne sait pas lire l'arabe : Qwen3-TTS n'y déclare que dix langues
+(chinois, anglais, allemand, italien, portugais, espagnol, japonais, coréen,
+français, russe), et VoxCPM2 vise le chinois et l'anglais. Faute de mieux,
+`produire-audio.mjs` emploie **`say -v Majed`** de macOS, à titre provisoire,
+pour les essais.
+
+⚠️ La licence du logiciel macOS n'autorise clairement l'usage de ses voix que
+sur matériel Apple. Distribuer dans Babou des fichiers produits avec Majed n'est
+pas un usage établi comme permis. **Ne publier aucun audio arabe de Majed sans
+avoir tranché ce point.** Les pistes, dans l'ordre de préférence :
+
+1. **Un récitant humain** (le propriétaire ou un lecteur de Mayotte). Pour un
+   texte religieux, c'est la seule option qui garantisse la prononciation, les
+   lettres emphatiques, les prolongations et les pauses. Les fichiers déposés
+   dans `livres/<slug>/audio/` sous le nom `<segment>-ar.mp3` sont pris en
+   charge par la chaîne sans rien changer.
+2. **Un moteur libre installé exprès** : Piper (MIT) a une voix arabe
+   `ar_JO-kareem` (environ 75 Mo). À installer sur DEV-TRAVAIL, après
+   vérification de la licence du jeu de données de la voix.
+3. **Majed**, seulement après avis sur la licence.
+
+**Le Coran ne se synthétise pas.** Un segment marqué `coran: true` est refusé
+par `produire-audio.mjs`. Il faut une récitation authentique dont les droits
+sont vérifiés, ou une validation explicite.
+
+## Contrôles
+
+`valider.mjs` (hors ligne) vérifie : identifiants uniques et bien formés,
+positions ordonnées et sans trou, présence et vocalisation du texte arabe,
+présence des traductions, statuts de validation, introductions de 2 à 5 phrases,
+QCM à exactement trois propositions avec une seule bonne réponse existante, pas
+d'énoncé ni de proposition en double, répartition des bonnes réponses ni
+concentrée ni cyclique, et — avec `--audio` — fichiers présents, non vides, non
+tronqués.
+
+`controler-audio.py` réécoute chaque fichier avec Whisper large-v3-turbo (MIT,
+local) et compare mot à mot à son texte, diacritiques retirés pour l'arabe.
+Alerte sous 80 % de correspondance. C'est ce qui attrape un audio qui dit autre
+chose que son segment.
+
+`verifier.mjs` relit la base après import, compare champ par champ au
+manifeste, et **demande réellement chaque média au serveur** (requête HEAD).
+Avec `--anon`, il dit en plus ce qu'un lecteur sans compte voit du livre.
+
+## Limites connues
+
+- **L'affichage de l'arabe de droite à gauche et le fonctionnement des lecteurs
+  audio** ne se vérifient pas en base : ils se contrôlent dans l'application
+  (`cd apps/mobile && npm run check`, puis à l'œil sur les trois plateformes).
+- **Pas de projet Supabase de préproduction.** Le brouillon (`published=false`)
+  en tient lieu. Un vrai second projet serait plus sûr ; c'est une décision du
+  propriétaire.
+- **Le bucket `media` est en lecture publique** (limite déjà connue du projet,
+  voir `backend/README.md`) : un audio téléversé est atteignable par URL directe
+  même pour un livre en brouillon.
+- **Les timings karaoké** (`chapter_segments.words`) ne sont pas produits ici :
+  ils se font dans l'espace d'administration (`src/app/admin/timings`).
+- **Le shimaoré** est prévu par le schéma mais non produit par la chaîne : les
+  colonnes `*_shimaore` sont laissées intactes, sauf si le manifeste les
+  renseigne.

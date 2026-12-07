@@ -1,0 +1,145 @@
+#!/usr/bin/env node
+//
+// Production des audios d'un livre, en local et hors ligne. Idempotent : un
+// fichier déjà présent n'est pas régénéré (sauf --force).
+//
+//   node backend/production/produire-audio.mjs <slug>            # français + arabe
+//   node backend/production/produire-audio.mjs <slug> --fr
+//   node backend/production/produire-audio.mjs <slug> --ar
+//   node backend/production/produire-audio.mjs <slug> --force
+//
+// FRANÇAIS — VOICE-STUDIO (/Volumes/DEV-TRAVAIL/OUTILS/VOICE-STUDIO), voix M01,
+//   moteur VoxCPM2 en MLX, Apache-2.0, usage commercial autorisé. Le modèle est
+//   chargé UNE fois pour tout le lot : ne jamais appeler ce script segment par
+//   segment.
+//
+// ARABE — aucun moteur local de l'atelier ne gère l'arabe : Qwen3-TTS de
+//   VOICE-STUDIO ne déclare que 10 langues (chinois, anglais, allemand,
+//   italien, portugais, espagnol, japonais, coréen, français, russe). La voix
+//   « Majed » de macOS est donc utilisée À TITRE PROVISOIRE, pour les essais.
+//   ⚠️ Sa licence ne couvre pas clairement la diffusion publique d'audios
+//   produits avec elle : voir backend/production/LISEZMOI.md § Voix. À trancher
+//   avant toute publication.
+//
+// Les passages coraniques ne sont JAMAIS synthétisés : un segment marqué
+// « coran: true » dans le manifeste est ignoré et signalé.
+
+import { mkdir, readdir, rename, rm, stat, writeFile } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import path from 'node:path';
+import { ATELIER, lireJson, ecrireJson, gras, vert, rouge, jaune } from './commun.mjs';
+
+const execF = promisify(execFile);
+const slug = process.argv[2];
+const O = (n) => process.argv.includes(n);
+const FORCE = O('--force');
+const FR = O('--fr') || !O('--ar');
+const AR = O('--ar') || !O('--fr');
+if (!slug || slug.startsWith('--')) {
+  console.error('Usage : node backend/production/produire-audio.mjs <slug> [--fr] [--ar] [--force]');
+  process.exit(2);
+}
+
+const STUDIO = process.env.BABOU_VOICE_STUDIO ?? '/Volumes/DEV-TRAVAIL/OUTILS/VOICE-STUDIO';
+const FFMPEG = process.env.BABOU_FFMPEG ??
+  path.join(STUDIO, 'env/lib/python3.12/site-packages/imageio_ffmpeg/binaries/ffmpeg-macos-aarch64-v9.0');
+const VOIX_FR = process.env.BABOU_VOIX_FR ?? 'M01';
+const VOIX_AR = process.env.BABOU_VOIX_AR ?? 'Majed';
+
+const DOSSIER = path.join(ATELIER, 'livres', slug);
+const AUDIO = path.join(DOSSIER, 'audio');
+const TMP = path.join(ATELIER, 'tmp', slug);
+await mkdir(AUDIO, { recursive: true });
+await mkdir(TMP, { recursive: true });
+
+const fichierManifeste = path.join(DOSSIER, 'manifeste.json');
+const manifeste = await lireJson(fichierManifeste);
+const segments = (manifeste.chapitres ?? []).flatMap((c) => c.segments ?? []);
+
+const existe = async (f) => { try { return (await stat(f)).size > 2048; } catch { return false; } };
+
+// MP3 mono 24 kHz, 48 kb/s, normalisé à −16 LUFS : intelligible, et léger pour
+// une application téléchargée sur un réseau mahorais.
+async function versMp3(entree, sortie) {
+  await execF(FFMPEG, ['-y', '-i', entree, '-ac', '1', '-ar', '24000',
+    '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-b:a', '48k', sortie], { maxBuffer: 8 << 20 });
+  if (!(await existe(sortie))) throw new Error(`conversion vide : ${sortie}`);
+}
+
+let produits = 0, sautes = 0, refuses = 0;
+const anomalies = [];
+
+// ------------------------------------------------------------------ français
+if (FR) {
+  const aFaire = [];
+  for (const s of segments) {
+    const nom = `${s.id}-fr.mp3`;
+    if (!FORCE && (await existe(path.join(AUDIO, nom)))) { s.audio_fr = nom; sautes++; continue; }
+    const texte = (s.traduction_fr ?? '').trim();
+    if (!texte) { anomalies.push(`${s.id} : pas de traduction française`); continue; }
+    aFaire.push({ id: s.id, tts: texte });
+  }
+  if (aFaire.length) {
+    console.log(gras(`\nFrançais — ${aFaire.length} segment(s), voix ${VOIX_FR} (VoxCPM2, local)`));
+    console.log('  le modèle est chargé une seule fois (60 à 90 s), puis 5 à 15 s de calcul par seconde de voix…');
+    const listeJson = path.join(TMP, 'segments-fr.json');
+    await writeFile(listeJson, JSON.stringify(aFaire, null, 1), 'utf8');
+    const brut = path.join(TMP, 'brut-fr');
+    await mkdir(brut, { recursive: true });
+    await execF(path.join(STUDIO, 'env/bin/python'),
+      [path.join(STUDIO, 'outils/voix.py'), 'segments', VOIX_FR, listeJson, brut, '--prises', '1'],
+      { cwd: STUDIO, maxBuffer: 64 << 20 });
+    for (const s of segments) {
+      const wav = path.join(brut, `${s.id}_v1.wav`);
+      if (!(await existe(wav))) { anomalies.push(`${s.id} : audio français non produit`); continue; }
+      const nom = `${s.id}-fr.mp3`;
+      await versMp3(wav, path.join(AUDIO, nom));
+      s.audio_fr = nom;
+      produits++;
+    }
+  } else {
+    console.log(gras(`\nFrançais — rien à produire (${sautes} déjà présent(s))`));
+  }
+}
+
+// --------------------------------------------------------------------- arabe
+if (AR) {
+  const aFaire = segments.filter((s) => (s.arabe ?? '').trim());
+  console.log(gras(`\nArabe — voix ${VOIX_AR} (macOS, PROVISOIRE : licence de diffusion à trancher)`));
+  for (const s of aFaire) {
+    if (s.coran) {
+      refuses++;
+      anomalies.push(`${s.id} : passage coranique — AUCUNE synthèse vocale, récitation authentique requise`);
+      continue;
+    }
+    const nom = `${s.id}-ar.mp3`;
+    const cible = path.join(AUDIO, nom);
+    if (!FORCE && (await existe(cible))) { s.audio_arabe = nom; sautes++; continue; }
+    const aiff = path.join(TMP, `${s.id}-ar.aiff`);
+    try {
+      // Pas de --data-format : « say » refuse d'ouvrir un AIFF avec un format
+      // imposé (« Opening output file failed: fmt? »). L'AIFF par défaut
+      // convient, ffmpeg s'occupe de la conversion.
+      await execF('say', ['-v', VOIX_AR, '-r', '130', '-o', aiff, s.arabe], { maxBuffer: 8 << 20 });
+      await versMp3(aiff, cible);
+      await rm(aiff, { force: true });
+      s.audio_arabe = nom;
+      produits++;
+    } catch (e) {
+      anomalies.push(`${s.id} : synthèse arabe échouée (${e.message.split('\n')[0]})`);
+    }
+  }
+}
+
+// Le manifeste porte désormais les noms de fichiers : l'import saura les trouver.
+await ecrireJson(fichierManifeste, manifeste);
+
+console.log('');
+console.log(`  ${produits} fichier(s) produit(s) · ${sautes} déjà présent(s)` +
+  (refuses ? ` · ${jaune(refuses + ' refusé(s) (coranique)')}` : ''));
+for (const a of anomalies) console.log(jaune(`  ⚠ ${a}`));
+console.log(`  dossier : ${AUDIO}`);
+console.log(anomalies.length ? jaune('\n⚠ Terminé avec des réserves.\n') : vert('\n✅ Audios produits.\n'));
+console.log('  Contrôle texte/audio :');
+console.log(`    ${path.join(STUDIO, 'env/bin/python')} backend/production/controler-audio.py ${slug}\n`);

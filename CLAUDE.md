@@ -48,6 +48,18 @@ les crashs propres au web, du type `window is not defined`.
   projet, **jamais remplis**, laissés volontairement vides. Ne pas s'attendre à
   y trouver du code ; voir `docs/decisions.md`.
 
+## Production de contenus pédagogiques
+
+Transcrire un livre arabe, le traduire, le segmenter, produire les audios et les
+QCM, puis l'intégrer dans Babou : **`backend/production/`**.
+
+- `backend/production/CLAUDE.md` — les règles permanentes de cette mission
+  (fidélité au texte, vocalisation, droits, voix, QCM, contrôles obligatoires)
+- `backend/production/LISEZMOI.md` — l'outillage et les commandes
+
+L'atelier (photographies, manifestes, audios, rapports) est sur le disque
+externe : `/Volumes/DEV-TRAVAIL/Developpement/Babou-Production/`.
+
 ## Documentation
 
 - `docs/roadmap.md` — ce qui est fait, ce qui reste
