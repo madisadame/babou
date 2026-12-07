@@ -90,11 +90,12 @@ française, correspondant exactement à leur texte.
 
 - **Français** : voix `M01` de VOICE-STUDIO (VoxCPM2, Apache-2.0, local).
 - **Arabe** : voix `ar_JO-clartts-medium` via Piper (`OUTILS/PIPER`), corpus
-  ClArTTS d'arabe classique, **CC BY 4.0 — attribution obligatoire dans les
-  crédits de l'application** avant toute publication d'audio arabe. La voix
-  **n'est pas encore acquittée** par le propriétaire : la faire écouter, un doute
-  subsistant sur « الأصغر » (voir `LISEZMOI.md § Voix`). `BABOU_MOTEUR_AR=majed`
-  revient à la voix macOS, essais seulement.
+  ClArTTS d'arabe classique, **CC BY 4.0 — attribution obligatoire**, portée
+  depuis le 07/12/2026 dans Réglages → À propos ; ne pas la retirer. La voix
+  **n'est pas encore acquittée** par le propriétaire : la faire écouter. Le
+  moteur s'effondre environ une prise sur cinq, d'où la sélection des prises
+  par Whisper (voir `LISEZMOI.md § Voix`). `BABOU_MOTEUR_AR=majed` revient à la
+  voix macOS, essais seulement.
 - **Une voix arabe permanente et une voix française permanente**, pour la
   cohérence de Babou. Échantillons avant de figer.
 - **Aucun passage coranique n'est synthétisé** : `coran: true` le refuse. Il

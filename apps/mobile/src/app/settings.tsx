@@ -1,6 +1,6 @@
 import { Link, useRouter } from 'expo-router';
 import { useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
+import { Linking, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { confirmAction, notify } from '@/lib/dialogs';
@@ -16,6 +16,12 @@ import { useProfile } from '@/hooks/use-profile';
 import { GOAL_OPTIONS, useStudyGoal } from '@/hooks/use-study-goal';
 import { useTheme } from '@/hooks/use-theme';
 import { useTranslation } from '@/hooks/use-translation';
+
+// Attribution exigée par la licence CC BY 4.0 du corpus ClArTTS, dont est
+// issue la voix arabe de synthèse. Obligatoire dès qu'un audio arabe produit
+// par cette voix est diffusé dans l'application.
+const CLARTTS_URL = 'https://www.clartts.com/';
+const CC_BY_URL = 'https://creativecommons.org/licenses/by/4.0/deed.fr';
 
 export default function SettingsScreen() {
   const router = useRouter();
@@ -391,6 +397,32 @@ export default function SettingsScreen() {
               setShowCard('continue', !showContinueCard),
             )}
           </View>
+
+          <ThemedText type="smallBold" themeColor="textSecondary" style={styles.section}>
+            {t('settings.aboutSection')}
+          </ThemedText>
+          <ThemedText type="small" themeColor="textSecondary" style={styles.authIntro}>
+            {t('settings.creditsAudioArabic')}
+          </ThemedText>
+          <View style={styles.creditsRow}>
+            <Pressable
+              onPress={() => Linking.openURL(CLARTTS_URL).catch(() => {})}
+              hitSlop={Spacing.two}>
+              <ThemedText type="small" themeColor="textSecondary" style={styles.creditsLink}>
+                {t('settings.creditsClartts')}
+              </ThemedText>
+            </Pressable>
+            <ThemedText type="small" themeColor="textSecondary">
+              ·
+            </ThemedText>
+            <Pressable
+              onPress={() => Linking.openURL(CC_BY_URL).catch(() => {})}
+              hitSlop={Spacing.two}>
+              <ThemedText type="small" themeColor="textSecondary" style={styles.creditsLink}>
+                {t('settings.creditsLicence')}
+              </ThemedText>
+            </Pressable>
+          </View>
         </ScrollView>
       </SafeAreaView>
     </ThemedView>
@@ -445,6 +477,13 @@ const styles = StyleSheet.create({
     alignSelf: 'flex-start',
     marginTop: Spacing.one,
   },
+  creditsRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: Spacing.two,
+    marginTop: Spacing.one,
+  },
+  creditsLink: { textDecorationLine: 'underline' },
   deleteAccount: { alignSelf: 'center', marginTop: Spacing.two },
   deleteAccountText: { color: '#e5484d' },
   profileRow: {

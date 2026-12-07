@@ -140,11 +140,16 @@ arabophone peut trancher, et c'est au propriétaire de le faire** avant qu'un
 audio arabe ne soit publié. Chiffres : `echantillons/comparaison-voix-arabes.json`.
 Licences détaillées : `/Volumes/DEV-TRAVAIL/OUTILS/PIPER/LICENCES.md`.
 
-**Attribution à ajouter avant publication** d'un audio arabe, dans les crédits
-de l'application :
+**Attribution CC BY 4.0 : faite** le 07/12/2026, dans Réglages → À propos
+(`apps/mobile/src/app/settings.tsx`, clés `settings.credits*` de
+`src/i18n/fr.ts`), avec les liens vers <https://www.clartts.com/> et vers la
+licence :
 
 > Voix arabe de synthèse produite avec Piper (GPL-3.0) à partir du corpus
-> ClArTTS (clartts.com), sous licence CC BY 4.0.
+> ClArTTS, sous licence CC BY 4.0. Ce n'est pas une récitation humaine.
+
+Ne pas retirer cette mention tant qu'un audio arabe de synthèse est diffusé :
+c'est la contrepartie de la licence.
 
 **Le Coran ne se synthétise pas.** Un segment marqué `coran: true` est refusé
 par `produire-audio.mjs`. Il faut une récitation authentique dont les droits

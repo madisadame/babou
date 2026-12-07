@@ -140,6 +140,11 @@ export const fr = {
   'settings.cardStudy': 'Série & objectif',
   'settings.cardReview': 'Révision',
   'settings.cardContinue': 'Reprise de lecture',
+  'settings.aboutSection': 'À propos',
+  'settings.creditsAudioArabic':
+    "Voix arabe de synthèse produite avec Piper (GPL-3.0) à partir du corpus ClArTTS, sous licence CC BY 4.0. Ce n'est pas une récitation humaine.",
+  'settings.creditsClartts': 'Corpus ClArTTS',
+  'settings.creditsLicence': 'Licence CC BY 4.0',
 
   // Régularité (série + objectif)
   'study.daysOne': 'jour',
