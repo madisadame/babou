@@ -28,3 +28,6 @@ credentials.json
 # Ces fichiers vivent hors du dépôt, sur le disque externe.
 *-service-account*.json
 revenuecat-*.json
+
+# Caches Python des scripts de production
+__pycache__/

@@ -96,6 +96,22 @@ async function televerser(fichierLocal, chemin) {
 const cheminAudio = (segmentId, suffixe, ext) => `audio/${slug}/${segmentId}-${suffixe}.${ext}`;
 const cheminCouverture = (ext) => `covers/${slug}.${ext}`;
 
+// ------------------------------------------------- état de publication réel
+// La publication ne se décide jamais par accident. Ce livre peut déjà être
+// publié et vivre dans l'application installée chez des lecteurs : un import
+// qui écrirait published = false le ferait disparaître de leur bibliothèque.
+// On relit donc l'état réel en base et on le conserve ligne par ligne. Une
+// ligne nouvelle arrive en brouillon ; seul --publier change un état, et
+// seulement vers « publié », après les contrôles ci-dessus.
+const etatPublication = new Map();
+for (const l of await lireTout(cle, 'books', `id=eq.${slug}`)) etatPublication.set(`book:${l.id}`, l.published);
+for (const c of await lireTout(cle, 'chapters', `book_id=eq.${slug}`)) etatPublication.set(`chapter:${c.id}`, c.published);
+const publicationDe = (type, id) => {
+  if (publie) return true;
+  const actuel = etatPublication.get(`${type}:${id}`);
+  return actuel === undefined ? false : actuel;
+};
+
 // --------------------------------------------------- construction des lignes
 const lignes = { books: [], chapters: [], chapter_segments: [], questions: [], question_choices: [] };
 
@@ -105,7 +121,7 @@ const ligneLivre = {
   description: livre.description ?? '',
   category: livre.categorie ?? '',
   position: livre.position ?? 0,
-  published: publie,
+  published: publicationDe('book', livre.id),
 };
 if (livre.vitrine !== undefined) ligneLivre.showcase = !!livre.vitrine;
 lignes.books.push(ligneLivre);
@@ -113,7 +129,8 @@ lignes.books.push(ligneLivre);
 for (const ch of chapitres) {
   lignes.chapters.push({
     id: ch.id, book_id: livre.id, position: ch.position,
-    title: ch.titre, description: (ch.introduction_fr ?? '').trim(), published: publie,
+    title: ch.titre, description: (ch.introduction_fr ?? '').trim(),
+    published: publicationDe('chapter', ch.id),
   });
   for (const s of ch.segments ?? []) {
     const r = {
@@ -197,8 +214,10 @@ for (const table of Object.keys(lignes)) {
 // ------------------------------------------------------------------- rapport
 console.log(gras(`\nImport — ${livre.titre} (${slug})`));
 console.log(`  base       : ${URL_PROJET}`);
-console.log(`  état cible : ${publie ? vert('PUBLIÉ') : jaune('BROUILLON (invisible des lecteurs)')}`);
+console.log(`  état cible : ${publie ? vert('TOUT PUBLIÉ (--publier)') : jaune('nouvelles lignes en brouillon, existant inchangé')}`);
 console.log(`  audios     : ${AVEC_AUDIO ? 'téléversés' : 'non touchés (--audio absent)'}`);
+const dejaPubliees = [...etatPublication.values()].filter(Boolean).length;
+console.log(`  publication: ${publie ? 'TOUT publié (--publier)' : `état conservé (${dejaPubliees} ligne(s) déjà publiée(s) en base, les nouvelles restent en brouillon)`}`);
 if (enAttente.length) console.log(jaune(`  ${enAttente.length} segment(s) en attente de validation humaine`));
 console.log('');
 for (const [table, p] of Object.entries(plan)) {
