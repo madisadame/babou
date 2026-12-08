@@ -169,8 +169,22 @@ for (const ch of chapitres) {
       if (n === 0) avt(`${ou} : aucune bonne réponse en « ${cle} »`);
     }
     const suite = questions.map((q) => q.bonne_reponse).join('');
-    if (/^(abc)+|^(acb)+|^(bca)+|^(cba)+/.test(suite) && questions.length >= 6) {
-      avt(`${ou} : les bonnes réponses suivent un cycle prévisible (${suite})`);
+    // Un vrai cycle, c'est la même permutation de a/b/c qui revient. L'ancien
+    // test — /^(abc)+|^(bca)+|…/ — se déclenchait dès que les TROIS premières
+    // réponses formaient l'une de ces permutations, quelle que soit la suite :
+    // il criait au cycle sur des séries parfaitement irrégulières. On mesure
+    // maintenant la plus longue portion réellement périodique.
+    let cycle = 0;
+    for (let i = 0; i + 3 <= suite.length; i++) {
+      if (new Set(suite.slice(i, i + 3)).size !== 3) continue; // pas une permutation
+      let n = 3;
+      while (i + n < suite.length && suite[i + n] === suite[i + n - 3]) n++;
+      if (n > cycle) cycle = n;
+    }
+    // Neuf réponses d'affilée, c'est trois tours complets : le lecteur a compris.
+    // Et une série entièrement cyclique reste fautive même si elle est courte.
+    if (cycle >= 9 || (cycle === suite.length && suite.length >= 6)) {
+      avt(`${ou} : les bonnes réponses suivent un cycle prévisible (${suite}) — ${cycle} réponse(s) d'affilée`);
     }
   }
 }
