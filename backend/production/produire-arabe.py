@@ -23,6 +23,7 @@ import importlib.util
 import json
 import os
 import pathlib
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -161,6 +162,19 @@ def main() -> int:
         # chemin inexistant. Mesuré le 07/12/2026 sur un segment court dont
         # Whisper n'a rien rendu. Une prise à 0 % est de toute façon marquée
         # « a_reecouter » plus bas : elle ne peut pas être publiée.
+        #
+        # ON NOTE LE MP3, PAS LE WAV.
+        #
+        # POURQUOI. La chaîne livre un MP3 (mono, 24 kHz, 48 kb/s) et notait le
+        # WAV dont il sort. Les deux ne disent pas toujours la même chose :
+        # mesuré le 08/12/2026 sur « وَتَثلِيثُ الغَسلِ », une prise notée 100 %
+        # en WAV se lit « وتفليث » après conversion — le ث devient ف — tandis
+        # qu'une autre prise y survit intacte. Noter le WAV, c'est donc valider
+        # un fichier et en publier un autre. Le réglage d'encodage n'est pas en
+        # cause : réencodée de 48 à 128 kb/s, une prise saine reste saine.
+        # C'est la prise elle-même qui est fragile, et seule la lecture du
+        # fichier livré peut le dire. Le surcoût est d'une conversion par prise,
+        # négligeable devant la synthèse et la relecture.
         meilleur = (-1.0, None, "")
         for k in range(1, prises + 1):
             wav = tmp / f"{s['id']}-{k}.wav"
@@ -169,18 +183,20 @@ def main() -> int:
                             "--noise-scale", "0.5", "--noise-w-scale", "0.333"],
                            check=True, capture_output=True)
             total_prises += 1
-            entendu = mlx_whisper.transcribe(str(wav), path_or_hf_repo=ctrl.MODELE,
+            candidat = tmp / f"{s['id']}-{k}.mp3"
+            mp3(ffmpeg, wav, candidat)
+            entendu = mlx_whisper.transcribe(str(candidat), path_or_hf_repo=ctrl.MODELE,
                                              language="ar", verbose=False)["text"].strip()
             score = ctrl.ressemblance(attendu, ctrl.normaliser(entendu, "ar"))
             if score > meilleur[0]:
-                meilleur = (score, wav, entendu)
+                meilleur = (score, candidat, entendu)
             if score >= SEUIL_ACCEPTE:
                 break
 
-        score, wav, entendu = meilleur
+        score, candidat, entendu = meilleur
         score = max(score, 0.0)
         cible = audio / f"{s['id']}-ar.mp3"
-        mp3(ffmpeg, wav, cible)
+        shutil.copyfile(candidat, cible)
         s["audio_arabe"] = cible.name
         s["moteur_audio_arabe"] = "clartts"
         s["score_audio_arabe"] = round(score, 3)
