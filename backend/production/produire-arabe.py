@@ -118,7 +118,15 @@ def main() -> int:
             coraniques.append(s["id"])
             continue
         cible = audio / f"{s['id']}-ar.mp3"
-        if not force and cible.exists() and cible.stat().st_size > 2048:
+        # On ne saute un segment que si son audio est là ET qu'une note a été
+        # consignée pour lui. Un fichier seul ne prouve rien : s'il reste d'un
+        # passage interrompu avant son écriture finale, il n'a jamais été
+        # relu, et la condition « le fichier existe » le dispensait de l'être
+        # à tout jamais. Constaté le 08/12/2026 : trente-six audios laissés le
+        # 07/12 à 17h50 ont ainsi traversé tous les passages suivants sans
+        # qu'aucun ne les examine, et sans moteur ni note au manifeste.
+        if (not force and cible.exists() and cible.stat().st_size > 2048
+                and s.get("score_audio_arabe") is not None):
             s["audio_arabe"] = cible.name
             sautes += 1
             continue
