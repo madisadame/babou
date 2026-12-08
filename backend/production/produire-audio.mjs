@@ -20,9 +20,10 @@
 //   sons produits. Ni VOICE-STUDIO ni Qwen3-TTS ne savent lire l'arabe.
 //   BABOU_MOTEUR_AR=majed repasse à la voix macOS (repli d'essai seulement :
 //   licence de diffusion non établie, et prononciation inférieure).
-//   ⚠️ La voix arabe n'est PAS acquittée par le propriétaire : sur l'essai du
-//   07/12/2026 elle a rendu « الأصغر » de façon douteuse, et mineur / majeur
-//   commande la règle. Faire écouter avant toute publication d'audio arabe.
+//   Voix ACQUITTÉE par le propriétaire le 07/12/2026, après écoute des trois
+//   échantillons. ⚠️ Le moteur s'effondre environ une prise sur cinq, au
+//   hasard : c'est produire-arabe.py qui calcule plusieurs prises et retient la
+//   première au-dessus de 85 % de correspondance. Ne pas court-circuiter.
 //
 // Les passages coraniques ne sont JAMAIS synthétisés : un segment marqué
 // « coran: true » dans le manifeste est ignoré et signalé.
@@ -61,6 +62,44 @@ await mkdir(TMP, { recursive: true });
 
 const fichierManifeste = path.join(DOSSIER, 'manifeste.json');
 const manifeste = await lireJson(fichierManifeste);
+
+// Écrire le manifeste SANS écraser ce qui a changé pendant la production.
+// Ce script lit le manifeste au démarrage et n'écrit qu'après la synthèse, qui
+// dure des heures en français. Entre les deux, le même fichier a pu être
+// complété — une transcription, une traduction. Réécrire la copie gardée en
+// mémoire efface ce travail sans prévenir : mesuré le 07/12/2026, quarante-sept
+// segments transcrits perdus ainsi. On relit donc au moment d'écrire et on ne
+// reporte QUE les champs audio, retrouvés par identifiant.
+const CHAMPS_FR = ['audio_fr'];
+const CHAMPS_AR = ['audio_arabe', 'moteur_audio_arabe', 'score_audio_arabe', 'statut_audio_arabe'];
+
+// On ne reporte QUE les champs de la langue qu'on vient de produire.
+//
+// POURQUOI. Un lot français dure des heures. Pendant ce temps, l'arabe est
+// réécouté et le verdict humain est inscrit dans le manifeste — c'est très
+// exactement le moment où il arrive. Si le lot français reportait aussi les
+// champs arabes, il les réécrirait tels qu'il les a lus au démarrage et
+// effacerait ce verdict sans rien dire. Constaté le 07/12/2026 : le verdict de
+// vingt-six prises a dû attendre la fin du lot pour être appliqué.
+// Un lot arabe ne touche donc pas « audio_fr », et réciproquement.
+const CHAMPS_AUDIO = [...CHAMPS_FR, ...CHAMPS_AR];
+async function ecrireFusionne(fichier, travail, champs = CHAMPS_AUDIO) {
+  const courant = await lireJson(fichier);
+  const parId = new Map((courant.chapitres ?? []).flatMap((c) => c.segments ?? []).map((x) => [x.id, x]));
+  const absents = [];
+  for (const s of (travail.chapitres ?? []).flatMap((c) => c.segments ?? [])) {
+    const cible = parId.get(s.id);
+    if (!cible) { if (champs.some((c) => c in s)) absents.push(s.id); continue; }
+    for (const champ of champs) {
+      if (champ in s) cible[champ] = s[champ];
+    }
+  }
+  await ecrireJson(fichier, courant);
+  if (absents.length) {
+    console.log(jaune(`  ⚠ ${absents.length} segment(s) sonorisés mais absents du manifeste actuel : `
+      + `${absents.slice(0, 3).join(', ')}${absents.length > 3 ? '…' : ''}`));
+  }
+}
 const segments = (manifeste.chapitres ?? []).flatMap((c) => c.segments ?? []);
 
 const existe = async (f) => { try { return (await stat(f)).size > 2048; } catch { return false; } };
@@ -113,7 +152,9 @@ if (FR) {
 // --------------------------------------------------------------------- arabe
 // Le manifeste est écrit MAINTENANT : produire-arabe.py le relit, le complète
 // et le réécrit. L'écrire après l'appel effacerait son travail.
-await ecrireJson(fichierManifeste, manifeste);
+// Seuls les champs français : « manifeste » a été lu au démarrage, ses champs
+// arabes sont donc périmés de toute la durée du lot français.
+await ecrireFusionne(fichierManifeste, manifeste, CHAMPS_FR);
 
 if (AR && MOTEUR_AR === 'clartts') {
   // Délégué à Python : la sélection des prises a besoin de Whisper, et Whisper
@@ -152,7 +193,7 @@ if (AR && MOTEUR_AR === 'clartts') {
       anomalies.push(`${s.id} : synthèse arabe échouée (${e.message.split('\n')[0]})`);
     }
   }
-  await ecrireJson(fichierManifeste, manifeste2);
+  await ecrireFusionne(fichierManifeste, manifeste2, CHAMPS_AR);
 }
 
 console.log('');
@@ -166,3 +207,10 @@ console.log(`  dossier : ${AUDIO}`);
 console.log(anomalies.length ? jaune('\n⚠ Terminé avec des réserves.\n') : vert('\n✅ Audios produits.\n'));
 console.log('  Contrôle texte/audio :');
 console.log(`    ${path.join(STUDIO, 'env/bin/python')} backend/production/controler-audio.py ${slug}\n`);
+
+// Sortir en échec quand il reste des réserves : un lot interrompu ne doit pas
+// passer pour un lot réussi auprès de qui enchaîne les commandes. Un passage
+// coranique refusé n'est pas une panne, c'est la règle qui s'applique : il ne
+// fait pas échouer le lot à lui seul.
+const pannes = anomalies.filter((a) => !a.includes('passage coranique'));
+if (pannes.length) process.exit(1);

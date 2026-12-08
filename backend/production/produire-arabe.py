@@ -47,6 +47,47 @@ def mp3(ffmpeg: str, entree: pathlib.Path, sortie: pathlib.Path) -> None:
                    check=True)
 
 
+CHAMPS_AUDIO = ["audio_arabe", "moteur_audio_arabe", "score_audio_arabe", "statut_audio_arabe"]
+# « audio_fr » n'est volontairement PAS de la liste : ce script relit le
+# manifeste au moment d'écrire, mais il reporte les champs tels qu'il les a en
+# mémoire — et il efface ceux qui n'y sont pas. Un lot français qui se termine
+# pendant un lot arabe verrait donc ses fichiers débranchés de leurs segments.
+# Chaque langue reste maîtresse de ses propres champs.
+
+
+def ecrire_fusionne(fichier: pathlib.Path, manifeste: dict) -> None:
+    """Réécrit le manifeste SANS écraser ce qui a changé pendant la production.
+
+    Ce script charge le manifeste au démarrage, travaille plusieurs minutes,
+    puis écrit. Entre les deux, le même fichier a pu être complété — une
+    transcription, une traduction. Réécrire la copie gardée en mémoire efface
+    ce travail sans prévenir. Mesuré le 07/12/2026 : quarante-sept segments
+    transcrits perdus de cette façon.
+
+    On relit donc le fichier au moment d'écrire, et on n'y reporte QUE les
+    champs audio, segment par segment, retrouvés par identifiant.
+    """
+    courant = json.loads(fichier.read_text(encoding="utf-8"))
+    par_id = {x["id"]: x for ch in courant.get("chapitres", []) for x in ch.get("segments", [])}
+    absents = []
+    for ch in manifeste.get("chapitres", []):
+        for x in ch.get("segments", []):
+            cible = par_id.get(x["id"])
+            if cible is None:
+                if any(c in x for c in CHAMPS_AUDIO):
+                    absents.append(x["id"])
+                continue
+            for champ in CHAMPS_AUDIO:
+                if champ in x:
+                    cible[champ] = x[champ]
+                else:
+                    cible.pop(champ, None)
+    fichier.write_text(json.dumps(courant, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    if absents:
+        print(f"  ⚠ {len(absents)} segment(s) sonorisés mais absents du manifeste actuel : "
+              f"{', '.join(absents[:3])}{'…' if len(absents) > 3 else ''}")
+
+
 def main() -> int:
     args = sys.argv[1:]
     if not args or args[0].startswith("--"):
@@ -89,8 +130,7 @@ def main() -> int:
         print(f"  ⚠ {sid} : passage coranique — refusé, récitation authentique requise")
     if not a_faire:
         ctrl.json  # noqa: B018  (garde l'import utilisé explicite)
-        fichier.write_text(json.dumps(manifeste, ensure_ascii=False, indent=1) + "\n",
-                           encoding="utf-8")
+        ecrire_fusionne(fichier, manifeste)
         print("  rien à produire\n")
         return 0
 
@@ -103,10 +143,25 @@ def main() -> int:
     produits, alertes, total_prises = 0, [], 0
 
     for s in a_faire:
+        # « arabe » est le texte du livre : il est affiché, il est comparé, il
+        # n'est jamais retouché. « arabe_prononciation », quand il est présent,
+        # ne sert QU'À nourrir le moteur — une graphie d'appoint pour un passage
+        # que la phonémisation écorche. Constaté le 08/12/2026 sur
+        # « وَسُنَنُ الوُضُوءِ السِّوَاكُ » : le moteur rendait « الوضوء » par
+        # « نولو » sur douze prises ; une virgule avant « السِّوَاكُ » suffit à
+        # rétablir le mot. Le score reste calculé contre le texte du livre, donc
+        # une graphie d'appoint ne peut pas gonfler artificiellement un score.
         texte = s["arabe"].strip()
-        (tmp / "t.txt").write_text(texte, encoding="utf-8")
+        dit = (s.get("arabe_prononciation") or texte).strip()
+        (tmp / "t.txt").write_text(dit, encoding="utf-8")
         attendu = ctrl.normaliser(texte, "ar")
-        meilleur = (0.0, None, "")
+        # Le score de départ est négatif, pas 0.0 : une prise qui obtient
+        # exactement 0 % doit quand même être retenue comme repli, sinon
+        # « meilleur » reste None et la conversion en MP3 part en vrille sur un
+        # chemin inexistant. Mesuré le 07/12/2026 sur un segment court dont
+        # Whisper n'a rien rendu. Une prise à 0 % est de toute façon marquée
+        # « a_reecouter » plus bas : elle ne peut pas être publiée.
+        meilleur = (-1.0, None, "")
         for k in range(1, prises + 1):
             wav = tmp / f"{s['id']}-{k}.wav"
             subprocess.run([str(PIPER / "env/bin/python"), "-m", "piper",
@@ -123,6 +178,7 @@ def main() -> int:
                 break
 
         score, wav, entendu = meilleur
+        score = max(score, 0.0)
         cible = audio / f"{s['id']}-ar.mp3"
         mp3(ffmpeg, wav, cible)
         s["audio_arabe"] = cible.name
@@ -137,8 +193,7 @@ def main() -> int:
             s.pop("statut_audio_arabe", None)
             print(f"    {s['id']} : {score:.0%} ({k} prise{'s' if k > 1 else ''})")
 
-    fichier.write_text(json.dumps(manifeste, ensure_ascii=False, indent=1) + "\n",
-                       encoding="utf-8")
+    ecrire_fusionne(fichier, manifeste)
     for f in tmp.glob("*"):
         f.unlink()
     tmp.rmdir()
