@@ -24,6 +24,28 @@ STUDIO = Path(os.environ.get("BABOU_VOICE_STUDIO", "/Volumes/DEV-TRAVAIL/OUTILS/
 MODELE = "mlx-community/whisper-large-v3-turbo"
 SEUIL = 0.80
 
+# POURQUOI LA RELECTURE EST FORCÉE EN GLOUTON STRICT.
+#
+# Whisper décode en glouton, puis REPREND AU HASARD (temperature 0,2 puis 0,4
+# jusqu'à 1,0) dès qu'il juge sa propre sortie trop répétitive — c'est son
+# garde-fou anti-radotage, « compression_ratio_threshold » à 2,4. Or les textes
+# de ce livre SONT répétitifs : la ṣalāt ibrāhīmiyya redit mot pour mot
+# « عَبدِكَ وَرَسُولِكَ النَّبِيِّ الأُمِّيِّ وَعَلَى آلِهِ وَأَزوَاجِهِ وَذُرِّيَّتِهِ ». Le garde-fou se
+# déclenche donc sur une lecture juste, et la mesure part en tirage aléatoire.
+#
+# Mesuré le 09/12/2026 sur un seul et même MP3 de ce passage, octet pour octet
+# le même : 12 %, puis 15 %, puis 28 %, puis 89 % — selon le processus, et selon
+# ce qui avait été relu AVANT lui dans le même processus. Dans un cas Whisper
+# n'entendait que 11 mots sur 44, dans un autre les 44. Une note qui dépend du
+# rang du fichier dans le lot ne prouve rien, ni dans un sens ni dans l'autre :
+# elle peut condamner un audio juste comme absoudre un audio faux.
+#
+# En glouton strict, le même fichier rend le même texte à chaque fois : vérifié
+# le 09/12/2026, 84 % quatre fois de suite, sur trois processus et trois ordres
+# de lot différents. Le repli échantillonné est donc retiré, et le report du
+# contexte d'un segment sur le suivant avec lui.
+LECTURE = {"temperature": 0.0, "condition_on_previous_text": False}
+
 # Whisper et les modèles restent sur le disque externe : rien n'est écrit sur le Mac.
 os.environ.setdefault("HF_HOME", str(STUDIO / "modeles" / "hf"))
 os.environ.setdefault("HF_HUB_OFFLINE", "1")
@@ -105,7 +127,7 @@ def main() -> int:
             continue
         sortie = mlx_whisper.transcribe(
             str(fichier), path_or_hf_repo=MODELE,
-            language="ar" if langue == "ar" else "fr", verbose=False,
+            language="ar" if langue == "ar" else "fr", verbose=False, **LECTURE,
         )
         entendu = sortie.get("text", "")
         score = ressemblance(normaliser(attendu, langue), normaliser(entendu, langue))

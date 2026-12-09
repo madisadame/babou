@@ -40,6 +40,26 @@ SEUIL_ACCEPTE = 0.85   # on s'arrête dès qu'une prise atteint ce score
 SEUIL_ALERTE = 0.80    # en dessous, le segment part en réécoute humaine
 PRISES = 4
 
+# DÉBIT — CHOIX DU PROPRIÉTAIRE, 09/12/2026.
+#
+# « length_scale » est la durée de chaque phonème. La fiche de la voix la donne
+# à 1,00 ; le propriétaire a trouvé cette lecture trop rapide. Cinq variantes
+# lui ont été soumises à l'écoute (1,00 · 1,25 · 1,45, avec et sans pauses,
+# rapport dans « reecoute/20261209-debit-arabe/ ») et il a retenu 1,45 avec les
+# pauses. 45 % plus lent qu'avant : la ṣalāt ibrāhīmiyya passe de 18,8 à 23,2
+# secondes.
+#
+# RÉSERVE, à garder en tête et non levée : à 1,45 le moteur a perdu l'article
+# « ال » de « الرَّأسِ » sur un segment de trois mots, deux prises de suite, là
+# où il le disait à 1,00. Sur un texte si court la mesure est fragile, mais le
+# défaut s'est répété. La sélection des prises est là pour l'attraper — un
+# segment qui reste sous 0,80 part en réécoute humaine et bloque la publication.
+#
+# Ne pas changer ce réglage sans l'accord du propriétaire : c'est le débit de
+# toute la voix arabe de Babou, et en changer rend tous les audios du catalogue
+# incohérents entre eux.
+DEBIT = float(os.environ.get("BABOU_DEBIT_AR", "1.45"))
+
 
 def mp3(ffmpeg: str, entree: pathlib.Path, sortie: pathlib.Path) -> None:
     subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", str(entree),
@@ -48,7 +68,8 @@ def mp3(ffmpeg: str, entree: pathlib.Path, sortie: pathlib.Path) -> None:
                    check=True)
 
 
-CHAMPS_AUDIO = ["audio_arabe", "moteur_audio_arabe", "score_audio_arabe", "statut_audio_arabe"]
+CHAMPS_AUDIO = ["audio_arabe", "moteur_audio_arabe", "score_audio_arabe", "statut_audio_arabe",
+                "debit_audio_arabe"]
 # « audio_fr » n'est volontairement PAS de la liste : ce script relit le
 # manifeste au moment d'écrire, mais il reporte les champs tels qu'il les a en
 # mémoire — et il efface ceux qui n'y sont pas. Un lot français qui se termine
@@ -125,8 +146,13 @@ def main() -> int:
         # à tout jamais. Constaté le 08/12/2026 : trente-six audios laissés le
         # 07/12 à 17h50 ont ainsi traversé tous les passages suivants sans
         # qu'aucun ne les examine, et sans moteur ni note au manifeste.
+        # Un audio produit à un autre débit n'est pas « déjà présent » : il est
+        # périmé. Sans ce test, le changement de débit du 09/12/2026 n'aurait
+        # touché que les segments sans audio, et le livre aurait mélangé deux
+        # vitesses de lecture d'un chapitre à l'autre.
         if (not force and cible.exists() and cible.stat().st_size > 2048
-                and s.get("score_audio_arabe") is not None):
+                and s.get("score_audio_arabe") is not None
+                and s.get("debit_audio_arabe") == DEBIT):
             s["audio_arabe"] = cible.name
             sautes += 1
             continue
@@ -188,13 +214,18 @@ def main() -> int:
             wav = tmp / f"{s['id']}-{k}.wav"
             subprocess.run([str(PIPER / "env/bin/python"), "-m", "piper",
                             "-m", str(MODELE_AR), "-i", str(tmp / "t.txt"), "-f", str(wav),
-                            "--noise-scale", "0.5", "--noise-w-scale", "0.333"],
+                            "--noise-scale", "0.5", "--noise-w-scale", "0.333",
+                            "--length-scale", str(DEBIT)],
                            check=True, capture_output=True)
             total_prises += 1
             candidat = tmp / f"{s['id']}-{k}.mp3"
             mp3(ffmpeg, wav, candidat)
+            # ctrl.LECTURE : glouton strict. Sans lui, la note du même fichier
+            # change d'un passage à l'autre — voir le commentaire de « LECTURE »
+            # dans controler-audio.py.
             entendu = mlx_whisper.transcribe(str(candidat), path_or_hf_repo=ctrl.MODELE,
-                                             language="ar", verbose=False)["text"].strip()
+                                             language="ar", verbose=False,
+                                             **ctrl.LECTURE)["text"].strip()
             score = ctrl.ressemblance(attendu, ctrl.normaliser(entendu, "ar"))
             if score > meilleur[0]:
                 meilleur = (score, candidat, entendu)
@@ -207,6 +238,10 @@ def main() -> int:
         shutil.copyfile(candidat, cible)
         s["audio_arabe"] = cible.name
         s["moteur_audio_arabe"] = "clartts"
+        # Le débit est consigné sur le segment : c'est lui qui dira plus tard
+        # quels audios ont été produits avant le choix du 09/12/2026 et lesquels
+        # après, sans avoir à les réécouter un par un.
+        s["debit_audio_arabe"] = DEBIT
         s["score_audio_arabe"] = round(score, 3)
         produits += 1
         if score < SEUIL_ALERTE:
