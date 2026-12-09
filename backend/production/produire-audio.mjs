@@ -124,7 +124,22 @@ if (FR) {
     if (!FORCE && (await existe(path.join(AUDIO, nom)))) { s.audio_fr = nom; sautes++; continue; }
     const texte = (s.traduction_fr ?? '').trim();
     if (!texte) { anomalies.push(`${s.id} : pas de traduction française`); continue; }
-    aFaire.push({ id: s.id, tts: texte });
+    // Ce qu'on fait DIRE peut différer de ce qu'on AFFICHE, comme en arabe avec
+    // « arabe_prononciation ». Le livre n'est pas touché : « traduction_fr »
+    // reste ce que le lecteur lit, « traduction_fr_prononciation » n'est que ce
+    // qu'on tend au synthétiseur.
+    //
+    // POURQUOI. Les actes recommandés sont des listes d'infinitifs : « répéter
+    // le lavage trois fois ; ». Sans majuscule ni point, VoxCPM2 croit entrer
+    // au milieu d'une phrase et invente une syllabe d'amorce. Mesuré le
+    // 09/12/2026 sur Irchâd al-Muslimîn, cinq prises sur cinq : « PAS répéter
+    // le lavage », « POINT commencer par le côté droit », « POINTEZ laver les
+    // mains », « POUR INVERSER l'eau sur la tête ». Dans un chapitre de fiqh,
+    // « point commencer » dit à peu près le contraire de « commencer ». Six
+    // segments étaient atteints, et quatre notaient au-dessus du seuil de 80 %
+    // : la note ne voit pas une syllabe de trop devant une longue phrase.
+    const dit = (s.traduction_fr_prononciation ?? texte).trim();
+    aFaire.push({ id: s.id, tts: dit });
   }
   if (aFaire.length) {
     console.log(gras(`\nFrançais — ${aFaire.length} segment(s), voix ${VOIX_FR} (VoxCPM2, local)`));
