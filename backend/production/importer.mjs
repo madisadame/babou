@@ -112,6 +112,31 @@ const publicationDe = (type, id) => {
   return actuel === undefined ? false : actuel;
 };
 
+// ------------------------------- segments incertains dans un chapitre publié
+// Le refus de --publier ne suffit pas. « chapter_segments » n'a pas de colonne
+// « published » : un segment écrit dans un chapitre déjà publié est visible des
+// lecteurs à la seconde où il arrive, sans qu'aucun drapeau n'ait été demandé.
+// Le garde-fou de --publier ne protégeait donc que l'acte de publier, pas
+// l'acte d'écrire dans ce qui est déjà publié. Constaté le 08/12/2026 sur
+// Irchâd al-Muslimîn : les huit chapitres en base étaient publiés, et un import
+// ordinaire aurait mis en ligne quatre passages que la transcription n'a pas pu
+// établir avec certitude. Pour un texte religieux, non.
+const incertainsPublies = [];
+for (const ch of chapitres) {
+  if (!etatPublication.get(`chapter:${ch.id}`)) continue; // chapitre pas encore publié
+  for (const s of ch.segments ?? []) {
+    if (s.statut !== 'valide') incertainsPublies.push({ chapitre: ch.id, segment: s.id, statut: s.statut });
+  }
+}
+if (incertainsPublies.length && APPLIQUER) {
+  console.error(rouge(`\n✖ Import refusé : ${incertainsPublies.length} segment(s) incertain(s) iraient dans un chapitre DÉJÀ PUBLIÉ,`));
+  console.error(rouge('  donc sous les yeux des lecteurs immédiatement.'));
+  for (const x of incertainsPublies) console.error(`   ${x.segment} (statut : ${x.statut})`);
+  console.error('\n  Trois issues : faire valider ces passages, les retirer du manifeste,');
+  console.error('  ou dépublier leur chapitre le temps de les établir.\n');
+  process.exit(1);
+}
+
 // --------------------------------------------------- construction des lignes
 const lignes = { books: [], chapters: [], chapter_segments: [], questions: [], question_choices: [] };
 
@@ -219,6 +244,9 @@ console.log(`  audios     : ${AVEC_AUDIO ? 'téléversés' : 'non touchés (--au
 const dejaPubliees = [...etatPublication.values()].filter(Boolean).length;
 console.log(`  publication: ${publie ? 'TOUT publié (--publier)' : `état conservé (${dejaPubliees} ligne(s) déjà publiée(s) en base, les nouvelles restent en brouillon)`}`);
 if (enAttente.length) console.log(jaune(`  ${enAttente.length} segment(s) en attente de validation humaine`));
+if (incertainsPublies.length) {
+  console.log(rouge(`  dont ${incertainsPublies.length} dans un chapitre DÉJÀ PUBLIÉ — l'import les refusera`));
+}
 console.log('');
 for (const [table, p] of Object.entries(plan)) {
   console.log(`  ${table.padEnd(18)} +${String(p.nouveaux.length).padStart(4)} nouveau(x)` +
