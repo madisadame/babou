@@ -18,7 +18,11 @@
 //
 // Avant la moindre écriture, l'état actuel du livre est sauvegardé dans
 // l'atelier. Les contenus retouchés en administration ne sont jamais écrasés
-// sans --ecraser.
+// sans --ecraser. Ce contrôle s'appuie sur le journal d'empreintes de
+// `etat/empreintes/<slug>.json`, qui consigne pour chaque ligne écrite son
+// empreinte ET les colonnes sur lesquelles elle porte : sans ces colonnes, un
+// champ facultatif qui apparaît au manifeste suffirait à faire passer pour
+// retouchée une ligne intacte.
 
 import { readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
@@ -225,9 +229,23 @@ for (const table of Object.keys(lignes)) {
     const actuel = parId.get(r.id);
     if (!actuel) { nouveaux.push(r); continue; }
     if (identiques(actuel, r, colonnes)) { inchanges.push(r); continue; }
-    const attendue = journal.empreintes?.[`${table}:${r.id}`];
-    if (attendue && empreinte(actuel, colonnes) !== attendue) {
-      conflits.push(`${table} ${r.id} — retouché hors de cette chaîne (administration ?)`);
+    // L'empreinte témoin se relit sur LES COLONNES QUI ONT SERVI À LA POSER,
+    // jamais sur celles que le manifeste produit aujourd'hui. Un champ
+    // facultatif qui apparaît — une couverture, par exemple — élargit le jeu
+    // de colonnes et change l'empreinte : la ligne passerait pour retouchée
+    // alors que personne n'y a touché, et le réflexe deviendrait --ecraser.
+    // Un garde-fou qui crie au loup ne protège plus de rien.
+    const temoin = journal.empreintes?.[`${table}:${r.id}`];
+    if (temoin) {
+      // Journaux d'avant le 10/12/2026 : une simple chaîne, sans ses colonnes.
+      const ancien = typeof temoin === 'string';
+      const attendue = ancien ? temoin : temoin.h;
+      const colonnesTemoin = ancien ? colonnes : temoin.c;
+      if (empreinte(actuel, colonnesTemoin) !== attendue) {
+        conflits.push(`${table} ${r.id} — retouché hors de cette chaîne (administration ?)`
+          + (ancien ? '  [journal ancien, sans colonnes témoins : si un champ vient'
+                    + ' d\'apparaître au manifeste, comparer à la main avant --ecraser]' : ''));
+      }
     }
     modifies.push(r);
   }
@@ -303,10 +321,12 @@ if (PURGER && orphelins.length) {
 const empreintes = {};
 for (const table of ORDRE) {
   for (const r of lignes[table]) {
-    empreintes[`${table}:${r.id}`] = empreinte(r, Object.keys(r).filter((c) => COLONNES[table].includes(c)));
+    const colonnes = Object.keys(r).filter((c) => COLONNES[table].includes(c));
+    empreintes[`${table}:${r.id}`] = { h: empreinte(r, colonnes), c: colonnes };
   }
 }
-await ecrireJson(JOURNAL, { livre: slug, date: new Date().toISOString(), base: URL_PROJET, publie, empreintes });
+// version 2 : chaque empreinte consigne les colonnes sur lesquelles elle porte.
+await ecrireJson(JOURNAL, { version: 2, livre: slug, date: new Date().toISOString(), base: URL_PROJET, publie, empreintes });
 
 console.log(vert(`\n✅ Import terminé.`));
 console.log(`   ${aEcrire} ligne(s) écrite(s) · ${televerses} fichier(s) téléversé(s)${deja ? ` · ${deja} déjà présent(s)` : ''}`);

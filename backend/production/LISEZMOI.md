@@ -85,10 +85,17 @@ read -rs SUPABASE_SERVICE_ROLE_KEY && export SUPABASE_SERVICE_ROLE_KEY
   un segment attend une validation ou dont les droits ne sont pas tranchés.
 - **Sauvegarde avant écriture.** L'état des lignes du livre est écrit dans
   `rapports/sauvegardes/<slug>-<horodatage>.json`.
-- **Anti-écrasement.** Chaque import mémorise l'empreinte de ce qu'il a écrit.
-  Si une ligne a changé en base depuis (retouche dans l'espace
-  d'administration), l'import s'arrête et nomme la ligne. `--ecraser` passe
-  outre, en connaissance de cause.
+- **Anti-écrasement.** Chaque import mémorise l'empreinte de ce qu'il a écrit,
+  **et les colonnes sur lesquelles elle porte**. Si une ligne a changé en base
+  depuis (retouche dans l'espace d'administration), l'import s'arrête et nomme
+  la ligne. `--ecraser` passe outre, en connaissance de cause.
+  Les colonnes sont consignées depuis le 10/12/2026 (journal `version: 2`) :
+  sans elles, un champ facultatif qui apparaît au manifeste — une couverture,
+  par exemple — élargit le jeu de colonnes, change l'empreinte, et fait passer
+  pour retouchée une ligne que personne n'a touchée. Un journal antérieur n'a
+  pas ces colonnes : le contrôle s'y rabat sur le jeu courant, comme avant, et
+  le dit dans son message. Chaque livre repasse en `version: 2` à son import
+  suivant.
 - **Aucune suppression implicite.** Les lignes en base absentes du manifeste
   sont signalées, jamais supprimées sans `--purger`.
 - **Idempotence.** Les identifiants et les chemins de stockage sont
