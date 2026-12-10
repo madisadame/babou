@@ -112,7 +112,7 @@ async function versMp3(entree, sortie) {
   if (!(await existe(sortie))) throw new Error(`conversion vide : ${sortie}`);
 }
 
-let produits = 0, sautes = 0, refuses = 0;
+let produits = 0, sautes = 0, refuses = 0, muets = 0;
 let arabeDelegue = false;
 const anomalies = [];
 
@@ -123,7 +123,21 @@ if (FR) {
     const nom = `${s.id}-fr.mp3`;
     if (!FORCE && (await existe(path.join(AUDIO, nom)))) { s.audio_fr = nom; sautes++; continue; }
     const texte = (s.traduction_fr ?? '').trim();
-    if (!texte) { anomalies.push(`${s.id} : pas de traduction française`); continue; }
+    if (!texte) {
+      // Un segment sans traduction française n'est pas forcément une panne.
+      // « La transmission de l'islam » en compte 25 qui ne portent qu'une
+      // « explication_fr » : du commentaire, que la table ne sait pas sonoriser
+      // et que l'application n'offre pas à écouter. Les compter comme des
+      // anomalies faisait rendre 1 à un lot parfait — mesuré le 10/12/2026,
+      // 27 audios produits sur 27 et pourtant « ⚠ Terminé avec des réserves »,
+      // deux fois 25 avertissements. Un rapport qui crie au loup ne protège
+      // plus de rien, et la sortie en échec est là pour qui enchaîne les
+      // commandes. On ne signale donc que le vrai manque : un segment qui a
+      // son texte arabe mais pas sa traduction, resté à traduire.
+      if ((s.arabe ?? '').trim()) anomalies.push(`${s.id} : texte arabe sans traduction française`);
+      else muets++;
+      continue;
+    }
     // Ce qu'on fait DIRE peut différer de ce qu'on AFFICHE, comme en arabe avec
     // « arabe_prononciation ». Le livre n'est pas touché : « traduction_fr »
     // reste ce que le lecteur lit, « traduction_fr_prononciation » n'est que ce
@@ -151,10 +165,18 @@ if (FR) {
     await execF(path.join(STUDIO, 'env/bin/python'),
       [path.join(STUDIO, 'outils/voix.py'), 'segments', VOIX_FR, listeJson, brut, '--prises', '1'],
       { cwd: STUDIO, maxBuffer: 64 << 20 });
-    for (const s of segments) {
-      const wav = path.join(brut, `${s.id}_v1.wav`);
-      if (!(await existe(wav))) { anomalies.push(`${s.id} : audio français non produit`); continue; }
-      const nom = `${s.id}-fr.mp3`;
+    // Ne reparcourir QUE ce qui a été soumis. Parcourir tous les segments
+    // reconvertissait en MP3 les WAV des segments sautés — dont le MP3 était
+    // déjà là — et comptait chacun comme « produit » : 19 produits et 15 déjà
+    // présents annoncés pour un livre qui n'a que 19 segments (10/12/2026). Et
+    // pour un segment jamais soumis, l'absence de WAV passait pour une panne,
+    // soit un échec annoncé sur un travail jamais demandé.
+    const parId = new Map(segments.map((s) => [s.id, s]));
+    for (const { id } of aFaire) {
+      const s = parId.get(id);
+      const wav = path.join(brut, `${id}_v1.wav`);
+      if (!(await existe(wav))) { anomalies.push(`${id} : audio français non produit`); continue; }
+      const nom = `${id}-fr.mp3`;
       await versMp3(wav, path.join(AUDIO, nom));
       s.audio_fr = nom;
       produits++;
@@ -215,6 +237,7 @@ console.log('');
 // Sans cette distinction, le résumé annoncerait « 0 fichier produit » alors que
 // produire-arabe.py vient d'en produire : un rapport faux est pire que pas de rapport.
 console.log(`  français : ${produits} fichier(s) produit(s) · ${sautes} déjà présent(s)` +
+  (muets ? ` · ${muets} sans traduction (commentaire, muet par construction)` : '') +
   (refuses ? ` · ${jaune(refuses + ' refusé(s) (coranique)')}` : ''));
 if (arabeDelegue) console.log('  arabe    : voir le compte rendu ci-dessus');
 for (const a of anomalies) console.log(jaune(`  ⚠ ${a}`));
