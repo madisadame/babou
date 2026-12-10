@@ -1,0 +1,86 @@
+{
+ "_note": "Exporté de la base le 2026-12-10 par exporter.mjs. Fidèle à la base : réimporté tel quel, il ne change rien.",
+ "livre": {
+  "id": "introduction-l4j20",
+  "titre": "Avant-propos",
+  "titre_arabe": "",
+  "auteur": "",
+  "categorie": "Présentation",
+  "description": "Ici, on vous présente l'application Babou, sa méthode d'enseignement, ses objectifs et les principes sur lesquels repose son contenu.",
+  "position": 0,
+  "vitrine": true,
+  "publie_en_base": true,
+  "droits": {
+   "diffusion_autorisee": false,
+   "source": "à renseigner"
+  }
+ },
+ "chapitres": [
+  {
+   "id": "test-mw5j3",
+   "position": 1,
+   "titre": "Présentation de l'application Babou.",
+   "introduction_fr": "Découvrez l'objectif de l'application, son fonctionnement, les références religieuses utilisées et la manière dont votre apprentissage sera organisé.",
+   "publie_en_base": true,
+   "segments": [
+    {
+     "id": "test-mw5j3-c7jls",
+     "position": 1,
+     "arabe": "بِسْمِ اللَّهِ الرَّحْمٰنِ الرَّحِيمِ\nالحمد لله رب العالمين، والصلاة والسلام على سيدنا محمد، وعلى آله وصحبه أجمعين.\nهْلًا وَسَهْلًا بِكَ فِي تَطْبِيقِ بَابُو.\nهَذَا التَّطْبِيقُ وُضِعَ لِيُسَاعِدَ عَلَى تَعَلُّمِ الْفِقْهِ بِطَرِيقَةٍ مُنَظَّمَةٍ وَمُيَسَّرَةٍ، وَلَا يُغْنِي عَنِ التَّعَلُّمِ عَلَى أَيْدِي الْعُلَمَاءِ وَالْمُعَلِّمِينَ.\nالأَصْلُ الَّذِي يَرْجِعُ إِلَيْهِ الْمُسْلِمُونَ هُوَ الْقُرْآنُ الْكَرِيمُ وَالسُّنَّةُ الصَّحِيحَةُ.\nوَقَدِ اجْتَهَدَ الْعُلَمَاءُ فِي فَهْمِ النُّصُوصِ وَاسْتِنْبَاطِ الْأَحْكَامِ، فَنَشَأَتِ الْمَذَاهِبُ الْفِقْهِيَّةُ الْمَعْرُوفَةُ.\nسَنَتَعَرَّفُ فِي هٰذَا الْكِتَابِ عَلَى الْمَذَاهِبِ الْفِقْهِيَّةِ، وَأَسْبَابِ اخْتِلَافِهَا، وَمَنْهَجِ كُلِّ إِمَامٍ مِنْ أَئِمَّةِ الْإِسْلَامِ. \nوَسَيُرَكِّزُ هٰذَا التَّطْبِيقُ بِصِفَةٍ أَسَاسِيَّةٍ عَلَى الْفِقْهِ الشَّافِعِيِّ، وَهُوَ الْمَذْهَبُ الْمُتَّبَعُ فِي مَايُوتَ وَفِي بِلَادٍ إِسْلَامِيَّةٍ كَثِيرَةٍ، مَعَ احْتِرَامِ جَمِيعِ الْمَذَاهِبِ الْمُعْتَبَرَةِ.",
+     "traduction_fr": "Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux.\nLouange à Allah, Seigneur des mondes. Que la prière et le salut soient sur notre Prophète Muhammad, ainsi que sur sa famille et l'ensemble de ses compagnons.\nBienvenue dans l'application Babou.\nCette application a été conçue pour faciliter l'apprentissage du fiqh de manière progressive et structurée. Elle ne remplace pas l'enseignement dispensé par les savants et les professeurs.\nLa référence première des musulmans est le Noble Coran et la Sunna authentique.\nLes savants ont fourni un effort d'interprétation afin de comprendre les textes et d'en déduire les règles juridiques. C'est ainsi que se sont développées les écoles juridiques connues.\nDans ce livre, nous découvrirons les écoles juridiques, les raisons de certaines divergences et la méthodologie de chacun des grands imams de l'islam.\nCette application mettra principalement l'accent sur le fiqh shaféite, qui est l'école suivie à Mayotte ainsi que dans de nombreux pays musulmans, tout en respectant les autres écoles juridiques reconnues.",
+     "statut": "valide",
+     "source": "base",
+     "audio_fr": "test-mw5j3-c7jls-fr.mp3",
+     "audio_arabe": "test-mw5j3-c7jls-ar.mp3",
+     "moteur_audio_arabe": "clartts",
+     "score_audio_arabe": 0.882,
+     "debit_audio_arabe": 1.45
+    }
+   ],
+   "questions": [
+    {
+     "id": "test-mw5j3-q-dcsb0",
+     "position": 1,
+     "enonce_fr": "Quelles sont les deux sources fondamentales de l'islam ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Dieu nous dit dans la sourate An-Nisâ' (4), verset 59  \"Ô vous qui avez cru ! Obéissez à Allah, obéissez au Messager et à ceux d'entre vous qui détiennent l'autorité. Puis, si vous divergez en quoi que ce soit, renvoyez-le à Allah et au Messager, si vous croyez en Allah et au jour dernier\"",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Les avis des savants et les coutumes."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Les livres d'histoire et les biographies."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Le Coran et la Sunna authentique."
+      }
+     ]
+    },
+    {
+     "id": "test-mw5j3-q-8v6oe",
+     "position": 2,
+     "enonce_fr": "Quel est l'objectif principal de l'application Babou ?",
+     "bonne_reponse": "b",
+     "explication_fr": "Babou est un outil pédagogique destiné à accompagner l'apprentissage, sans remplacer les enseignants.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Étudier uniquement l'histoire de l'islam."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Faciliter l'apprentissage du fiqh de manière progressive."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Remplacer les savants."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3535 @@
+{
+  "_note": "Manifeste créé le 09/12/2026. Livre NOUVEAU : il n'existe pas en base. Les identifiants sont donc posés ici et deviendront ceux de la base au premier import. Travailler en brouillon (published = false) : la bascule en production est une décision du propriétaire. LE VOLUME RELIE DEUX OUVRAGES DE DEUX AUTEURS DIFFÉRENTS ; ils sont traités comme deux livres distincts dans Babou, parce qu'une fiche ne porte qu'un auteur et qu'attribuer la Safînat as-Salât à Sâlim ibn Sumayr serait faux. Choix réversible.",
+  "livre": {
+    "id": "safinat-as-salat",
+    "titre": "Safînat as-Salât — Le navire de la prière",
+    "titre_arabe": "متن سفينة الصلاة",
+    "auteur": "السيد عبد الله بن عمر الحضرمي — Sayyid 'Abdallâh ibn 'Umar al-Hadramî",
+    "categorie": "Fiqh — La prière (école chaféite).",
+    "description": "Safînat as-Salât est relié à la suite de Safînat an-Najâ dans la même édition, mais c'est l'ouvrage d'un autre auteur. Il reprend la prière en détail : le sens des deux attestations de foi, les conditions, les piliers, ce qui l'annule, puis la prière récitée d'un bout à l'autre, des invocations d'ouverture jusqu'au salut final.\n\nLà où la Safîna énumère, celui-ci explique et fait réciter.",
+    "langue_origine": "arabe",
+    "ecole": "chaféite",
+    "niveau": "débutant",
+    "position": 6,
+    "vitrine": false,
+    "publie_en_base": false,
+    "droits": {
+      "diffusion_autorisee": true,
+      "_statut": "TRANCHÉ PAR LE PROPRIÉTAIRE le 10/12/2026, en réponse à la question posée en fin de lot : « Droits acquis ». C'est la déclaration du propriétaire ; aucune pièce justificative n'a été transmise à cette chaîne de production, et aucune n'est inventée ici. Le propriétaire répond de ce point.",
+      "texte": "Le matn est ancien et tombé dans le domaine public. L'ÉDITION ne l'est pas : mise en page, vocalisation, numérotation et traduction française en regard sont l'œuvre de l'éditeur (مكتبة إشاعة الإسلام / الإمام الشافعي للنشر) et restent protégées.",
+      "traduction": "La traduction française de Babou est entièrement la nôtre. La traduction imprimée en regard dans le volume n'est NI recopiée, NI démarquée, NI prise pour base. Elle peut servir de contrôle après coup, jamais de source.",
+      "source": "Volume bilingue arabe-français, مكتبة إشاعة الإسلام, photographié par le propriétaire le 09/12/2026."
+    },
+    "source_edition": {
+      "editeur": "مكتبة إشاعة الإسلام · الإمام الشافعي للنشر",
+      "pages_photographiees": "38 à 60, de deux en deux ; le volume se clôt sur « تم الكتاب والحمد لله رب العالمين »"
+    },
+    "_decision_coran": "DÉCISION DU PROPRIÉTAIRE, 09/12/2026 : « Garde-les sans voix, comme les versets du premier livre. » Les trois passages coraniques de ce volume restent SANS VOIX ARABE. Ils sont marqués coran: true, la chaîne refusera de les synthétiser, et ils attendent une récitation authentique aux droits vérifiés — exactement le traitement des versets 18 et 19 d'al-Jāthiya dans le premier livre. L'audio FRANÇAIS de la traduction reste produit : c'est une traduction, pas une récitation. PASSAGES CONCERNÉS : Safînat an-Najâ p.18, le fasl des redoublements de la Fâtiha, qui cite la sourate mot à mot ; Safînat as-Salât p.58, la Fâtiha en entier dans l'ordre de la prière ; Safînat as-Salât p.60, « رَبَّنَا آتِنَا فِى الدُّنْيَا حَسَنَةً... », al-Baqara 201, à l'intérieur d'une invocation. NE PAS ROUVRIR sans un nouvel accord du propriétaire.",
+    "_statut_publication": "EN ATTENTE DE COUVERTURE, décision du propriétaire le 10/12/2026 : « Attends les couvertures. » Les droits de diffusion sont acquis et le contenu est conforme ; la mise en ligne est suspendue au seul fait qu'aucune couverture n'existe en base pour ce livre, et qu'il s'afficherait avec un cadre vide à côté des quatre livres illustrés. NE PAS LANCER `importer.mjs --publier` avant que `books.cover_url` soit renseigné EN BASE (à vérifier en base, pas dans l'atelier) et que le propriétaire ait dit de publier. Les deux restent des conditions distinctes.",
+    "couverture": "couvertures/proposition-matn.png",
+    "_couverture": "Variante B — « la sobriété d'un matn », papier crème et encre, choisie par le propriétaire le 10/12/2026 parmi quatre propositions. Dessin et mise en page originaux, faits pour Babou : rien n'est repris d'une édition imprimée. 1200x1600, soit le 3:4 exact qu'affiche l'application, donc rien n'est rogné. Les trois autres propositions restent dans couvertures/ si l'on veut revenir dessus."
+  },
+  "chapitres": [
+    {
+      "id": "safinat-as-salat-ch01",
+      "position": 1,
+      "titre": "Le sens des deux attestations.",
+      "introduction_fr": "Avant d'apprendre à prier, dit l'auteur, il faut savoir ce que l'on dit quand on prononce les deux attestations. Il en donne le contenu mot à mot : non pas une formule à répéter, mais une chose à savoir, à tenir pour vraie dans son cœur, et à énoncer devant autrui. Le chapitre se ferme sur une invocation pour les lecteurs et leurs familles.",
+      "publie_en_base": false,
+      "segments": [
+        {
+          "id": "safinat-as-salat-ch01-s01",
+          "position": 1,
+          "page": 38,
+          "arabe": "بسم الله الرحمن الرحيم",
+          "traduction_fr": "Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "coran": false,
+          "_decision_coran": "Même traitement que les basmalas des autres livres, tranché par le propriétaire le 09/12/2026 : en tête d'un ouvrage, c'est une tasmiya, formule d'ouverture, et non une récitation. Elle est donc synthétisée.",
+          "_note_vocalisation": "valider.mjs signale « texte peu vocalisé ». Ce n'est pas une omission : l'édition imprime la basmala SANS vocalisation, en caractères plus maigres, comme elle le fait pour les titres. Vérifié sur la photographie de la page 38. Ne pas ajouter de voyelles que l'éditeur n'a pas mises.",
+          "audio_arabe": "safinat-as-salat-ch01-s01-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch01-s01-fr.mp3",
+          "_duree_audio_fr": 5.12
+        },
+        {
+          "id": "safinat-as-salat-ch01-s02",
+          "position": 2,
+          "page": 38,
+          "arabe": "اَلْحَمْدُ للهِ رَبِّ الْعَالَمِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ",
+          "traduction_fr": "Louange à Allah, Seigneur des mondes. Que la prière et la paix soient sur notre maître Muhammad, sur sa famille et sur tous ses compagnons.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch01-s02-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.923,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch01-s02-fr.mp3",
+          "_duree_audio_fr": 8.16
+        },
+        {
+          "id": "safinat-as-salat-ch01-s03",
+          "position": 3,
+          "page": 38,
+          "arabe": "أَوَّلُ مَا يَجِبُ عَلَى كُلِّ مُسْلِمٍ اعْتِقَادُ مَعْنَى الشَّهَادَتَيْنِ وَتَصْمِيمُ قَلْبِهِ عَلَيْهِ",
+          "traduction_fr": "La première chose qui s'impose à tout musulman est de croire au sens des deux attestations et d'en affermir son cœur.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "L'auteur ouvre par là : avant les gestes, la compréhension. Prononcer sans savoir ce qu'on dit ne suffit pas.",
+          "audio_arabe": "safinat-as-salat-ch01-s03-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.917,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch01-s03-fr.mp3",
+          "_duree_audio_fr": 7.36
+        },
+        {
+          "id": "safinat-as-salat-ch01-s04",
+          "position": 4,
+          "page": 38,
+          "arabe": "وَمَعْنَى أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ أَعْلَمُ وَأَعْتَقِدُ بِقَلْبِى وَأُبَيِّنُ لِغَيْرِى أَنْ لَا مَعْبُودَ بِحَقٍّ فِى الْوُجُودِ إِلَّا اللهُ وَأَنَّهُ غَنِىٌّ عَمَّا سِوَاهُ مُفْتَقِرٌ إِلَيْهِ كُلُّ مَاعَدَاهُ",
+          "traduction_fr": "Le sens de « j'atteste qu'il n'y a de divinité qu'Allah » est : je sais, je tiens pour vrai dans mon cœur, et je l'énonce devant autrui, que rien dans l'existence ne mérite d'être adoré en vérité sinon Allah ; qu'Il se passe de tout ce qui n'est pas Lui, et que tout ce qui n'est pas Lui a besoin de Lui.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Trois verbes : savoir, croire, dire. L'attestation engage l'intelligence, le cœur et la parole.",
+          "audio_arabe": "safinat-as-salat-ch01-s04-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.842,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch01-s04-fr.mp3",
+          "_duree_audio_fr": 15.68
+        },
+        {
+          "id": "safinat-as-salat-ch01-s05",
+          "position": 5,
+          "page": 38,
+          "arabe": "مُتَّصِفٌ بِكُلِّ كَمَالٍ مُنَزَّهٌ عَنْ كُلِّ نَقْصٍ وَمَا خَطَرَ بِالْبَالِ، لَمْ يَتَّخِذْ صَاحِبَةً وَلَا وَلَداً وَلَا يُمَاثِلُ فِى ذَاتِهِ وَصِفَاتِهِ وَأَفْعَالِهِ أَحَداً",
+          "traduction_fr": "Qu'Il possède toute perfection et qu'Il est au-dessus de tout manque, et au-dessus de tout ce qui peut venir à l'esprit ; qu'Il n'a pris ni compagne ni enfant, et que nul ne Lui ressemble, ni dans Son être, ni dans Ses attributs, ni dans Ses actes.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "« Au-dessus de tout ce qui peut venir à l'esprit » : toute image qu'on se fait de Lui est déjà en deçà de ce qu'Il est.",
+          "audio_arabe": "safinat-as-salat-ch01-s05-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.955,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch01-s05-fr.mp3",
+          "_duree_audio_fr": 13.76
+        },
+        {
+          "id": "safinat-as-salat-ch01-s06",
+          "position": 6,
+          "page": 38,
+          "arabe": "وَمَعْنَى أَشْهَدُ أَنَّ مُحَمَّداً رَسُولُ اللهِ أَعْلَمُ وَأَعْتَقِدُ بِقَلْبِى وَأُبَيِّنُ لِغَيْرِى أَنَّ سَيِّدَنَا مُحَمَّدَ بْنَ عَبْدِ اللهِ عَبْدُ اللهِ رَسُولُهُ إِلَى كَافَّةِ الْخَلْقِ صَادِقٌ فِى كُلِّ مَا أَخْبَرَ بِهِ",
+          "traduction_fr": "Le sens de « j'atteste que Muhammad est le Messager d'Allah » est : je sais, je tiens pour vrai dans mon cœur, et je l'énonce devant autrui, que notre maître Muhammad, fils de 'Abdallâh, est le serviteur d'Allah et Son messager envoyé à toute la création, véridique en tout ce qu'il a annoncé.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch01-s06-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.828,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch01-s06-fr.mp3",
+          "_duree_audio_fr": 16.48
+        },
+        {
+          "id": "safinat-as-salat-ch01-s07",
+          "position": 7,
+          "page": 38,
+          "arabe": "يَجِبُ عَلَى كَافَّةِ الْخَلْقِ تَصْدِيقُهُ وَمُتَابَعَتُهُ وَيَحْرُمُ عَلَيْهِمْ تَكْذِيبُهُ وَمُخَالَفَتُهُ فَمَنْ كَذَّبَهُ فَهُوَ ظَالِمٌ كَافِرٌ وَمَنْ خَالَفَهُ فَهُوَ عَاصٍ خَاسِرٌ",
+          "traduction_fr": "Il incombe à toute la création de le croire et de le suivre, et il leur est interdit de le démentir et de s'opposer à lui. Qui le dément est injuste et mécréant ; qui s'oppose à lui est désobéissant et perdant.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "L'auteur distingue nettement les deux : démentir n'est pas la même chose que désobéir, et la conséquence n'est pas la même.",
+          "audio_arabe": "safinat-as-salat-ch01-s07-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.95,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch01-s07-fr.mp3",
+          "_duree_audio_fr": 11.2
+        },
+        {
+          "id": "safinat-as-salat-ch01-s08",
+          "position": 8,
+          "page": "38-40",
+          "arabe": "وَفَّقَنَا اللهُ لِكَمَالِ مُتَابَعَتِهِ وَرَزَقَنَا كَمَالَ التَّمَسُّكِ بِسُنَّتِهِ وَجَعَلَنَا مِمَّنْ يُحْيِى أَحْكَامَ شَرِيعَتِهِ وَتَوَفَّانَا عَلَى مِلَّتِهِ وَحَشَرَنَا فِى زُمْرَتِهِ وَوَالِدَيْنَا وَأَوْلَادَنَا وَإِخْوَانَنَا وَأَحْبَابَنَا وَجَمِيعَ الْمُسْلِمِينَ آمِينَ",
+          "traduction_fr": "Qu'Allah nous accorde de le suivre parfaitement, nous donne de nous attacher pleinement à sa voie, et fasse de nous de ceux qui font vivre les règles de sa loi ; qu'Il nous rappelle à Lui dans sa religion et nous rassemble dans son groupe, nous, nos parents, nos enfants, nos frères, ceux que nous aimons et tous les musulmans. Amen.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch01-s08-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.923,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch01-s08-fr.mp3",
+          "_duree_audio_fr": 16.64
+        }
+      ],
+      "questions": [
+        {
+          "id": "safinat-as-salat-ch01-q01",
+          "position": 1,
+          "enonce_fr": "Quelle est la première chose qui s'impose au musulman, selon l'auteur ?",
+          "bonne_reponse": "c",
+          "explication_fr": "Avant les gestes, la compréhension.",
+          "segment_source": "safinat-as-salat-ch01-s03",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Apprendre à prier"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Apprendre l'arabe"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Croire au sens des deux attestations"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch01-q02",
+          "position": 2,
+          "enonce_fr": "L'attestation engage, selon l'auteur :",
+          "bonne_reponse": "b",
+          "explication_fr": "Trois verbes : je sais, je crois, je l'énonce.",
+          "segment_source": "safinat-as-salat-ch01-s04",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. La parole seulement"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Le savoir, le cœur et la parole"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Le cœur seulement"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch01-q03",
+          "position": 3,
+          "enonce_fr": "« Il n'y a de divinité qu'Allah » signifie :",
+          "bonne_reponse": "b",
+          "explication_fr": "C'est la définition donnée par l'auteur.",
+          "segment_source": "safinat-as-salat-ch01-s04",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Qu'aucun autre être n'existe"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Que rien dans l'existence ne mérite d'être adoré en vérité sinon Allah"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Qu'il ne faut adorer qu'une divinité à la fois"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch01-q04",
+          "position": 4,
+          "enonce_fr": "« Au-dessus de tout ce qui peut venir à l'esprit » veut dire :",
+          "bonne_reponse": "c",
+          "explication_fr": "C'est la portée de cette formule.",
+          "segment_source": "safinat-as-salat-ch01-s05",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Qu'Il est très grand"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Qu'on ne doit pas penser à Lui"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Que toute image qu'on se fait de Lui est en deçà de ce qu'Il est"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch01-q05",
+          "position": 5,
+          "enonce_fr": "Démentir le Prophète ﷺ et lui désobéir :",
+          "bonne_reponse": "a",
+          "explication_fr": "Qui dément est mécréant ; qui désobéit est désobéissant.",
+          "segment_source": "safinat-as-salat-ch01-s07",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Ne sont pas la même chose, et la conséquence diffère"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Reviennent au même"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Sont tous deux sans conséquence"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch01-q06",
+          "position": 6,
+          "enonce_fr": "Pour qui l'auteur invoque-t-il à la fin du chapitre ?",
+          "bonne_reponse": "a",
+          "explication_fr": "L'invocation s'élargit jusqu'à tous les musulmans.",
+          "segment_source": "safinat-as-salat-ch01-s08",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Pour lui, sa famille, ceux qu'il aime et tous les musulmans"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Pour lui seul"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Pour les savants"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safinat-as-salat-ch02",
+      "position": 2,
+      "titre": "La pureté du vêtement, du corps et du lieu.",
+      "introduction_fr": "L'auteur annonce son programme — les conditions, les piliers, ce qui annule — puis entre dans la première condition, la plus longue du livre. Il énumère les souillures, dit comment chacune se lave, combien de fois, et avec quoi. Vous y trouverez la règle des sept lavages pour le chien et le porc, et celle des deux qulla pour l'eau.",
+      "publie_en_base": false,
+      "segments": [
+        {
+          "id": "safinat-as-salat-ch02-s01",
+          "position": 1,
+          "page": 40,
+          "arabe": "ثُمَّ يَجِبُ عَلَيْهِ أَنْ يَتَعَلَّمَ شُرُوطَ الصَّلَاةِ وَأَرْكَانَهَا وَمُبْطِلَاتِهَا فَشُرُوطُهَا اثْنَا عَشَرَ",
+          "traduction_fr": "Il lui incombe ensuite d'apprendre les conditions de la prière, ses piliers et ce qui l'annule. Ses conditions sont au nombre de douze.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Douze conditions ici, contre huit dans la Safîna : les deux auteurs ne découpent pas de la même manière, sans se contredire.",
+          "audio_arabe": "safinat-as-salat-ch02-s01-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.909,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch02-s01-fr.mp3",
+          "_duree_audio_fr": 8.0
+        },
+        {
+          "id": "safinat-as-salat-ch02-s02",
+          "position": 2,
+          "page": 40,
+          "arabe": "(الأَوَّلُ) طَهَارَةُ الثَّوْبِ وَالْبَدَنِ وَالْمَكَانِ مِنَ النَّجَاسَاتِ وَهِىَ الْخَمْرُ وَالْبَوْلُ وَالْغَائِطُ وَالرَّوْثُ وَالدَّمُ وَالْقَيْحُ وَالْقَىْءُ وَالْكَلْبُ وَالْخِنْزِيرُ وَفَرْعُ أَحَدِهِمَا وَالْمَيْتَةُ وَشَعْرُهَا وَظِلْفُهَا وَجِلْدُهَا وَعَظْمُهَا إِلَّا مَيْتَةَ الآدَمِىِّ وَالسَّمَكِ وَالْجَرَادِ وَالْمُذَكَّاةَ الْمُبَاحِ أَكْلُهَا",
+          "traduction_fr": "La première : la pureté du vêtement, du corps et du lieu, à l'égard des souillures. Ce sont : le vin ; l'urine ; les excréments ; la fiente ; le sang ; le pus ; le vomi ; le chien ; le porc ; ce qui naît de l'un d'eux ; la bête morte, avec son poil, son sabot, sa peau et ses os — à l'exception du corps humain, du poisson, de la sauterelle, et de la bête égorgée dont la chair est permise.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "« La bête morte » désigne l'animal mort sans avoir été égorgé selon les règles.",
+          "audio_arabe": "safinat-as-salat-ch02-s02-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.844,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch02-s02-fr.mp3",
+          "_duree_audio_fr": 23.36
+        },
+        {
+          "id": "safinat-as-salat-ch02-s03",
+          "position": 3,
+          "page": 40,
+          "arabe": "فَمَتَى لَاقَتْ هَذِهِ النَّجَاسَاتُ ثَوْبَ الإِنْسَانِ أَوْ بَدَنَهُ أَوْ مُصَلَّاهُ أَوْ غَيْرَهَا مِنَ الْجَامِدَاتِ مَعَ رُطُوبَةٍ فِيهَا أَوْ فِى مُلَاقِيهَا فَإِنْ كَانَ لَهَا طَعْمٌ أَوْ لَوْنٌ أَوْ رِيحٌ وَجَبَ غَسْلُهَا حَتَّى يَزُولَ",
+          "traduction_fr": "Dès que ces souillures touchent le vêtement, le corps, le tapis de prière ou toute autre chose solide, avec de l'humidité sur elles ou sur ce qu'elles touchent, alors si elles ont un goût, une couleur ou une odeur, il faut laver jusqu'à ce que cela disparaisse.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "L'humidité est la condition de la transmission : deux choses sèches qui se touchent ne se souillent pas l'une l'autre.",
+          "audio_arabe": "safinat-as-salat-ch02-s03-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.844,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch02-s03-fr.mp3",
+          "_duree_audio_fr": 13.92
+        },
+        {
+          "id": "safinat-as-salat-ch02-s04",
+          "position": 4,
+          "page": 40,
+          "arabe": "ثُمَّ يَزِيدُ فِى نَجَاسَةِ الْكَلْبِ وَالْخِنْزِيرِ سِتَّ غَسَلَاتٍ وَاحِدَةً مِنْهَا مَمْزُوجَةً بِتُرَابٍ طَهُورٍ وَإِنْ لَمْ يَكُنْ لَهَا طَعْمٌ وَرِيحٌ وَلَوْنٌ إِنْ كَانَتْ مِنَ الْكَلْبِ وَالْخِنْزِيرِ غَسَلَهَا سَبْعَ غَسَلَاتٍ وَاحِدَةً مِنْهَا مَمْزُوجَةً بِتُرَابٍ طَهُورٍ وَإِنْ كَانَتْ مِنْ غَيْرِهِمَا غَسَلَهَا مَرَّةً وَاحِدَةً",
+          "traduction_fr": "Puis il ajoute, pour la souillure du chien et du porc, six lavages, dont un mêlé de terre purifiante. Et si la souillure n'a ni goût, ni odeur, ni couleur : si elle vient du chien ou du porc, il la lave sept fois, dont une fois avec de la terre purifiante ; si elle vient d'autre chose, il la lave une seule fois.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch02-s04-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.975,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch02-s04-fr.mp3",
+          "_duree_audio_fr": 18.4
+        },
+        {
+          "id": "safinat-as-salat-ch02-s05",
+          "position": 5,
+          "page": "40-42",
+          "arabe": "وَيَجِبُ صَبُّ الْمَاءِ عَلَى الْمُتَنَجِّسِ إِذَا كَانَ الْمَاءُ دُونَ الْقُلَّتَيْنِ فَإِنْ أَدْخَلَ الْمُتَنَجِّسَ فِيهِ لَمْ يَطْهُرْ وَتَنَجَّسَ الْمَاءُ وَمُلَاقِيهِ",
+          "traduction_fr": "Il faut verser l'eau sur l'objet souillé lorsque l'eau est en deçà de deux qulla. Si au contraire on plonge l'objet souillé dans cette eau, il ne devient pas pur : c'est l'eau qui devient impure, et ce qu'elle touche avec elle.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Le sens est pratique : avec peu d'eau, on verse, on ne trempe pas.",
+          "audio_arabe": "safinat-as-salat-ch02-s05-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.842,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch02-s05-fr.mp3",
+          "_duree_audio_fr": 13.12
+        },
+        {
+          "id": "safinat-as-salat-ch02-s06",
+          "position": 6,
+          "page": "40-42",
+          "arabe": "وَيَجِبُ عَلَيْهِ الِاسْتِبْرَاءُ مِنَ الْبَوْلِ حَتَّى يَغْلِبَ عَلَى ظَنِّهِ أَنَّهُ لَا يَعُودُ وَلَا يَخْرُجُ ثُمَّ يَسْتَنْجِى وَيُرْخِى دُبُرَهُ حَتَّى يَغْسِلَ مَافِى طَبَقَاتِهِ مِنَ النَّجَاسَةِ وَيَدْلُكُهُ حَتَّى يَغْلِبَ عَلَى ظَنِّهِ زَوَالُ طَعْمِ النَّجَاسَةِ وَلَوْنِهَا وَرِيحِهَا",
+          "traduction_fr": "Il doit s'assurer que l'urine a cessé, jusqu'à avoir la forte présomption qu'elle ne revient ni ne sort plus. Puis il se nettoie, en relâchant l'anus de manière à laver la souillure logée dans ses plis, et il frotte jusqu'à avoir la forte présomption que le goût, la couleur et l'odeur de la souillure ont disparu.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch02-s06-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.912,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch02-s06-fr.mp3",
+          "_duree_audio_fr": 16.0
+        },
+        {
+          "id": "safinat-as-salat-ch02-s07",
+          "position": 7,
+          "page": 42,
+          "arabe": "وَمَتَى لَاقَتِ النَّجَاسَاتُ الْمَذْكُورَةُ الْمَاءَ فَإِنْ كَانَ قُلَّتَيْنِ لَمْ يَنْجُسْ إِلَّا إِنْ غَيَّرَتْ طَعْمَهُ أَوْ لَوْنَهُ أَوْ رِيحَهُ وَيَطْهُرُ بِزَوَالِ التَّغَيُّرِ وَإِنْ كَانَ أَقَلَّ مِنْهَا يَنْجُسُ بِالْمُلَاقَاةِ وَإِنْ لَمْ يَتَغَيَّرْ وَيَطْهُرُ بِبُلُوغِهِ قُلَّتَيْنِ",
+          "traduction_fr": "Quand ces souillures touchent de l'eau : si l'eau atteint deux qulla, elle ne devient pas impure, sauf si elles en changent le goût, la couleur ou l'odeur — et elle redevient pure dès que ce changement disparaît. Si elle est en deçà, elle devient impure au seul contact, même sans changer, et elle redevient pure dès qu'elle atteint deux qulla.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Deux qulla font environ deux cents litres. Remarquez la seconde règle : il suffit d'ajouter de l'eau jusqu'à ce volume pour que le tout redevienne pur.",
+          "audio_arabe": "safinat-as-salat-ch02-s07-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.848,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch02-s07-fr.mp3",
+          "_duree_audio_fr": 17.28
+        },
+        {
+          "id": "safinat-as-salat-ch02-s08",
+          "position": 8,
+          "page": 42,
+          "arabe": "وَمَتَى لَاقَتِ النَّجَاسَاتُ الْمَذْكُورَةُ مَائِعاً غَيْرَ الْمَاءِ تَنْجُسُ بِمُلَاقَاتِهَا قَلِيلًا أَوْ كَثِيراً تَغَيَّرَ أَوْ لَمْ يَتَغَيَّرْ وَلَا يَطْهُرُ قَطُّ",
+          "traduction_fr": "Et quand ces souillures touchent un liquide autre que l'eau, celui-ci devient impur au seul contact, qu'il y en ait peu ou beaucoup, qu'il change ou non — et il ne redevient jamais pur.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Seule l'eau se purifie en se renouvelant. L'huile, le lait ou le miel souillés le restent.",
+          "audio_arabe": "safinat-as-salat-ch02-s08-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.895,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch02-s08-fr.mp3",
+          "_duree_audio_fr": 9.6
+        }
+      ],
+      "questions": [
+        {
+          "id": "safinat-as-salat-ch02-q01",
+          "position": 1,
+          "enonce_fr": "Combien de conditions la prière exige-t-elle, selon cet ouvrage ?",
+          "bonne_reponse": "c",
+          "explication_fr": "Huit dans la Safîna, douze ici : deux découpages du même sujet.",
+          "segment_source": "safinat-as-salat-ch02-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Huit"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Dix-neuf"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Douze"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch02-q02",
+          "position": 2,
+          "enonce_fr": "Laquelle de ces dépouilles n'est PAS une souillure ?",
+          "bonne_reponse": "a",
+          "explication_fr": "Le poisson et la sauterelle sont exceptés.",
+          "segment_source": "safinat-as-salat-ch02-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Le poisson mort"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. L'os d'une bête morte"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Le poil d'une bête morte"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch02-q03",
+          "position": 3,
+          "enonce_fr": "Deux choses sèches qui se touchent :",
+          "bonne_reponse": "b",
+          "explication_fr": "L'humidité est la condition de la transmission.",
+          "segment_source": "safinat-as-salat-ch02-s03",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Se souillent toujours"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Ne se souillent pas l'une l'autre"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Se souillent si l'une est un vêtement"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch02-q04",
+          "position": 4,
+          "enonce_fr": "Combien de lavages pour une souillure de chien sans goût, odeur ni couleur ?",
+          "bonne_reponse": "a",
+          "explication_fr": "Dont une fois avec de la terre purifiante.",
+          "segment_source": "safinat-as-salat-ch02-s04",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Sept"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Trois"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Une"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch02-q05",
+          "position": 5,
+          "enonce_fr": "Avec une eau en deçà de deux qulla, il faut :",
+          "bonne_reponse": "b",
+          "explication_fr": "Plonger l'objet rendrait l'eau impure sans purifier l'objet.",
+          "segment_source": "safinat-as-salat-ch02-s05",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Plonger l'objet souillé"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Verser l'eau sur l'objet souillé"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Attendre que l'eau augmente"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch02-q06",
+          "position": 6,
+          "enonce_fr": "Une petite eau devenue impure peut redevenir pure :",
+          "bonne_reponse": "c",
+          "explication_fr": "C'est la règle que donne l'auteur.",
+          "segment_source": "safinat-as-salat-ch02-s07",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Si on la fait bouillir"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Jamais"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Si on l'augmente jusqu'à deux qulla"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch02-q07",
+          "position": 7,
+          "enonce_fr": "De l'huile souillée :",
+          "bonne_reponse": "b",
+          "explication_fr": "Seule l'eau se purifie en se renouvelant.",
+          "segment_source": "safinat-as-salat-ch02-s08",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Redevient pure si on l'augmente"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Ne redevient jamais pure"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Redevient pure en la filtrant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safinat-as-salat-ch03",
+      "position": 3,
+      "titre": "Les ablutions, et ce qui les défait.",
+      "introduction_fr": "La deuxième condition de la prière est d'être purifié par les ablutions ou par le bain rituel. L'auteur reprend les six obligations des ablutions, mais avec plus de précision que la Safîna : il dit où commence le visage et où il finit, ce qu'il faut faire quand la barbe est épaisse, et pourquoi il faut dépasser un peu les limites de chaque membre.",
+      "publie_en_base": false,
+      "segments": [
+        {
+          "id": "safinat-as-salat-ch03-s01",
+          "position": 1,
+          "page": 42,
+          "arabe": "(الثَّانِى) طَهَارَةٌ بِالْوُضُوءِ وَالْغُسْلِ. أَمَّا الْوُضُوءُ فَفُرُوضُهُ سِتَّةٌ: الأَوَّلُ نِيَّةُ الطَّهَارَةِ لِلصَّلَاةِ أَوْ رَفْعِ الْحَدَثِ أَوْ نَحْوِهِمَا بِالْقَلْبِ مَعَ أَوَّلِ غَسْلِ الْوَجْهِ",
+          "traduction_fr": "La deuxième condition : la purification par les ablutions et par le bain rituel. Quant aux ablutions, elles ont six obligations. La première : l'intention de se purifier pour la prière, ou de lever l'impureté, ou quelque chose d'approchant — intention formée dans le cœur, au moment de laver la première partie du visage.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch03-s01-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.955,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch03-s01-fr.mp3",
+          "_duree_audio_fr": 18.4
+        },
+        {
+          "id": "safinat-as-salat-ch03-s02",
+          "position": 2,
+          "page": 42,
+          "arabe": "الثَّانِى غَسْلُ الْوَجْهِ مَعَ مَبْدَإِ تَسْطِيحِ الْجَبْهَةِ إِلَى مُنْتَهَى الذَّقَنِ وَمِنَ الأُذُنِ إِلَى الأُذُنِ إِلَّا بَاطِنَ لِحْيَةِ الرَّجُلِ وَعَارِضَيْهِ الْكَثِيفَيْنِ",
+          "traduction_fr": "La deuxième : laver le visage, depuis l'endroit où le front devient plat jusqu'au bas du menton, et d'une oreille à l'autre — à l'exception de l'intérieur de la barbe de l'homme et de ses favoris, lorsqu'ils sont épais.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Quand la barbe est épaisse, laver sa surface suffit ; quand elle est clairsemée, l'eau doit atteindre la peau en dessous.",
+          "audio_arabe": "safinat-as-salat-ch03-s02-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.821,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch03-s02-fr.mp3",
+          "_duree_audio_fr": 11.52
+        },
+        {
+          "id": "safinat-as-salat-ch03-s03",
+          "position": 3,
+          "page": 42,
+          "arabe": "الثَّالِثُ غَسْلُ الْيَدَيْنِ مَعَ الْمِرْفَقَيْنِ. الرَّابِعُ مَسْحُ أَقَلِّ شَىْءٍ مِنْ بَشَرَةِ الرَّأْسِ أَوْ مِنْ شَعْرِهِ إِذَا لَمْ يَخْرُجِ الْمَمْسُوحُ مِنْهُ بِالْمَدِّ عَنْ حَدِّ الرَّأْسِ",
+          "traduction_fr": "La troisième : laver les mains, les coudes compris. La quatrième : essuyer la plus petite partie de la peau de la tête, ou de ses cheveux — à condition que la mèche essuyée, une fois tirée, ne dépasse pas les limites de la tête.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "La précision sur les cheveux a son utilité : essuyer une longue mèche qui pend au-delà de la tête ne vaut pas, car ce n'est plus la tête qu'on essuie.",
+          "audio_arabe": "safinat-as-salat-ch03-s03-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.936,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch03-s03-fr.mp3",
+          "_duree_audio_fr": 13.12
+        },
+        {
+          "id": "safinat-as-salat-ch03-s04",
+          "position": 4,
+          "page": 42,
+          "arabe": "الْخَامِسُ غَسْلُ الرِّجْلَيْنِ مَعَ الْكَعْبَيْنِ السَّادِسُ تَرْتِيبُهُ كَمَا ذَكَرْنَاهُ",
+          "traduction_fr": "La cinquième : laver les pieds, les chevilles comprises. La sixième : l'ordre, tel que nous venons de l'énoncer.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch03-s04-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch03-s04-fr.mp3",
+          "_duree_audio_fr": 8.0
+        },
+        {
+          "id": "safinat-as-salat-ch03-s05",
+          "position": 5,
+          "page": 42,
+          "arabe": "وَيَجِبُ فِى الْوَجْهِ وَالْيَدَيْنِ وَالرِّجْلَيْنِ غَسْلُ جُزْءٍ فَوْقَ حُدُودِهَا مِنْ جَمِيعِ جَوَانِبِهَا وَأَنْ يَجْرِىَ الْمَاءُ بِطَبْعِهِ عَلَى جَمِيعِ أَجْزَائِهَا",
+          "traduction_fr": "Pour le visage, les mains et les pieds, il faut laver un peu au-delà de leurs limites, de tous les côtés, et que l'eau coule d'elle-même sur toutes leurs parties.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Dépasser un peu les limites est le seul moyen d'être sûr de n'avoir rien laissé de sec. « Que l'eau coule d'elle-même » : l'essuyer avec la main mouillée ne suffit pas.",
+          "audio_arabe": "safinat-as-salat-ch03-s05-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.947,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch03-s05-fr.mp3",
+          "_duree_audio_fr": 9.12
+        },
+        {
+          "id": "safinat-as-salat-ch03-s06",
+          "position": 6,
+          "page": "42-44",
+          "arabe": "وَيُبْطِلُهُ كُلُّ مَا خَرَجَ مِنَ الْقُبُلِ وَالدُّبُرِ عَيْناً وَرِيحاً وَلَمْسُهُمَا بِبُطُونِ الرَّاحَةِ أَوْ بُطُونِ الأَصَابِعِ مِنْ نَفْسِهِ أَوْ غَيْرِهِ أَوْ لَوْ لِوَلَدِهِ الصَّغِيرِ",
+          "traduction_fr": "Les ablutions sont défaites par tout ce qui sort par devant ou par derrière, matière ou vent ; et par le fait de toucher ces deux endroits avec l'intérieur de la paume ou l'intérieur des doigts, qu'il s'agisse des siens ou de ceux d'autrui, fût-ce ceux de son jeune enfant.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch03-s06-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.913,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch03-s06-fr.mp3",
+          "_duree_audio_fr": 12.96
+        },
+        {
+          "id": "safinat-as-salat-ch03-s07",
+          "position": 7,
+          "page": 44,
+          "arabe": "وَتَلَاقِى بَشَرَتَىْ ذَكَرٍ وَأُنْثَى بَلَغَا حَدَّ الشَّهْوَةِ لَيْسَ بَيْنَهُمَا مَحْرَمِيَّةٌ بِنَسَبٍ أَوْ رَضَاعٍ أَوْ مُصَاهَرَةٍ بِلَا حَائِلٍ وَزَوَالُ الْعَقْلِ إِلَّا مَنْ نَامَ قَاعِداً مُمَكِّناً حَلْقَةَ دُبُرِهِ وَمَا حَوْلَهَا",
+          "traduction_fr": "Et par le contact de la peau d'un homme et d'une femme parvenus à l'âge du désir, entre lesquels n'existe aucun lien qui interdise le mariage — par filiation, par allaitement ou par alliance — sans rien entre eux. Et par la perte de la conscience, sauf pour celui qui s'endort assis, bien posé sur le sol.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Trois sortes de parenté empêchent donc le contact d'annuler les ablutions : celle du sang, celle de l'allaitement, et celle que crée le mariage.",
+          "audio_arabe": "safinat-as-salat-ch03-s07-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.857,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch03-s07-fr.mp3",
+          "_duree_audio_fr": 16.0
+        }
+      ],
+      "questions": [
+        {
+          "id": "safinat-as-salat-ch03-q01",
+          "position": 1,
+          "enonce_fr": "L'intention des ablutions se forme :",
+          "bonne_reponse": "b",
+          "explication_fr": "Dans le cœur, et à ce moment précis.",
+          "segment_source": "safinat-as-salat-ch03-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Avant d'entrer dans la salle d'eau"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Au moment de laver la première partie du visage"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. En se lavant les mains"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch03-q02",
+          "position": 2,
+          "enonce_fr": "Le visage, pour le lavage, va :",
+          "bonne_reponse": "a",
+          "explication_fr": "Et d'une oreille à l'autre.",
+          "segment_source": "safinat-as-salat-ch03-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. De l'endroit où le front devient plat jusqu'au bas du menton"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Des cheveux au cou"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Des sourcils au menton"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch03-q03",
+          "position": 3,
+          "enonce_fr": "Pour une barbe épaisse :",
+          "bonne_reponse": "a",
+          "explication_fr": "Pour une barbe clairsemée, l'eau doit atteindre la peau.",
+          "segment_source": "safinat-as-salat-ch03-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Laver sa surface suffit"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Il faut mouiller la peau en dessous"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Il faut la raser"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch03-q04",
+          "position": 4,
+          "enonce_fr": "Essuyer une longue mèche qui pend au-delà de la tête :",
+          "bonne_reponse": "b",
+          "explication_fr": "Ce n'est alors plus la tête qu'on essuie.",
+          "segment_source": "safinat-as-salat-ch03-s03",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Suffit"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Ne vaut pas"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Suffit si elle est mouillée"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch03-q05",
+          "position": 5,
+          "enonce_fr": "Pourquoi laver un peu au-delà des limites de chaque membre ?",
+          "bonne_reponse": "c",
+          "explication_fr": "C'est la raison que la règle poursuit.",
+          "segment_source": "safinat-as-salat-ch03-s05",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Pour imiter le Prophète ﷺ"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Par précaution rituelle"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Pour être sûr de n'avoir rien laissé de sec"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch03-q06",
+          "position": 6,
+          "enonce_fr": "« Que l'eau coule d'elle-même » signifie :",
+          "bonne_reponse": "c",
+          "explication_fr": "L'eau doit couler, non être étalée.",
+          "segment_source": "safinat-as-salat-ch03-s05",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Qu'il faut une eau courante"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Qu'il faut verser trois fois"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Que l'essuyer avec la main mouillée ne suffit pas"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch03-q07",
+          "position": 7,
+          "enonce_fr": "Toucher le sexe de son jeune enfant :",
+          "bonne_reponse": "a",
+          "explication_fr": "Le texte le dit expressément.",
+          "segment_source": "safinat-as-salat-ch03-s06",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Annule les ablutions"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Impose le bain rituel"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. N'a aucun effet"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch03-q08",
+          "position": 8,
+          "enonce_fr": "Quelles parentés empêchent le contact d'annuler les ablutions ?",
+          "bonne_reponse": "a",
+          "explication_fr": "L'auteur énumère les trois.",
+          "segment_source": "safinat-as-salat-ch03-s07",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Le sang, l'allaitement et l'alliance par mariage"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Le sang seulement"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Le sang et le voisinage"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safinat-as-salat-ch04",
+      "position": 4,
+      "titre": "Le bain rituel.",
+      "introduction_fr": "Ce qui impose le bain rituel, puis ce qu'il exige. L'auteur est ici plus détaillé que la Safîna : il précise que la moindre goutte suffit, que la pénétration l'impose même sans émission, et il énumère les replis du corps où l'eau doit parvenir et que l'on oublie facilement.",
+      "publie_en_base": false,
+      "segments": [
+        {
+          "id": "safinat-as-salat-ch04-s01",
+          "position": 1,
+          "page": 44,
+          "arabe": "وَأَمَّا الْغُسْلُ فَيَجِبُ عَلَى الرَّجُلِ وَالْمَرْأَةِ إِذَا خَرَجَ لِأَحَدِهِمَا مَنِىٌّ فِى يَقَظَةٍ أَوْ نَوْمٍ وَلَوْ قَطْرَةً وَإِذَا أَوْلَجَتِ الْحَشَفَةُ فِى دُبُرٍ أَوْ قُبُلٍ وَإِنْ لَمْ يَخْرُجْ مَنِىٌّ وَلَا وَقَعَ انْتِشَارٌ وَيَجِبُ عَلَى الْمَرْأَةِ إِذَا انْقَطَعَ حَيْضُهَا أَوْ نِفَاسُهَا أَوْ وَلَدَتْ وَلَوْ عَلَقَةً",
+          "traduction_fr": "Quant au bain rituel, il s'impose à l'homme et à la femme lorsque l'un d'eux émet du sperme, éveillé ou endormi, fût-ce une goutte ; et en cas de pénétration, même sans émission ni érection. Il s'impose à la femme lorsque ses menstrues ou ses lochies cessent, et lorsqu'elle accouche, fût-ce d'un embryon.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch04-s01-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.857,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch04-s01-fr.mp3",
+          "_duree_audio_fr": 17.6
+        },
+        {
+          "id": "safinat-as-salat-ch04-s02",
+          "position": 2,
+          "page": 44,
+          "arabe": "وَفُرُوضُ الْغُسْلِ اثْنَانِ (الأَوَّلُ) نِيَّةُ الطَّهَارَةِ لِلصَّلَاةِ أَوْ رَفْعِ الْحَدَثِ الأَكْبَرِ أَوْ نَحْوِهِمَا بِالْقَلْبِ مَعَ أَوَّلِ جُزْءٍ يَغْسِلُهُ مِنْ بَدَنِهِ فَمَا غَسَلَهُ قَبْلَهَا لَا يَصِحُّ فَيَجِبُ إِعَادَةُ غَسْلِهِ بَعْدَهَا",
+          "traduction_fr": "Les obligations du bain rituel sont deux. La première : l'intention de se purifier pour la prière, ou de lever l'impureté majeure, ou quelque chose d'approchant — intention formée dans le cœur au moment de laver la première partie du corps. Ce qui a été lavé avant elle ne compte pas : il faut le relaver après.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Conséquence pratique : se savonner avant de former l'intention oblige à relaver ces parties.",
+          "audio_arabe": "safinat-as-salat-ch04-s02-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.897,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch04-s02-fr.mp3",
+          "_duree_audio_fr": 16.8
+        },
+        {
+          "id": "safinat-as-salat-ch04-s03",
+          "position": 3,
+          "page": 44,
+          "arabe": "(الثَّانِى) تَعْمِيمُ بَدَنِهِ بِالْمَاءِ الْبَشَرَةِ وَالشَّعَرِ. فَيَجِبُ غَسْلُ بَاطِنِ كَثِيفِ الشَّعَرِ وَيَجِبُ غَسْلُ مَا يَرَاهُ النَّاظِرُ مِنَ الأُذُنِ وَمَا يَظْهَرُ حَالَ التَّغَوُّطِ مِنَ الدُّبُرِ وَطَبَقَاتِهِ. وَمَا يَظْهَرُ مِنْ فَرْجِ الْمَرْأَةِ إِذَا جَلَسَتْ عَلَى قَدَمَيْهَا وَبَاطِنُ قُلْفَةِ مَنْ لَمْ يُخْتَنْ وَمَا تَحْتَهَا فَيَجِبُ أَنْ يَجْرِىَ الْمَاءُ بِطَبْعِهِ عَلَى كُلِّ ذَلِكَ",
+          "traduction_fr": "La deuxième : faire parvenir l'eau à tout le corps, peau et cheveux. Il faut laver l'intérieur de la chevelure épaisse ; ce que l'on voit de l'oreille ; ce qui apparaît de l'anus et de ses plis au moment d'aller à la selle ; ce qui apparaît du sexe de la femme lorsqu'elle s'assoit sur ses pieds ; et l'intérieur du prépuce de celui qui n'est pas circoncis, ainsi que ce qui se trouve dessous. L'eau doit couler d'elle-même sur tout cela.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "À la différence des ablutions, la chevelure épaisse ne dispense pas : pour le bain rituel, l'eau doit atteindre la racine.",
+          "audio_arabe": "safinat-as-salat-ch04-s03-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.898,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch04-s03-fr.mp3",
+          "_duree_audio_fr": 21.6
+        }
+      ],
+      "questions": [
+        {
+          "id": "safinat-as-salat-ch04-q01",
+          "position": 1,
+          "enonce_fr": "Une seule goutte de sperme :",
+          "bonne_reponse": "c",
+          "explication_fr": "Le texte dit « fût-ce une goutte ».",
+          "segment_source": "safinat-as-salat-ch04-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. N'impose rien"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Impose seulement les ablutions"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Impose le bain rituel"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch04-q02",
+          "position": 2,
+          "enonce_fr": "La pénétration sans émission :",
+          "bonne_reponse": "a",
+          "explication_fr": "Même sans émission ni érection.",
+          "segment_source": "safinat-as-salat-ch04-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Impose le bain rituel"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Impose les ablutions"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. N'impose rien"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch04-q03",
+          "position": 3,
+          "enonce_fr": "Une femme qui accouche, même d'un embryon :",
+          "bonne_reponse": "c",
+          "explication_fr": "L'auteur le précise expressément.",
+          "segment_source": "safinat-as-salat-ch04-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. N'a rien à faire"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Doit seulement les ablutions"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Doit le bain rituel"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch04-q04",
+          "position": 4,
+          "enonce_fr": "Se savonner avant de former l'intention :",
+          "bonne_reponse": "b",
+          "explication_fr": "Ce qui est lavé avant l'intention ne compte pas.",
+          "segment_source": "safinat-as-salat-ch04-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. N'a pas d'importance"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Oblige à relaver ces parties après l'intention"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Invalide tout le bain"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch04-q05",
+          "position": 5,
+          "enonce_fr": "Pour le bain rituel, une chevelure épaisse :",
+          "bonne_reponse": "c",
+          "explication_fr": "C'est une différence avec les ablutions.",
+          "segment_source": "safinat-as-salat-ch04-s03",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Se lave en surface seulement"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Ne se lave pas"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Doit être mouillée jusqu'à la racine"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch04-q06",
+          "position": 6,
+          "enonce_fr": "Combien d'obligations le bain rituel compte-t-il ?",
+          "bonne_reponse": "a",
+          "explication_fr": "L'intention, et l'eau partout sur le corps.",
+          "segment_source": "safinat-as-salat-ch04-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Deux"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Quatre"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Six"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safinat-as-salat-ch05",
+      "position": 5,
+      "titre": "L'entrée du temps de la prière.",
+      "introduction_fr": "La troisième condition tient en une phrase et en cinq repères pris sur le ciel : le soleil qui quitte le zénith, l'ombre qui égale la hauteur, le soleil qui se couche, la lueur rouge qui s'éteint, l'aube qui s'étend. L'auteur ajoute un avertissement d'une sévérité inhabituelle sur le fait de prier hors de ces temps.",
+      "publie_en_base": false,
+      "segments": [
+        {
+          "id": "safinat-as-salat-ch05-s01",
+          "position": 1,
+          "page": "44-46",
+          "arabe": "(الشَّرْطُ الثَّالِثُ) دُخُولُ الْوَقْتِ وَهُوَ زَوَالُ الشَّمْسِ لِلظُّهْرِ وَبُلُوغُ ظِلِّ كُلِّ شَىْءٍ مِثْلَهُ زَائِداً عَلَى ظِلِّ الِاسْتِوَاءِ لِلْعَصْرِ وَغُرُوبُ الشَّمْسِ لِلْمَغْرِبِ وَغُرُوبُ الشَّفَقِ الأَحْمَرِ لِلْعِشَاءِ وَطُلُوعُ الْفَجْرِ الصَّادِقِ الْمُعْتَرِضِ جَنُوباً وَشَمَالًا لِلْفَجْرِ",
+          "traduction_fr": "La troisième condition : l'entrée du temps. C'est le départ du soleil du zénith pour le zuhr ; l'ombre de toute chose égalant sa hauteur, en plus de l'ombre de midi, pour le 'asr ; le coucher du soleil pour le maghrib ; la disparition de la lueur rouge pour le 'ichâ' ; et le lever de l'aube véritable, celle qui s'étend du sud au nord, pour le fajr.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "« Celle qui s'étend du sud au nord » : l'aube véritable court horizontalement, à la différence de la fausse aube, qui monte en colonne.",
+          "audio_arabe": "safinat-as-salat-ch05-s01-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.875,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch05-s01-fr.mp3",
+          "_duree_audio_fr": 20.8
+        },
+        {
+          "id": "safinat-as-salat-ch05-s02",
+          "position": 2,
+          "page": 46,
+          "arabe": "فَتَجِبُ الصَّلَاةُ فِى هَذِهِ الأَوْقَاتِ وَتَقْدِيمُهَا عَلَيْهَا وَتَأْخِيرُهَا عَنْهَا مِنْ أَكْبَرِ الْمَعَاصِى وَأَفْحَشِ السَّيِّئَاتِ",
+          "traduction_fr": "La prière est donc obligatoire dans ces temps, et l'avancer avant eux ou la retarder après eux compte parmi les plus grands péchés et les plus graves des mauvaises actions.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "L'auteur emploie ici les mots les plus forts de tout son livre.",
+          "audio_arabe": "safinat-as-salat-ch05-s02-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.857,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch05-s02-fr.mp3",
+          "_duree_audio_fr": 9.92
+        }
+      ],
+      "questions": [
+        {
+          "id": "safinat-as-salat-ch05-q01",
+          "position": 1,
+          "enonce_fr": "Le temps du zuhr s'ouvre :",
+          "bonne_reponse": "a",
+          "explication_fr": "C'est le zawâl.",
+          "segment_source": "safinat-as-salat-ch05-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Quand le soleil quitte le zénith"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Au lever du soleil"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Quand l'ombre double"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch05-q02",
+          "position": 2,
+          "enonce_fr": "Pour le 'asr, on mesure l'ombre :",
+          "bonne_reponse": "a",
+          "explication_fr": "L'ombre de midi se retranche du calcul.",
+          "segment_source": "safinat-as-salat-ch05-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. En ajoutant l'ombre de midi"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Sans rien retrancher"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Depuis le lever du soleil"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch05-q03",
+          "position": 3,
+          "enonce_fr": "L'aube véritable se reconnaît à ce qu'elle :",
+          "bonne_reponse": "c",
+          "explication_fr": "La fausse aube, elle, monte verticalement.",
+          "segment_source": "safinat-as-salat-ch05-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Monte en colonne"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Apparaît après le chant du coq"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. S'étend du sud au nord"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch05-q04",
+          "position": 4,
+          "enonce_fr": "Le 'ichâ' commence :",
+          "bonne_reponse": "c",
+          "explication_fr": "Qui est aussi la fin du maghrib.",
+          "segment_source": "safinat-as-salat-ch05-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Au coucher du soleil"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. À minuit"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. À la disparition de la lueur rouge"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch05-q05",
+          "position": 5,
+          "enonce_fr": "Prier avant l'entrée du temps est, pour l'auteur :",
+          "bonne_reponse": "b",
+          "explication_fr": "Il emploie ici les mots les plus forts de son livre.",
+          "segment_source": "safinat-as-salat-ch05-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Déconseillé"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Parmi les plus grands péchés"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Permis en cas de besoin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safinat-as-salat-ch06",
+      "position": 6,
+      "titre": "Se couvrir, se tourner, et qui peut prier.",
+      "introduction_fr": "Cinq conditions d'un seul tenant : ce qu'il faut couvrir et avec quoi, la direction vers laquelle se tourner et l'exception du danger, puis qui peut prier — être musulman, avoir sa raison, et pour la femme, être exempte de menstrues. L'auteur termine par un cas précis, souvent mal connu : la prière à rattraper quand les règles surviennent ou s'arrêtent.",
+      "publie_en_base": false,
+      "segments": [
+        {
+          "id": "safinat-as-salat-ch06-s01",
+          "position": 1,
+          "page": 46,
+          "arabe": "(الرَّابِعُ) سَتْرُ مَا بَيْنَ سُرَّةِ الرَّجُلِ وَرُكْبَتِهِ وَجَمِيعُ بَدَنِ الْمَرْأَةِ إِلَّا وَجْهَهَا وَكَفَّيْهَا وَيَجِبُ عَلَيْهَا سَتْرُ جُزْءٍ مِنْ جَوَانِبِ الْوَجْهِ وَالْكَفَّيْنِ وَعَلَى الرَّجُلِ سَتْرُ جُزْءٍ مِنْ سُرَّتِهِ وَمَا حَاذَاهَا وَجَوَانِبِ رُكْبَتَيْهِ وَعَلَيْهِمَا السَّتْرُ مِنَ الْجَوَانِبِ لَا مِنْ أَسْفَلَ",
+          "traduction_fr": "La quatrième condition : couvrir, chez l'homme, ce qui est entre le nombril et le genou, et chez la femme, tout le corps hormis le visage et les mains. Elle doit couvrir un peu des côtés du visage et des mains ; lui, un peu de son nombril et de ce qui l'entoure, ainsi que les côtés de ses genoux. Tous deux doivent être couverts par les côtés, non par en dessous.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "« Non par en dessous » : le vêtement doit cacher de face et de profil ; on n'est pas tenu de se couvrir par en bas, par exemple contre le regard de quelqu'un placé plus bas.",
+          "audio_arabe": "safinat-as-salat-ch06-s01-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.827,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch06-s01-fr.mp3",
+          "_duree_audio_fr": 18.72
+        },
+        {
+          "id": "safinat-as-salat-ch06-s02",
+          "position": 2,
+          "page": 46,
+          "arabe": "وَيَجِبُ أَنْ يَكُونَ السَّاتِرُ يَمْنَعُ حِكَايَةَ لَوْنِ الْبَشَرَةِ وَأَنْ يَكُونَ مَلْبُوساً أَوْ غَيْرَ مَلْبُوسٍ فَلَا تَكْفِى ظُلْمَةٌ وَخَيْمَةٌ صَغِيرَةٌ",
+          "traduction_fr": "Ce qui couvre doit empêcher de deviner la couleur de la peau, et il doit s'agir d'une chose portée ou non portée. Ne suffisent donc ni l'obscurité, ni une petite tente.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Un tissu transparent ne couvre pas ; l'obscurité non plus, car elle ne couvre rien, elle empêche seulement de voir.",
+          "audio_arabe": "safinat-as-salat-ch06-s02-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.865,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch06-s02-fr.mp3",
+          "_duree_audio_fr": 9.92
+        },
+        {
+          "id": "safinat-as-salat-ch06-s03",
+          "position": 3,
+          "page": 46,
+          "arabe": "(الْخَامِسُ) اسْتِقْبَالُ الْقِبْلَةِ بِالصَّدْرِ فِى الْقِيَامِ وَالْقُعُودِ وَبِالْمَنْكِبَيْنِ وَمُعْظَمِ الْبَدَنِ فِى غَيْرِهِمَا إِلَّا إِذَا اشْتَدَّ الْخَوْفُ الْمُبَاحُ وَلَمْ يُمْكِنْهُ الِاسْتِقْبَالُ فَيُصَلِّى كَيْفَ أَمْكَنَهُ وَلَا إِعَادَةَ عَلَيْهِ",
+          "traduction_fr": "La cinquième : se tourner vers la qibla, de la poitrine lorsqu'on est debout ou assis, et des épaules et de la plus grande partie du corps dans les autres positions — sauf si une peur légitime devient extrême et qu'on ne peut plus se tourner : on prie alors comme on peut, et on n'a pas à recommencer.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "« On n'a pas à recommencer » : la prière faite dans ces conditions est pleinement valable, non un pis-aller à rattraper.",
+          "audio_arabe": "safinat-as-salat-ch06-s03-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.923,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch06-s03-fr.mp3",
+          "_duree_audio_fr": 15.52
+        },
+        {
+          "id": "safinat-as-salat-ch06-s04",
+          "position": 4,
+          "page": 46,
+          "arabe": "(السَّادِسُ) أَنْ يَكُونَ الْمُصَلِّى مُسْلِماً. (السَّابِعُ) أَنْ يَكُونَ عَاقِلًا فَالْمَجْنُونُ وَالصَّبِىُّ الَّذِى لَمْ يُمَيِّزْ لَا صَلَاةَ عَلَيْهِمَا وَلَا تَصِحُّ مِنْهُمَا",
+          "traduction_fr": "La sixième : que celui qui prie soit musulman. La septième : qu'il ait sa raison. L'insensé et l'enfant qui n'a pas l'âge de discernement n'ont pas de prière à accomplir, et leur prière ne serait pas valable.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch06-s04-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.9,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch06-s04-fr.mp3",
+          "_duree_audio_fr": 12.16
+        },
+        {
+          "id": "safinat-as-salat-ch06-s05",
+          "position": 5,
+          "page": "46-48",
+          "arabe": "(الثَّامِنُ) أَنْ تَكُونَ الْمَرْأَةُ نَقِيَّةً مِنَ الْحَيْضِ وَالنِّفَاسِ فَالْحَائِضُ وَالنُّفَسَاءُ لَا تَصِحُّ صَلَاتُهُمَا وَلَا قَضَاءَ عَلَيْهِمَا فَإِنْ دَخَلَ الْوَقْتُ وَهِىَ طَاهِرَةٌ فَطَرَأَ عَلَيْهَا الْحَيْضُ وَالنِّفَاسُ بَعْدَ أَنْ مَضَى مَا يَسَعُ وَاجِبَاتِ تِلْكَ الصَّلَاةِ وَجَبَ عَلَيْهَا قَضَاؤُهَا",
+          "traduction_fr": "La huitième : que la femme soit exempte de menstrues et de lochies. Celle qui a ses règles et celle qui est en couches n'ont pas de prière valable, et n'ont pas à la rattraper. Mais si le temps de la prière est entré alors qu'elle était pure, et que les menstrues ou les lochies surviennent après qu'il s'est écoulé de quoi accomplir les obligations de cette prière, elle doit la rattraper.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "La règle est d'équité : si elle a eu le temps de prier et ne l'a pas fait, la prière reste due ; sinon, elle ne l'est pas.",
+          "audio_arabe": "safinat-as-salat-ch06-s05-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.917,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch06-s05-fr.mp3",
+          "_duree_audio_fr": 20.0
+        },
+        {
+          "id": "safinat-as-salat-ch06-s06",
+          "position": 6,
+          "page": 48,
+          "arabe": "وَإِذَا انْقَطَعَ الْحَيْضُ وَالنِّفَاسُ وَلَمْ يَعُدْ فَإِنْ كَانَ فِى وَقْتِ الصُّبْحِ أَوِ الظُّهْرِ أَوِ الْمَغْرِبِ وَلَوْ بَقِىَ مِنْهُ قَدْرُ مَا يَسَعُ اللهُ أَكْبَرُ وَجَبَ قَضَاءُ ذَلِكَ الْفَرْضِ وَإِنْ كَانَ فِى وَقْتِ الْعَصْرِ أَوِ الْعِشَاءِ وَلَوْ بَقِىَ مِنْهُ قَدْرُ مَا يَسَعُ اللهُ أَكْبَرُ وَجَبَ قَضَاءُ ذَلِكَ الْفَرْضِ وَالَّذِى قَبْلَهُ وَهُوَ الظُّهْرُ أَوِ الْمَغْرِبُ",
+          "traduction_fr": "Et lorsque les menstrues ou les lochies cessent sans revenir : si cela arrive pendant le temps du subh, du zuhr ou du maghrib, et qu'il en reste seulement de quoi dire « Allâhu akbar », cette prière-là doit être rattrapée. Si cela arrive pendant le temps du 'asr ou du 'ichâ', et qu'il en reste seulement de quoi dire « Allâhu akbar », cette prière-là et celle qui la précède — le zuhr ou le maghrib — doivent être rattrapées toutes deux.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Pourquoi deux prières dans le second cas : le 'asr se joint au zuhr et le 'ichâ' au maghrib, et le temps de l'une peut, à ce titre, porter l'autre.",
+          "audio_arabe": "safinat-as-salat-ch06-s06-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.981,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch06-s06-fr.mp3",
+          "_duree_audio_fr": 23.52
+        }
+      ],
+      "questions": [
+        {
+          "id": "safinat-as-salat-ch06-q01",
+          "position": 1,
+          "enonce_fr": "Chez l'homme, ce qui doit être couvert va :",
+          "bonne_reponse": "b",
+          "explication_fr": "Avec un peu au-delà, de chaque côté.",
+          "segment_source": "safinat-as-salat-ch06-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Des épaules aux genoux"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Du nombril au genou"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Du cou aux chevilles"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch06-q02",
+          "position": 2,
+          "enonce_fr": "Tous deux doivent être couverts :",
+          "bonne_reponse": "c",
+          "explication_fr": "C'est la précision de l'auteur.",
+          "segment_source": "safinat-as-salat-ch06-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Par en dessous seulement"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. De face seulement"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Par les côtés, non par en dessous"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch06-q03",
+          "position": 3,
+          "enonce_fr": "Prier dans l'obscurité, sans vêtement :",
+          "bonne_reponse": "a",
+          "explication_fr": "L'obscurité ne couvre rien : elle empêche seulement de voir.",
+          "segment_source": "safinat-as-salat-ch06-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Ne suffit pas"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Suffit s'il fait nuit noire"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Suffit sous une tente"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch06-q04",
+          "position": 4,
+          "enonce_fr": "Un tissu qui laisse deviner la couleur de la peau :",
+          "bonne_reponse": "a",
+          "explication_fr": "C'est précisément ce que la condition exclut.",
+          "segment_source": "safinat-as-salat-ch06-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Ne couvre pas"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Suffit si on en met deux"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Suffit"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch06-q05",
+          "position": 5,
+          "enonce_fr": "Si une peur extrême empêche de se tourner vers la qibla :",
+          "bonne_reponse": "b",
+          "explication_fr": "La prière est alors pleinement valable.",
+          "segment_source": "safinat-as-salat-ch06-s03",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. On prie et on recommence après"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. On prie comme on peut, sans avoir à recommencer"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. On attend que la peur passe"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch06-q06",
+          "position": 6,
+          "enonce_fr": "Une femme pure au début du temps de prière, prise par ses règles après qu'il s'est écoulé de quoi prier :",
+          "bonne_reponse": "b",
+          "explication_fr": "Elle a eu le temps de prier et ne l'a pas fait.",
+          "segment_source": "safinat-as-salat-ch06-s05",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. N'a rien à rattraper"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Doit rattraper cette prière"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Doit rattraper toutes les prières du jour"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch06-q07",
+          "position": 7,
+          "enonce_fr": "Ses règles cessent dans le temps du 'asr, le temps d'un « Allâhu akbar ». Elle doit rattraper :",
+          "bonne_reponse": "c",
+          "explication_fr": "Le 'asr se joint au zuhr ; le temps de l'un peut porter l'autre.",
+          "segment_source": "safinat-as-salat-ch06-s06",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Rien"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Le 'asr seulement"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Le 'asr et le zuhr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safinat-as-salat-ch07",
+      "position": 7,
+      "titre": "Savoir ce que l'on fait.",
+      "introduction_fr": "Les quatre dernières conditions ne portent ni sur le corps ni sur l'heure, mais sur ce que l'on pense. Tenir une prière obligatoire pour surérogatoire l'invalide ; tenir un pilier pour un simple acte recommandé l'invalide aussi. L'auteur ajoute une asymétrie curieuse et très instructive : l'erreur inverse, elle, ne nuit pas.",
+      "publie_en_base": false,
+      "segments": [
+        {
+          "id": "safinat-as-salat-ch07-s01",
+          "position": 1,
+          "page": 48,
+          "arabe": "(التَّاسِعُ) أَنْ يَعْتَقِدَ أَنَّ الصَّلَاةَ الْمَفْرُوضَةَ الَّتِى يُصَلِّيهَا فَرْضٌ فَمَنِ اعْتَقَدَهَا سُنَّةً أَوْ خَلَا قَلْبُهُ عَنِ الْعَقِيدَتَيْنِ أَوْ تَشَكَّكَ فِى الْفَرْضِيَّةِ لَمْ تَصِحَّ صَلَاتُهُ",
+          "traduction_fr": "La neuvième condition : croire que la prière obligatoire qu'il accomplit est bien obligatoire. Celui qui la tient pour un simple acte recommandé, ou dont le cœur est vide des deux croyances, ou qui doute de son caractère obligatoire, n'a pas de prière valable.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "« Vide des deux croyances » : ne penser ni qu'elle est obligatoire ni qu'elle ne l'est pas. L'indifférence est ici traitée comme le doute.",
+          "audio_arabe": "safinat-as-salat-ch07-s01-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.917,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch07-s01-fr.mp3",
+          "_duree_audio_fr": 15.2
+        },
+        {
+          "id": "safinat-as-salat-ch07-s02",
+          "position": 2,
+          "page": 48,
+          "arabe": "(الْعَاشِرُ) أَنْ لَا يَعْتَقِدَ رُكْناً مِنْ أَرْكَانِهَا سُنَّةً فَمَنِ اعْتَقَدَهَا فُرُوضاً أَوْ خَلَا قَلْبُهُ عَنِ الْعَقِيدَتَيْنِ أَوْ تَشَكَّكَ فِى الْفَرْضِيَّةِ أَوِ اعْتَقَدَ سُنَّةً مِنْ سُنَنِ الصَّلَاةِ فَرْضاً صَحَّتْ صَلَاتُهُ",
+          "traduction_fr": "La dixième : ne pas tenir l'un de ses piliers pour un simple acte recommandé. En revanche, celui qui les tient tous pour obligatoires, ou dont le cœur est vide des deux croyances, ou qui doute du caractère obligatoire, ou encore qui tient un acte recommandé de la prière pour une obligation — celui-là a une prière valable.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "L'asymétrie est volontaire : prendre un acte recommandé pour une obligation est une erreur par excès de zèle, elle ne fait rien manquer. Prendre une obligation pour un acte recommandé expose à la négliger.",
+          "audio_arabe": "safinat-as-salat-ch07-s02-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.828,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch07-s02-fr.mp3",
+          "_duree_audio_fr": 17.6
+        },
+        {
+          "id": "safinat-as-salat-ch07-s03",
+          "position": 3,
+          "page": 48,
+          "arabe": "(الْحَادِى عَشَرَ) اجْتِنَابُ مُبْطِلَاتِ الصَّلَاةِ الآتِيَةِ فِى جَمِيعِ صَلَاتِهِ (الثَّانِى عَشَرَ) مَعْرِفَةُ كَيْفِيَّتِهَا بِأَنْ يَعْرِفَ أَعْمَالَهَا وَتَرْتِيبَهَا كَمَا يَأْتِى",
+          "traduction_fr": "La onzième : éviter, pendant toute sa prière, ce qui l'annule — et qui vient plus loin. La douzième : en connaître la manière, c'est-à-dire en connaître les actes et leur ordre, comme il va être dit.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "La dernière condition est celle qui justifie le livre : on ne peut pas prier ce qu'on ne connaît pas.",
+          "audio_arabe": "safinat-as-salat-ch07-s03-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.833,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch07-s03-fr.mp3",
+          "_duree_audio_fr": 11.2
+        }
+      ],
+      "questions": [
+        {
+          "id": "safinat-as-salat-ch07-q01",
+          "position": 1,
+          "enonce_fr": "Tenir la prière obligatoire pour un simple acte recommandé :",
+          "bonne_reponse": "a",
+          "explication_fr": "C'est la neuvième condition.",
+          "segment_source": "safinat-as-salat-ch07-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Rend la prière invalide"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. N'a pas d'effet"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Oblige à une prosternation d'oubli"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch07-q02",
+          "position": 2,
+          "enonce_fr": "« Le cœur vide des deux croyances » signifie :",
+          "bonne_reponse": "b",
+          "explication_fr": "L'indifférence est traitée comme le doute.",
+          "segment_source": "safinat-as-salat-ch07-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Prier sans attention"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Ne penser ni qu'elle est obligatoire ni qu'elle ne l'est pas"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Prier sans intention"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch07-q03",
+          "position": 3,
+          "enonce_fr": "Tenir un acte recommandé de la prière pour une obligation :",
+          "bonne_reponse": "b",
+          "explication_fr": "C'est une erreur par excès de zèle : elle ne fait rien manquer.",
+          "segment_source": "safinat-as-salat-ch07-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Rend la prière invalide"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Ne nuit pas à la prière"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Oblige à recommencer"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch07-q04",
+          "position": 4,
+          "enonce_fr": "Pourquoi les deux erreurs ne se valent-elles pas ?",
+          "bonne_reponse": "c",
+          "explication_fr": "L'asymétrie est voulue par l'auteur.",
+          "segment_source": "safinat-as-salat-ch07-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Parce que l'une est volontaire"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Parce que l'une concerne les piliers"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Parce que prendre une obligation pour un acte recommandé expose à la négliger"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch07-q05",
+          "position": 5,
+          "enonce_fr": "La douzième condition est :",
+          "bonne_reponse": "a",
+          "explication_fr": "C'est la condition qui justifie le livre entier.",
+          "segment_source": "safinat-as-salat-ch07-s03",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. De connaître les actes de la prière et leur ordre"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. D'être en état de pureté"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. D'éviter ce qui annule la prière"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safinat-as-salat-ch08",
+      "position": 8,
+      "titre": "Les dix-neuf piliers de la prière.",
+      "introduction_fr": "Le cœur de l'ouvrage, et sa différence la plus visible avec la Safîna : dix-neuf piliers au lieu de dix-sept. Les deux textes décrivent pourtant la même prière — celui-ci sépare la seconde prosternation et son immobilité. Surtout, il ne se contente pas de nommer : il décrit chaque geste, jusqu'à la position du bas du dos pendant la prosternation.",
+      "publie_en_base": false,
+      "segments": [
+        {
+          "id": "safinat-as-salat-ch08-s01",
+          "position": 1,
+          "page": 48,
+          "arabe": "وَأَمَّا أَرْكَانُ الصَّلَاةِ فَتِسْعَةَ عَشَرَ",
+          "traduction_fr": "Quant aux piliers de la prière, ils sont dix-neuf.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Dix-neuf ici, dix-sept dans la Safîna. Les deux auteurs décrivent la même prière : celui-ci compte séparément la seconde prosternation et son immobilité.",
+          "audio_arabe": "safinat-as-salat-ch08-s01-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.8,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s01-fr.mp3",
+          "_duree_audio_fr": 3.84
+        },
+        {
+          "id": "safinat-as-salat-ch08-s02",
+          "position": 2,
+          "page": 48,
+          "arabe": "(الأَوَّلُ) النِّيَّةُ بِالْقَلْبِ فَيُحْضِرُ فِى قَلْبِهِ فِعْلَ الصَّلَاةِ وَيُعَبِّرُ عَنْهُ بِفَرْضٍ وَيُحْضِرُ فِيهِ تَعْيِينَهَا وَيُعَبِّرُ عَنْهُ بِالظُّهْرِ أَوِ الْعَصْرِ أَوِ الْمَغْرِبِ أَوِ الْعِشَاءِ أَوِ الصُّبْحِ فَإِذَا حَضَرَتْ هَذِهِ الثَّلَاثَةُ فِى قَلْبِهِ قَالَ اللهُ أَكْبَرُ غَيْرَ غَافِلٍ عَنْهَا وَيَزِيدُ اسْتِحْضَارَ مَأْمُوماً إِنْ كَانَ جَمَاعَةً",
+          "traduction_fr": "Le premier : l'intention, dans le cœur. Il y rend présent l'acte de prier, qu'il exprime par « obligatoire » ; il y rend présente la prière qu'il accomplit, qu'il nomme zuhr, 'asr, maghrib, 'ichâ' ou subh. Quand ces trois choses sont présentes à son cœur, il dit « Allâhu akbar » sans les perdre de vue. Et s'il prie en groupe, il ajoute la pensée qu'il suit un imam.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Trois choses présentes à l'esprit au moment du takbîr : l'acte, son caractère obligatoire, et laquelle des cinq prières c'est.",
+          "audio_arabe": "safinat-as-salat-ch08-s02-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.897,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s02-fr.mp3",
+          "_duree_audio_fr": 21.76
+        },
+        {
+          "id": "safinat-as-salat-ch08-s03",
+          "position": 3,
+          "page": 48,
+          "arabe": "(الثَّانِى) تَكْبِيرَةُ الإِحْرَامِ وَهِىَ اللهُ أَكْبَرُ",
+          "traduction_fr": "Le deuxième : la formule d'entrée en prière, qui est « Allâhu akbar ».",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s03-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s03-fr.mp3",
+          "_duree_audio_fr": 5.28
+        },
+        {
+          "id": "safinat-as-salat-ch08-s04",
+          "position": 4,
+          "page": 50,
+          "arabe": "(الثَّالِثُ) قِرَاءَةُ الْفَاتِحَةِ فِى الْقِيَامِ",
+          "traduction_fr": "Le troisième : la récitation de la Fâtiha, debout.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s04-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s04-fr.mp3",
+          "_duree_audio_fr": 4.32
+        },
+        {
+          "id": "safinat-as-salat-ch08-s05",
+          "position": 5,
+          "page": 50,
+          "arabe": "(الرَّابِعُ) الْقِيَامُ إِنْ قَدَرَ وَلَوْ بِحَبْلٍ أَوْ مُعِينٍ فِى صَلَاةِ الْفَرْضِ",
+          "traduction_fr": "Le quatrième : se tenir debout si l'on en est capable, fût-ce en s'aidant d'une corde ou de quelqu'un, dans la prière obligatoire.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "« Fût-ce en s'aidant d'une corde » : la capacité s'apprécie avec les appuis disponibles, non sans eux.",
+          "audio_arabe": "safinat-as-salat-ch08-s05-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.909,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s05-fr.mp3",
+          "_duree_audio_fr": 8.16
+        },
+        {
+          "id": "safinat-as-salat-ch08-s06",
+          "position": 6,
+          "page": 50,
+          "arabe": "(الْخَامِسُ) الرُّكُوعُ بِأَنْ يَنْحَنِىَ مِنْ غَيْرِ إِرْخَاءِ رُكْبَتَيْهِ حَتَّى تَنَالَ رَاحَتَاهُ رُكْبَتَيْهِ",
+          "traduction_fr": "Le cinquième : l'inclinaison, en se penchant sans fléchir les genoux, jusqu'à ce que les paumes atteignent les genoux.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s06-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.917,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s06-fr.mp3",
+          "_duree_audio_fr": 7.2
+        },
+        {
+          "id": "safinat-as-salat-ch08-s07",
+          "position": 7,
+          "page": 50,
+          "arabe": "(السَّادِسُ) الطُّمَأْنِينَةُ فِيهِ بِأَنْ تَنْفَصِلَ حَرَكَةُ هُوِيِّهِ عَنْ حَرَكَةِ رَفْعِهِ وَتَسْكُنَ أَعْضَاؤُهُ كُلُّهَا",
+          "traduction_fr": "Le sixième : s'y immobiliser, de sorte que le mouvement de descente se sépare du mouvement de remontée et que tous les membres s'arrêtent.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "La définition est précise : il ne doit pas y avoir un seul geste continu de descente et de remontée, mais deux gestes séparés par un arrêt.",
+          "audio_arabe": "safinat-as-salat-ch08-s07-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.923,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s07-fr.mp3",
+          "_duree_audio_fr": 8.16
+        },
+        {
+          "id": "safinat-as-salat-ch08-s08",
+          "position": 8,
+          "page": 50,
+          "arabe": "(السَّابِعُ) الِاعْتِدَالُ بِأَنْ يَنْتَصِبَ قَائِماً",
+          "traduction_fr": "Le septième : le redressement, en se tenant droit debout.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s08-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.8,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s08-fr.mp3",
+          "_duree_audio_fr": 4.32
+        },
+        {
+          "id": "safinat-as-salat-ch08-s09",
+          "position": 9,
+          "page": 50,
+          "arabe": "(الثَّامِنُ) الطُّمَأْنِينَةُ فِيهِ كَمَا ذَكَرْنَا فِى الرُّكُوعِ",
+          "traduction_fr": "Le huitième : s'y immobiliser, comme nous l'avons dit pour l'inclinaison.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s09-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.714,
+          "debit_audio_arabe": 1.45,
+          "_validation_oreille_arabe": "VALIDÉ À L'OREILLE PAR LE PROPRIÉTAIRE, 10/12/2026. Les 18 segments arabes restés sous le seuil de 80 % lui ont été envoyés — enchaînement par livre, cinq des plus courts isolément, et le détail des mots entendus autrement (reecoute/20261210-safinat-*-ar-sous-seuil/). La question posée était précise : « Est-ce que l'article ال s'entend, sur ces cinq clips ? », après lui avoir dit que s'il l'entendait, ces dix-huit notes basses étaient des planchers de mesure et non des défauts. Sa réponse : « oui ». CE QUE LA MESURE VOYAIT : sur huit des quinze segments du premier livre, tous dans le chapitre des dix-sept piliers, la relecture perdait l'article défini — الصَّلَاةِ rendu « صلاه », الرُّكُوعُ rendu « ركوع ». Sur des segments de deux à quatre mots, cela coûte 33 à 50 points. La relecture ne l'entendait pas ; la voix le dit. Ne pas remarquer ces segments ni les reprendre sans un nouvel accord du propriétaire.",
+          "audio_fr": "safinat-as-salat-ch08-s09-fr.mp3",
+          "_duree_audio_fr": 5.12
+        },
+        {
+          "id": "safinat-as-salat-ch08-s10",
+          "position": 10,
+          "page": 50,
+          "arabe": "(التَّاسِعُ) السُّجُودُ الأَوَّلُ بِأَنْ يَضَعَ جَبْهَتَهُ مَكْشُوفَةً عَلَى مُصَلَّاهُ مُتَحَامِلًا عَلَيْهَا قَلِيلًا عَلَى غَيْرِ مُتَحَرِّكٍ رَافِعاً عَجِيزَتَهُ وَمَا حَوْلَهَا عَلَى مَنْكِبَيْهِ وَيَدَيْهِ وَرَأْسِهِ وَبِأَنْ يَضَعَ جُزْءًا مِنْ كُلٍّ مِنْ رُكْبَتَيْهِ وَمِنْ بَاطِنِ كُلِّ كَفٍّ وَمِنْ بَاطِنِ أَصَابِعِ كُلِّ رِجْلٍ",
+          "traduction_fr": "Le neuvième : la première prosternation, en posant le front découvert sur son tapis de prière, en pesant un peu dessus, sur une surface qui ne bouge pas, le bas du dos et ce qui l'entoure plus haut que les épaules, les mains et la tête ; et en posant une partie de chacun de ses genoux, de l'intérieur de chaque paume et de l'intérieur des orteils de chaque pied.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s10-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.872,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s10-fr.mp3",
+          "_duree_audio_fr": 19.04
+        },
+        {
+          "id": "safinat-as-salat-ch08-s11",
+          "position": 11,
+          "page": 50,
+          "arabe": "(الْعَاشِرُ) الطُّمَأْنِينَةُ فِيهِ كَمَا ذَكَرْنَا فِى الرُّكُوعِ",
+          "traduction_fr": "Le dixième : s'y immobiliser, comme nous l'avons dit pour l'inclinaison.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s11-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.8,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s11-fr.mp3",
+          "_duree_audio_fr": 4.8
+        },
+        {
+          "id": "safinat-as-salat-ch08-s12",
+          "position": 12,
+          "page": 50,
+          "arabe": "(الْحَادِى عَشَرَ) الْجُلُوسُ بَيْنَ السَّجْدَتَيْنِ بِأَنْ يَنْتَصِبَ جَالِساً",
+          "traduction_fr": "Le onzième : s'asseoir entre les deux prosternations, en se redressant en position assise.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s12-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s12-fr.mp3",
+          "_duree_audio_fr": 5.92
+        },
+        {
+          "id": "safinat-as-salat-ch08-s13",
+          "position": 13,
+          "page": 50,
+          "arabe": "(الثَّانِى عَشَرَ) الطُّمَأْنِينَةُ فِيهِ كَمَا ذَكَرْنَا فِى الرُّكُوعِ",
+          "traduction_fr": "Le douzième : s'y immobiliser, comme nous l'avons dit pour l'inclinaison.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s13-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.875,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s13-fr.mp3",
+          "_duree_audio_fr": 4.48
+        },
+        {
+          "id": "safinat-as-salat-ch08-s14",
+          "position": 14,
+          "page": 50,
+          "arabe": "(الثَّالِثُ عَشَرَ) السُّجُودُ الثَّانِى مِثْلُ السُّجُودِ الأَوَّلِ فِيمَا مَرَّ فِيهِ",
+          "traduction_fr": "Le treizième : la seconde prosternation, semblable à la première en tout ce qui vient d'être dit.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "C'est ici que ce livre compte dix-neuf piliers là où la Safîna en compte dix-sept : il sépare les deux prosternations et leurs deux immobilités.",
+          "audio_arabe": "safinat-as-salat-ch08-s14-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s14-fr.mp3",
+          "_duree_audio_fr": 6.56
+        },
+        {
+          "id": "safinat-as-salat-ch08-s15",
+          "position": 15,
+          "page": 50,
+          "arabe": "(الرَّابِعَ عَشَرَ) الطُّمَأْنِينَةُ فِيهِ كَمَا ذَكَرْنَا فِى الرُّكُوعِ",
+          "traduction_fr": "Le quatorzième : s'y immobiliser, comme nous l'avons dit pour l'inclinaison.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s15-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.824,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s15-fr.mp3",
+          "_duree_audio_fr": 4.48
+        },
+        {
+          "id": "safinat-as-salat-ch08-s16",
+          "position": 16,
+          "page": 50,
+          "arabe": "(الْخَامِسَ عَشَرَ) الْجُلُوسُ الأَخِيرُ مُنْتَصِباً",
+          "traduction_fr": "Le quinzième : l'assise finale, en se tenant droit.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s16-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s16-fr.mp3",
+          "_duree_audio_fr": 3.52,
+          "_note_audio_fr": "67% à la relecture, sous le seuil de 80 %. Entendu : « Le 15e, la 6e finale en se tenant droit. ». CONTRÔLE DE TRONCATURE, 10/12/2026 : 51 caractères en 3.5 s, soit 14.5 car/s, pour une médiane de 17.1 car/s sur ce livre — NON TRONQUÉ. La note basse vient de la relecture, non de la voix : Whisper écrit les nombres en chiffres là où le texte les écrit en lettres, écorche l'arabe translittéré, et abandonne les longues énumérations de noms de lettres."
+        },
+        {
+          "id": "safinat-as-salat-ch08-s17",
+          "position": 17,
+          "page": 50,
+          "arabe": "(السَّادِسَ عَشَرَ) قِرَاءَةُ التَّشَهُّدِ فِيهِ",
+          "traduction_fr": "Le seizième : y réciter le tashahhud.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s17-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.8,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s17-fr.mp3",
+          "_duree_audio_fr": 3.36,
+          "_note_audio_fr": "46% à la relecture, sous le seuil de 80 %. Entendu : « Le XVIe y récitait le Tasha'ud. ». CONTRÔLE DE TRONCATURE, 10/12/2026 : 37 caractères en 3.4 s, soit 11.0 car/s, pour une médiane de 17.1 car/s sur ce livre — PLUS LONG que la médiane ne le prédit, et non plus court : c'est l'inverse d'une troncature. Sur un texte de quelques dizaines de caractères, le silence d'amorce et de chute pèse un tiers de la durée, ce qui écrase le rapport caractères par seconde. Aucun texte ne manque. La note basse vient de la relecture, non de la voix : Whisper écrit les nombres en chiffres là où le texte les écrit en lettres, écorche l'arabe translittéré, et abandonne les longues énumérations de noms de lettres."
+        },
+        {
+          "id": "safinat-as-salat-ch08-s18",
+          "position": 18,
+          "page": 50,
+          "arabe": "(السَّابِعَ عَشَرَ) الصَّلَاةُ عَلَى النَّبِىِّ ﷺ بَعْدَ التَّشَهُّدِ فِى الْقُعُودِ وَأَقَلُّهَا اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ",
+          "traduction_fr": "Le dix-septième : la prière sur le Prophète ﷺ après le tashahhud, pendant cette assise ; sa forme minimale est « Allâhumma salli 'alâ Muhammad ».",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s18-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.867,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s18-fr.mp3",
+          "_duree_audio_fr": 10.56,
+          "_note_audio_fr": "71% à la relecture, sous le seuil de 80 %. Entendu : « Le 17ème, la prière sur le prophète sallallahu alayhi wa sallam après le tasha'oud, pendant cette assise, sa forme minimale est « Allahumma salia la muhammad ». ». CONTRÔLE DE TRONCATURE, 10/12/2026 : 145 caractères en 10.6 s, soit 13.7 car/s, pour une médiane de 17.1 car/s sur ce livre — NON TRONQUÉ. La note basse vient de la relecture, non de la voix : Whisper écrit les nombres en chiffres là où le texte les écrit en lettres, écorche l'arabe translittéré, et abandonne les longues énumérations de noms de lettres."
+        },
+        {
+          "id": "safinat-as-salat-ch08-s19",
+          "position": 19,
+          "page": 50,
+          "arabe": "(الثَّامِنَ عَشَرَ) السَّلَامُ بَعْدَهَا فِى الْقُعُودِ وَأَقَلُّهُ السَّلَامُ عَلَيْكُمْ",
+          "traduction_fr": "Le dix-huitième : le salut après elle, pendant cette assise ; sa forme minimale est « as-salâmu 'alaykum ».",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch08-s19-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch08-s19-fr.mp3",
+          "_duree_audio_fr": 8.96
+        }
+      ],
+      "questions": [
+        {
+          "id": "safinat-as-salat-ch08-q01",
+          "position": 1,
+          "enonce_fr": "Combien de piliers la prière compte-t-elle dans cet ouvrage ?",
+          "bonne_reponse": "c",
+          "explication_fr": "Dix-sept dans la Safîna : les deux décrivent la même prière.",
+          "segment_source": "safinat-as-salat-ch08-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Quinze"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Dix-sept"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Dix-neuf"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch08-q02",
+          "position": 2,
+          "enonce_fr": "D'où vient l'écart avec la Safîna ?",
+          "bonne_reponse": "a",
+          "explication_fr": "C'est un découpage différent, non une divergence de doctrine.",
+          "segment_source": "safinat-as-salat-ch08-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Cet auteur compte séparément la seconde prosternation et son immobilité"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Il ajoute deux gestes nouveaux"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Il suit une autre école"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch08-q03",
+          "position": 3,
+          "enonce_fr": "Combien de choses doivent être présentes au cœur au moment du takbîr ?",
+          "bonne_reponse": "b",
+          "explication_fr": "L'acte, son caractère obligatoire, et laquelle des cinq prières.",
+          "segment_source": "safinat-as-salat-ch08-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Deux"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Trois"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Cinq"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch08-q04",
+          "position": 4,
+          "enonce_fr": "Celui qui prie derrière un imam ajoute à son intention :",
+          "bonne_reponse": "a",
+          "explication_fr": "C'est la seule chose qu'il ajoute.",
+          "segment_source": "safinat-as-salat-ch08-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. La pensée qu'il suit un imam"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Le nombre d'unités"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Le nom de l'imam"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch08-q05",
+          "position": 5,
+          "enonce_fr": "Se tenir debout en s'aidant d'une canne ou de quelqu'un :",
+          "bonne_reponse": "b",
+          "explication_fr": "La capacité s'apprécie avec les appuis disponibles.",
+          "segment_source": "safinat-as-salat-ch08-s05",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Ne compte pas"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Compte comme se tenir debout"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. N'est permis qu'aux personnes âgées"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch08-q06",
+          "position": 6,
+          "enonce_fr": "L'inclinaison se fait :",
+          "bonne_reponse": "a",
+          "explication_fr": "C'est la description de l'auteur.",
+          "segment_source": "safinat-as-salat-ch08-s06",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Sans fléchir les genoux, jusqu'à ce que les paumes atteignent les genoux"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. En fléchissant les genoux"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. En s'accroupissant"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch08-q07",
+          "position": 7,
+          "enonce_fr": "L'immobilité après l'inclinaison exige :",
+          "bonne_reponse": "c",
+          "explication_fr": "Il ne doit pas y avoir un seul geste continu.",
+          "segment_source": "safinat-as-salat-ch08-s07",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. De compter jusqu'à trois"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. De fermer les yeux"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Que la descente et la remontée soient deux gestes séparés par un arrêt"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch08-q08",
+          "position": 8,
+          "enonce_fr": "Pendant la prosternation, le bas du dos doit être :",
+          "bonne_reponse": "c",
+          "explication_fr": "C'est la description du neuvième pilier.",
+          "segment_source": "safinat-as-salat-ch08-s10",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Plus bas que la tête"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Au même niveau"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Plus haut que les épaules et la tête"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch08-q09",
+          "position": 9,
+          "enonce_fr": "Le front, pendant la prosternation, se pose :",
+          "bonne_reponse": "a",
+          "explication_fr": "Deux exigences réunies.",
+          "segment_source": "safinat-as-salat-ch08-s10",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Découvert, sur une surface qui ne bouge pas"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Sur le vêtement"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Sur les mains"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch08-q10",
+          "position": 10,
+          "enonce_fr": "La forme minimale de la prière sur le Prophète ﷺ est :",
+          "bonne_reponse": "b",
+          "explication_fr": "C'est le dix-septième pilier.",
+          "segment_source": "safinat-as-salat-ch08-s18",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Sallâ-Llâhu 'alayhi wa sallam"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Allâhumma salli 'alâ Muhammad"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Allâhumma barik 'alâ Muhammad"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch08-q11",
+          "position": 11,
+          "enonce_fr": "La forme minimale du salut est :",
+          "bonne_reponse": "b",
+          "explication_fr": "C'est le dix-huitième pilier.",
+          "segment_source": "safinat-as-salat-ch08-s19",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. As-salâmu 'alaykum wa rahmatu-Llâh"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. As-salâmu 'alaykum"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Salâmun 'alaykum"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch08-q12",
+          "position": 12,
+          "enonce_fr": "Combien de fois l'immobilité figure-t-elle parmi ces dix-neuf piliers ?",
+          "bonne_reponse": "a",
+          "explication_fr": "Après l'inclinaison, après le redressement, après chacune des deux prosternations, et entre elles.",
+          "segment_source": "safinat-as-salat-ch08-s07",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Cinq fois"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Deux fois"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Une fois"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safinat-as-salat-ch09",
+      "position": 9,
+      "titre": "L'ordre de la prière, et les trois sortes de piliers.",
+      "introduction_fr": "Le dix-neuvième pilier, c'est l'ordre — et l'auteur en profite pour dérouler une unité de prière du début à la fin, puis dire ce qui change dans les suivantes. Il classe ensuite les piliers en trois sortes : celui du cœur, ceux de la parole, ceux du corps. Chacune a ses conditions propres, et celles de la parole sont les plus exigeantes.",
+      "publie_en_base": false,
+      "segments": [
+        {
+          "id": "safinat-as-salat-ch09-s01",
+          "position": 1,
+          "page": "50-52",
+          "arabe": "(التَّاسِعَ عَشَرَ) التَّرْتِيبُ بِأَنْ يَأْتِىَ بِالنِّيَّةِ مَعَ التَّكْبِيرَةِ ثُمَّ الْفَاتِحَةِ فِى الْقِيَامِ ثُمَّ الرُّكُوعِ مَعَ طُمَأْنِينَتِهِ ثُمَّ الِاعْتِدَالِ مَعَ طُمَأْنِينَتِهِ ثُمَّ السُّجُودِ الأَوَّلِ مَعَ طُمَأْنِينَتِهِ ثُمَّ الْجُلُوسِ بَعْدَهُ مَعَ طُمَأْنِينَتِهِ ثُمَّ السُّجُودِ الثَّانِى مَعَ طُمَأْنِينَتِهِ فَهَذَا تَرْتِيبُ أَوَّلِ رَكْعَةٍ",
+          "traduction_fr": "Le dix-neuvième : l'ordre. Il accomplit l'intention avec la formule d'entrée, puis la Fâtiha debout, puis l'inclinaison avec son immobilité, puis le redressement avec son immobilité, puis la première prosternation avec son immobilité, puis l'assise qui la suit avec son immobilité, puis la seconde prosternation avec son immobilité. Tel est l'ordre de la première unité de prière.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch09-s01-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.821,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch09-s01-fr.mp3",
+          "_duree_audio_fr": 21.28
+        },
+        {
+          "id": "safinat-as-salat-ch09-s02",
+          "position": 2,
+          "page": 52,
+          "arabe": "ثُمَّ يَأْتِى بِبَاقِى الرَّكَعَاتِ مِثْلَهَا إِلَّا أَنَّهُ لَا يَأْتِى فِيهَا بِالنِّيَّةِ وَتَكْبِيرَةِ الإِحْرَامِ فَإِذَا تَمَّتْ رَكَعَاتُ فَرْضِهِ جَلَسَ الْجُلُوسَ الأَخِيرَ ثُمَّ قَرَأَ التَّشَهُّدَ فِيهِ صَلَّى عَلَى النَّبِىِّ، قَالَ اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ ثُمَّ قَالَ السَّلَامُ عَلَيْكُمْ",
+          "traduction_fr": "Puis il accomplit les autres unités de la même façon, sauf qu'il n'y refait ni l'intention ni la formule d'entrée. Lorsque les unités de sa prière obligatoire sont achevées, il s'assoit pour l'assise finale, y récite le tashahhud, prie sur le Prophète ﷺ en disant « Allâhumma salli 'alâ Muhammad », puis dit « as-salâmu 'alaykum ».",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "L'intention et la formule d'entrée n'ont lieu qu'une fois, au début : elles ouvrent la prière entière, non chaque unité.",
+          "audio_arabe": "safinat-as-salat-ch09-s02-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.757,
+          "debit_audio_arabe": 1.45,
+          "_validation_oreille_arabe": "VALIDÉ À L'OREILLE PAR LE PROPRIÉTAIRE, 10/12/2026. Les 18 segments arabes restés sous le seuil de 80 % lui ont été envoyés — enchaînement par livre, cinq des plus courts isolément, et le détail des mots entendus autrement (reecoute/20261210-safinat-*-ar-sous-seuil/). La question posée était précise : « Est-ce que l'article ال s'entend, sur ces cinq clips ? », après lui avoir dit que s'il l'entendait, ces dix-huit notes basses étaient des planchers de mesure et non des défauts. Sa réponse : « oui ». CE QUE LA MESURE VOYAIT : sur huit des quinze segments du premier livre, tous dans le chapitre des dix-sept piliers, la relecture perdait l'article défini — الصَّلَاةِ rendu « صلاه », الرُّكُوعُ rendu « ركوع ». Sur des segments de deux à quatre mots, cela coûte 33 à 50 points. La relecture ne l'entendait pas ; la voix le dit. Ne pas remarquer ces segments ni les reprendre sans un nouvel accord du propriétaire.",
+          "audio_fr": "safinat-as-salat-ch09-s02-fr.mp3",
+          "_duree_audio_fr": 20.64
+        },
+        {
+          "id": "safinat-as-salat-ch09-s03",
+          "position": 3,
+          "page": 52,
+          "arabe": "وَأَرْكَانُ الصَّلَاةِ ثَلَاثَةُ أَقْسَامٍ (الأَوَّلُ) قَلْبِىٌّ وَهُوَ النِّيَّةُ فَقَطْ وَشَرْطُهَا أَنْ تَكُونَ مَعَ تَكْبِيرَةِ الإِحْرَامِ وَأَنْ تَكُونَ فِى الْقِيَامِ",
+          "traduction_fr": "Les piliers de la prière se rangent en trois sortes. La première est celle du cœur, et c'est l'intention seule ; sa condition est d'accompagner la formule d'entrée et d'avoir lieu debout.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch09-s03-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.865,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch09-s03-fr.mp3",
+          "_duree_audio_fr": 10.08
+        },
+        {
+          "id": "safinat-as-salat-ch09-s04",
+          "position": 4,
+          "page": 52,
+          "arabe": "(الثَّانِى) الْقَوْلِيَّةُ وَهِىَ خَمْسَةٌ: تَكْبِيرَةُ الإِحْرَامِ أَوَّلَ الصَّلَاةِ وَقِرَاءَةُ الْفَاتِحَةِ فِى كُلِّ رَكْعَةٍ وَقِرَاءَةُ التَّشَهُّدِ وَالصَّلَاةُ عَلَى النَّبِىِّ وَالسَّلَامُ آخِرَ الصَّلَاةِ ثَلَاثَتُهَا فِى الْقَعْدَةِ الأَخِيرَةِ",
+          "traduction_fr": "La deuxième sorte est celle de la parole, et ils sont cinq : la formule d'entrée au début de la prière ; la récitation de la Fâtiha à chaque unité ; la récitation du tashahhud ; la prière sur le Prophète ﷺ ; et le salut à la fin de la prière — ces trois derniers pendant l'assise finale.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch09-s04-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.88,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch09-s04-fr.mp3",
+          "_duree_audio_fr": 16.8
+        },
+        {
+          "id": "safinat-as-salat-ch09-s05",
+          "position": 5,
+          "page": 52,
+          "arabe": "وَشَرْطُ هَذِهِ الْخَمْسَةِ أَنْ يُسْمِعَ نَفْسَهُ إِذَا لَمْ يَكُنْ أَصَمَّ وَلَا مَانِعَ رِيحٍ وَلَغَطٍ وَنَحْوِهِمَا وَإِلَّا رَفَعَ بِحَيْثُ لَوْ زَالَ الصَّمَمُ وَالْمَانِعُ لَسَمِعَ",
+          "traduction_fr": "La condition de ces cinq paroles est qu'il s'entende lui-même, s'il n'est pas sourd et s'il n'y a pas d'obstacle — vent, brouhaha ou semblable. Sinon, il élève la voix de telle sorte que, la surdité ou l'obstacle disparaissant, il s'entendrait.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "La règle n'est donc pas « s'entendre » mais « parler assez fort pour que l'on s'entendrait sans l'obstacle ». Elle vaut aussi pour le sourd.",
+          "audio_arabe": "safinat-as-salat-ch09-s05-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.833,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch09-s05-fr.mp3",
+          "_duree_audio_fr": 14.4
+        },
+        {
+          "id": "safinat-as-salat-ch09-s06",
+          "position": 6,
+          "page": 52,
+          "arabe": "وَأَنْ لَا يَنْقُصَ شَيْئاً مِنْ تَشْدِيدَاتِهَا وَحُرُوفِهَا وَأَنْ يُخْرِجَهَا مِنْ مَخَارِجِهَا وَأَنْ لَا يُغَيِّرَ شَيْئاً مِنْ حَرَكَاتِهَا تَغْيِيراً يُبْطِلُ مَعْنَاهَا وَأَنْ لَا يَزِيدَ فِيهَا حَرْفاً يَبْطُلُ بِهِ مَعْنَاهَا وَأَنْ يُوَالِىَ بَيْنَ كَلِمَاتِهَا وَأَنْ يَأْتِيَهَا عَلَى نَظْمِهَا الْمَعْرُوفِ",
+          "traduction_fr": "Et qu'il n'en retranche ni redoublement ni lettre ; qu'il prononce chaque lettre de son point d'articulation ; qu'il ne change aucune de leurs voyelles d'une manière qui en détruise le sens ; qu'il n'y ajoute aucune lettre qui en détruise le sens ; qu'il enchaîne leurs mots sans rupture ; et qu'il les dise dans l'ordre connu.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch09-s06-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.919,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch09-s06-fr.mp3",
+          "_duree_audio_fr": 16.32,
+          "_note_audio_fr": "80% à la relecture, sous le seuil de 80 %. Entendu : « et qu'ils n'en retranchent ni redoublement ni lettres, qu'ils prononcent chaque lettre de son point d'articulation, qu'ils ne changent aucune de leurs voyelles  ». CONTRÔLE DE TRONCATURE, 10/12/2026 : 327 caractères en 16.3 s, soit 20.0 car/s, pour une médiane de 17.1 car/s sur ce livre — NON TRONQUÉ. La note basse vient de la relecture, non de la voix : Whisper écrit les nombres en chiffres là où le texte les écrit en lettres, écorche l'arabe translittéré, et abandonne les longues énumérations de noms de lettres."
+        },
+        {
+          "id": "safinat-as-salat-ch09-s07",
+          "position": 7,
+          "page": "52-54",
+          "arabe": "(الثَّالِثُ) الْفِعْلِيَّةُ وَهِىَ ثَلَاثَةَ عَشَرَ: الْقِيَامُ وَالرُّكُوعُ وَطُمَأْنِينَتُهُ وَالِاعْتِدَالُ وَطُمَأْنِينَتُهُ وَالسُّجُودُ الأَوَّلُ وَطُمَأْنِينَتُهُ وَالْجُلُوسُ بَعْدَهُ وَطُمَأْنِينَتُهُ وَالسُّجُودُ الثَّانِى وَطُمَأْنِينَتُهُ وَوَاحِدٌ بَعْدَ آخِرِ رَكْعَةٍ وَهُوَ الْجُلُوسُ الأَخِيرُ وَوَاحِدٌ يَنْشَأُ مِنْ فِعْلِ هَذِهِ الأَرْكَانِ فِى مَوْضِعِهَا وَهُوَ التَّرْتِيبُ",
+          "traduction_fr": "La troisième sorte est celle du corps, et ils sont treize : se tenir debout ; l'inclinaison et son immobilité ; le redressement et son immobilité ; la première prosternation et son immobilité ; l'assise qui la suit et son immobilité ; la seconde prosternation et son immobilité ; un treizième qui vient après la dernière unité, l'assise finale ; et un dernier qui naît du fait d'accomplir ces piliers à leur place, c'est-à-dire l'ordre.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Un pilier « qui naît » des autres : l'ordre n'est pas un geste de plus, c'est la juste disposition de tous les autres.",
+          "audio_arabe": "safinat-as-salat-ch09-s07-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.841,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch09-s07-fr.mp3",
+          "_duree_audio_fr": 23.36
+        },
+        {
+          "id": "safinat-as-salat-ch09-s08",
+          "position": 8,
+          "page": 54,
+          "arabe": "وَشَرْطُ الأَرْكَانِ الْفِعْلِيَّةِ صِحَّةُ مَا قَبْلَهَا مِنَ الأَرْكَانِ وَأَنْ لَا يَقْصِدَ بِهَا غَيْرَهَا",
+          "traduction_fr": "La condition des piliers du corps est que les piliers qui les précèdent soient valables, et qu'on ne les accomplisse pas en visant autre chose qu'eux.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "« En visant autre chose » : se baisser pour ramasser un objet ne vaut pas inclinaison, même si le corps prend la même position.",
+          "audio_arabe": "safinat-as-salat-ch09-s08-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.923,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch09-s08-fr.mp3",
+          "_duree_audio_fr": 7.68
+        }
+      ],
+      "questions": [
+        {
+          "id": "safinat-as-salat-ch09-q01",
+          "position": 1,
+          "enonce_fr": "Dans les unités qui suivent la première, on ne refait pas :",
+          "bonne_reponse": "b",
+          "explication_fr": "Elles ouvrent la prière entière, non chaque unité.",
+          "segment_source": "safinat-as-salat-ch09-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. La Fâtiha"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. L'intention ni la formule d'entrée"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. L'inclinaison"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch09-q02",
+          "position": 2,
+          "enonce_fr": "En combien de sortes les piliers se rangent-ils ?",
+          "bonne_reponse": "b",
+          "explication_fr": "Celui du cœur, ceux de la parole, ceux du corps.",
+          "segment_source": "safinat-as-salat-ch09-s03",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Deux"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Trois"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Cinq"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch09-q03",
+          "position": 3,
+          "enonce_fr": "Le seul pilier du cœur est :",
+          "bonne_reponse": "a",
+          "explication_fr": "Et sa condition est d'accompagner la formule d'entrée, debout.",
+          "segment_source": "safinat-as-salat-ch09-s03",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. L'intention"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. La concentration"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. La crainte"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch09-q04",
+          "position": 4,
+          "enonce_fr": "Combien de piliers de parole ?",
+          "bonne_reponse": "c",
+          "explication_fr": "Dont trois ont lieu pendant l'assise finale.",
+          "segment_source": "safinat-as-salat-ch09-s04",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Trois"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Quatre"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Cinq"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch09-q05",
+          "position": 5,
+          "enonce_fr": "Un sourd doit prononcer les paroles de la prière :",
+          "bonne_reponse": "a",
+          "explication_fr": "La règle vaut aussi pour lui, par cette mesure.",
+          "segment_source": "safinat-as-salat-ch09-s05",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Assez fort pour qu'il s'entendrait si sa surdité disparaissait"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. À voix haute pour tous"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. En silence"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch09-q06",
+          "position": 6,
+          "enonce_fr": "Changer une voyelle dans la Fâtiha :",
+          "bonne_reponse": "c",
+          "explication_fr": "C'est l'altération du sens qui est visée.",
+          "segment_source": "safinat-as-salat-ch09-s06",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. N'a jamais d'effet"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Invalide dans tous les cas"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Invalide si cela détruit le sens"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch09-q07",
+          "position": 7,
+          "enonce_fr": "Combien de piliers du corps ?",
+          "bonne_reponse": "a",
+          "explication_fr": "Y compris l'assise finale et l'ordre.",
+          "segment_source": "safinat-as-salat-ch09-s07",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Treize"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Onze"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Neuf"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch09-q08",
+          "position": 8,
+          "enonce_fr": "L'ordre est un pilier qui :",
+          "bonne_reponse": "b",
+          "explication_fr": "Ce n'est pas un geste de plus.",
+          "segment_source": "safinat-as-salat-ch09-s07",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. S'ajoute aux autres comme un geste"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Naît de la juste disposition des autres"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Ne concerne que la première unité"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch09-q09",
+          "position": 9,
+          "enonce_fr": "Se baisser pour ramasser un objet pendant la prière :",
+          "bonne_reponse": "a",
+          "explication_fr": "On n'accomplit pas un pilier en visant autre chose.",
+          "segment_source": "safinat-as-salat-ch09-s08",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Ne vaut pas inclinaison"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Vaut inclinaison si le corps prend la même position"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Vaut inclinaison si l'on dit la formule"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safinat-as-salat-ch10",
+      "position": 10,
+      "titre": "Les douze choses qui annulent la prière.",
+      "introduction_fr": "Douze ici, quatorze dans la Safîna : les deux listes se recoupent largement mais ne se superposent pas. Celle-ci est plus attentive à la différence entre le volontaire et l'involontaire, et elle se termine par deux règles de rattrapage que l'on ne trouve pas ailleurs : que faire quand on s'aperçoit, en plein geste, qu'on a sauté le précédent.",
+      "publie_en_base": false,
+      "segments": [
+        {
+          "id": "safinat-as-salat-ch10-s01",
+          "position": 1,
+          "page": 54,
+          "arabe": "وَأَمَّا مُبْطِلَاتُ الصَّلَاةِ فَاثْنَا عَشَرَ",
+          "traduction_fr": "Quant à ce qui annule la prière, il y a douze choses.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch10-s01-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.8,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch10-s01-fr.mp3",
+          "_duree_audio_fr": 3.84
+        },
+        {
+          "id": "safinat-as-salat-ch10-s02",
+          "position": 2,
+          "page": 54,
+          "arabe": "(الأَوَّلُ) فَقْدُ شَرْطٍ مِنْ شُرُوطِهَا الِاثْنَىْ عَشَرَ عَمْداً وَلَوْ بِإِكْرَاهٍ أَوْ سَهْواً أَوْ جَهْلًا",
+          "traduction_fr": "Le premier : perdre l'une de ses douze conditions, volontairement, fût-ce sous la contrainte, ou par inadvertance, ou par ignorance.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch10-s02-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.923,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch10-s02-fr.mp3",
+          "_duree_audio_fr": 9.28
+        },
+        {
+          "id": "safinat-as-salat-ch10-s03",
+          "position": 3,
+          "page": 54,
+          "arabe": "(الثَّانِى) فَقْدُ رُكْنٍ مِنْ أَرْكَانِهَا التِّسْعَةَ عَشَرَ عَمْداً فَإِنْ كَانَ سَهْواً أَتَى بِهِ إِذَا ذَكَرَهُ وَلَا يُحْسَبُ مَا فَعَلَهُ بَعْدَ الْمَتْرُوكِ حَتَّى يَأْتِىَ بِهِ",
+          "traduction_fr": "Le deuxième : omettre volontairement l'un de ses dix-neuf piliers. Si c'est par inadvertance, il l'accomplit dès qu'il s'en souvient, et ce qu'il a fait après l'omission ne compte pas tant qu'il ne l'a pas accompli.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "L'omission involontaire ne rompt donc pas la prière : elle la suspend, jusqu'à réparation.",
+          "audio_arabe": "safinat-as-salat-ch10-s03-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.958,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch10-s03-fr.mp3",
+          "_duree_audio_fr": 11.68
+        },
+        {
+          "id": "safinat-as-salat-ch10-s04",
+          "position": 4,
+          "page": 54,
+          "arabe": "(الثَّالِثُ) زِيَادَةُ رُكْنٍ مِنْ أَرْكَانِهَا الْفِعْلِيَّةِ أَوْ إِتْيَانُ النِّيَّةِ أَوْ تَكْبِيرَةِ الإِحْرَامِ أَوِ السَّلَامِ فِى غَيْرِ مَحَلِّهِ عَمْداً فَإِنْ كَانَ سَهْواً أَوْ زَادَ غَيْرَ مَا ذُكِرَ مِنَ الأَرْكَانِ عَمْداً أَوْ سَهْواً لَمْ تَبْطُلْ",
+          "traduction_fr": "Le troisième : ajouter volontairement un pilier du corps, ou placer hors de sa place l'intention, la formule d'entrée ou le salut. Si c'est par inadvertance, ou s'il ajoute un autre pilier que ceux-là, volontairement ou non, la prière n'est pas annulée.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch10-s04-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.939,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch10-s04-fr.mp3",
+          "_duree_audio_fr": 15.68
+        },
+        {
+          "id": "safinat-as-salat-ch10-s05",
+          "position": 5,
+          "page": 54,
+          "arabe": "(الرَّابِعُ) أَنْ تَتَحَرَّكَ حَرَكَةً وَاحِدَةً مُفْرِطَةً أَوْ ثَلَاثُ حَرَكَاتٍ مُتَوَالِيَةٍ عَمْداً كَانَ أَوْ سَهْواً أَوْ جَهْلًا",
+          "traduction_fr": "Le quatrième : un seul mouvement démesuré, ou trois mouvements consécutifs, que ce soit volontairement, par inadvertance ou par ignorance.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch10-s05-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch10-s05-fr.mp3",
+          "_duree_audio_fr": 9.12
+        },
+        {
+          "id": "safinat-as-salat-ch10-s06",
+          "position": 6,
+          "page": 54,
+          "arabe": "(الْخَامِسُ) أَنْ يَأْكُلَ أَوْ يَشْرَبَ قَلِيلًا عَمْداً فَإِنْ كَانَ سَهْواً أَوْ جَهْلًا وَعُذِرَ لَمْ تَبْطُلْ بِالْقَلِيلِ وَبَطَلَتْ بِالْكَثِيرِ",
+          "traduction_fr": "Le cinquième : manger ou boire, même peu, volontairement. Si c'est par inadvertance ou par ignorance excusable, le peu n'annule pas, mais le beaucoup annule.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch10-s06-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch10-s06-fr.mp3",
+          "_duree_audio_fr": 10.08
+        },
+        {
+          "id": "safinat-as-salat-ch10-s07",
+          "position": 7,
+          "page": 54,
+          "arabe": "(السَّادِسُ) فِعْلُ شَىْءٍ مِنْ مُفْطِرَاتِ الصَّائِمِ غَيْرِ الأَكْلِ وَالشُّرْبِ",
+          "traduction_fr": "Le sixième : faire une des choses qui rompent le jeûne, autres que manger et boire.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch10-s07-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.778,
+          "debit_audio_arabe": 1.45,
+          "_validation_oreille_arabe": "VALIDÉ À L'OREILLE PAR LE PROPRIÉTAIRE, 10/12/2026. Les 18 segments arabes restés sous le seuil de 80 % lui ont été envoyés — enchaînement par livre, cinq des plus courts isolément, et le détail des mots entendus autrement (reecoute/20261210-safinat-*-ar-sous-seuil/). La question posée était précise : « Est-ce que l'article ال s'entend, sur ces cinq clips ? », après lui avoir dit que s'il l'entendait, ces dix-huit notes basses étaient des planchers de mesure et non des défauts. Sa réponse : « oui ». CE QUE LA MESURE VOYAIT : sur huit des quinze segments du premier livre, tous dans le chapitre des dix-sept piliers, la relecture perdait l'article défini — الصَّلَاةِ rendu « صلاه », الرُّكُوعُ rendu « ركوع ». Sur des segments de deux à quatre mots, cela coûte 33 à 50 points. La relecture ne l'entendait pas ; la voix le dit. Ne pas remarquer ces segments ni les reprendre sans un nouvel accord du propriétaire.",
+          "audio_fr": "safinat-as-salat-ch10-s07-fr.mp3",
+          "_duree_audio_fr": 5.6
+        },
+        {
+          "id": "safinat-as-salat-ch10-s08",
+          "position": 8,
+          "page": 54,
+          "arabe": "(السَّابِعُ) قَطْعُ النِّيَّةِ كَأَنْ يَنْوِىَ الْخُرُوجَ مِنَ الصَّلَاةِ",
+          "traduction_fr": "Le septième : rompre l'intention, par exemple en formant le projet de sortir de la prière.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch10-s08-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch10-s08-fr.mp3",
+          "_duree_audio_fr": 5.92
+        },
+        {
+          "id": "safinat-as-salat-ch10-s09",
+          "position": 9,
+          "page": 54,
+          "arabe": "(الثَّامِنُ) تَعْلِيقُ الْخُرُوجِ مِنْهَا كَأَنْ يَنْوِىَ إِذَا جَاءَ زَيْدٌ خَرَجْتُ مِنْهَا",
+          "traduction_fr": "Le huitième : subordonner sa sortie à une condition, comme de se dire : si untel arrive, je sortirai de la prière.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch10-s09-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch10-s09-fr.mp3",
+          "_duree_audio_fr": 8.16
+        },
+        {
+          "id": "safinat-as-salat-ch10-s10",
+          "position": 10,
+          "page": 56,
+          "arabe": "(التَّاسِعُ) التَّرَدُّدُ فِى قَطْعِهَا كَأَنْ تَحْدُثَ لَهُ حَاجَةٌ فِى الصَّلَاةِ فَتَرَدَّدَ بَيْنَ قَطْعِ الصَّلَاةِ وَالْخُرُوجِ مِنْهَا وَبَيْنَ تَكْمِيلِهَا",
+          "traduction_fr": "Le neuvième : hésiter à l'interrompre, comme lorsqu'un besoin survient en pleine prière et qu'il balance entre l'interrompre et l'achever.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch10-s10-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch10-s10-fr.mp3",
+          "_duree_audio_fr": 8.16
+        },
+        {
+          "id": "safinat-as-salat-ch10-s11",
+          "position": 11,
+          "page": 56,
+          "arabe": "(الْعَاشِرُ) الشَّكُّ فِى وَاجِبٍ مِنْ وَاجِبَاتِ النِّيَّةِ إِذَا طَالَ زَمَنُهُ عُرْفاً أَوْ فَعَلَ مَعَهُ رُكْناً فِعْلِيًّا أَوْ قَوْلِيًّا",
+          "traduction_fr": "Le dixième : douter de l'une des exigences de l'intention, si ce doute se prolonge selon l'usage, ou s'il accomplit pendant ce doute un pilier du corps ou de la parole.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch10-s11-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.8,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch10-s11-fr.mp3",
+          "_duree_audio_fr": 10.24
+        },
+        {
+          "id": "safinat-as-salat-ch10-s12",
+          "position": 12,
+          "page": 56,
+          "arabe": "(الْحَادِى عَشَرَ) قَطْعُ رُكْنٍ مِنْ أَرْكَانِهَا الْفِعْلِيَّةِ لِأَجْلِ سُنَّةٍ كَمَنْ قَامَ نَاسِياً لِلتَّشَهُّدِ الأَوَّلِ ثُمَّ عَادَلَهُ عَالِماً عَامِداً",
+          "traduction_fr": "Le onzième : interrompre un pilier du corps pour accomplir un acte recommandé, comme celui qui s'est relevé en oubliant le premier tashahhud, puis y revient en sachant et en le voulant.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "La règle est contre-intuitive : une fois le pilier engagé, revenir en arrière pour un simple acte recommandé annule la prière.",
+          "audio_arabe": "safinat-as-salat-ch10-s12-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.824,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch10-s12-fr.mp3",
+          "_duree_audio_fr": 11.04
+        },
+        {
+          "id": "safinat-as-salat-ch10-s13",
+          "position": 13,
+          "page": 56,
+          "arabe": "(الثَّانِى عَشَرَ) الْبَقَاءُ فِى رُكْنٍ إِذَا تَيَقَّنَ تَرْكَ مَا قَبْلَهُ أَوْ شَكَّ فِيهِ إِذَا طَالَ عُرْفاً بَلْ يَلْزَمُهُ الْعَوْدُ فَوْراً إِلَى فِعْلِ مَا تَيَقَّنَ تَرْكَهُ أَوْ شَكَّ فِيهِ إِلَّا إِنْ كَانَ مَأْمُوماً فَيَأْتِى بِرَكْعَةٍ بَعْدَ سَلَامِ إِمَامِهِ وَلَا يَجُوزُ لَهُ الْعَوْدُ",
+          "traduction_fr": "Le douzième : rester dans un pilier alors qu'on est certain d'avoir omis celui d'avant, ou qu'on en doute, si cela se prolonge selon l'usage. Il doit au contraire revenir aussitôt à ce qu'il est sûr d'avoir omis ou ce dont il doute — sauf s'il suit un imam : il accomplit alors une unité après le salut de celui-ci, et il ne lui est pas permis de revenir en arrière.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch10-s13-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch10-s13-fr.mp3",
+          "_duree_audio_fr": 18.88
+        }
+      ],
+      "questions": [
+        {
+          "id": "safinat-as-salat-ch10-q01",
+          "position": 1,
+          "enonce_fr": "Combien de choses annulent la prière dans cet ouvrage ?",
+          "bonne_reponse": "b",
+          "explication_fr": "Quatorze dans la Safîna : les listes se recoupent sans se superposer.",
+          "segment_source": "safinat-as-salat-ch10-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Dix"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Douze"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Quatorze"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch10-q02",
+          "position": 2,
+          "enonce_fr": "Omettre un pilier par inadvertance :",
+          "bonne_reponse": "b",
+          "explication_fr": "Ce qui suit l'omission ne compte pas tant qu'elle n'est pas réparée.",
+          "segment_source": "safinat-as-salat-ch10-s03",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Annule la prière"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Suspend la prière jusqu'à ce qu'on le rattrape"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. N'a aucun effet"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch10-q03",
+          "position": 3,
+          "enonce_fr": "Ajouter une inclinaison par inadvertance :",
+          "bonne_reponse": "a",
+          "explication_fr": "Seul l'ajout volontaire annule.",
+          "segment_source": "safinat-as-salat-ch10-s04",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. N'annule pas la prière"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Annule la prière"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Oblige à recommencer"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch10-q04",
+          "position": 4,
+          "enonce_fr": "Manger un peu par inadvertance :",
+          "bonne_reponse": "a",
+          "explication_fr": "Mais manger beaucoup annule, même par inadvertance.",
+          "segment_source": "safinat-as-salat-ch10-s06",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. N'annule pas la prière"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Annule la prière"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Oblige à une prosternation d'oubli"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch10-q05",
+          "position": 5,
+          "enonce_fr": "Se dire « si untel arrive, je sors de la prière » :",
+          "bonne_reponse": "b",
+          "explication_fr": "Subordonner sa sortie suffit.",
+          "segment_source": "safinat-as-salat-ch10-s09",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. N'a pas d'effet"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Annule la prière immédiatement"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Annule seulement si untel arrive"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch10-q06",
+          "position": 6,
+          "enonce_fr": "Celui qui s'est relevé en oubliant le premier tashahhud et y revient sciemment :",
+          "bonne_reponse": "c",
+          "explication_fr": "Une fois le pilier engagé, revenir pour un acte recommandé annule.",
+          "segment_source": "safinat-as-salat-ch10-s12",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Doit une prosternation d'oubli"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Fait bien"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Annule sa prière"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch10-q07",
+          "position": 7,
+          "enonce_fr": "Celui qui, en plein geste, se rend compte d'avoir sauté le précédent doit :",
+          "bonne_reponse": "b",
+          "explication_fr": "Sauf s'il suit un imam.",
+          "segment_source": "safinat-as-salat-ch10-s13",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Continuer et réparer à la fin"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Revenir aussitôt à ce qu'il a omis"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Recommencer la prière"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch10-q08",
+          "position": 8,
+          "enonce_fr": "S'il suit un imam, celui-là doit :",
+          "bonne_reponse": "a",
+          "explication_fr": "Et il ne lui est pas permis de revenir en arrière.",
+          "segment_source": "safinat-as-salat-ch10-s13",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Accomplir une unité après le salut de l'imam"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Sortir de la prière"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Revenir en arrière"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safinat-as-salat-ch11",
+      "position": 11,
+      "titre": "La prière récitée, du début au premier tashahhud.",
+      "introduction_fr": "L'auteur quitte ici le registre des règles pour celui de la pratique : il fait réciter la prière, formule après formule, dans l'ordre où elles viennent. C'est la partie la plus directement utile du livre — celle qu'on peut suivre en priant. Il la fait précéder d'un avertissement sur les actes recommandés, qu'il ne faut pas négliger par paresse.",
+      "publie_en_base": false,
+      "segments": [
+        {
+          "id": "safinat-as-salat-ch11-s01",
+          "position": 1,
+          "page": 56,
+          "arabe": "فَهَذِهِ الأَحْكَامُ يَلْزَمُ كُلَّ مُسْلِمٍ مَعْرِفَتُهَا وَلِلْوُضُوءِ وَلِلْغُسْلِ وَالصَّلَاةِ سُنَنٌ كَثِيرَةٌ جِدًّا فَمَنْ أَرَادَ حَيَاةَ قَلْبِهِ وَالْفَوْزَ عِنْدَ رَبِّهِ فَلْيَتَعَلَّمْهَا وَيَعْمَلْ بِهَا فَلَا يَتْرُكُهَا إِلَّا مُتَسَاهِلٌ أَوْ لَاهٍ أَوْ سَاءٍ أَوْ جَاهِلٌ",
+          "traduction_fr": "Ces règles, tout musulman est tenu de les connaître. Les ablutions, le bain rituel et la prière ont en outre des actes recommandés très nombreux : qui veut la vie de son cœur et la réussite auprès de son Seigneur, qu'il les apprenne et les mette en pratique. Ne les délaisse qu'un négligent, un distrait, un homme de mauvaise conduite, ou un ignorant.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "L'auteur distingue quatre manières de laisser tomber les actes recommandés, et aucune n'est flatteuse — c'est sa façon d'insister.",
+          "audio_arabe": "safinat-as-salat-ch11-s01-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.889,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch11-s01-fr.mp3",
+          "_duree_audio_fr": 18.24
+        },
+        {
+          "id": "safinat-as-salat-ch11-s02",
+          "position": 2,
+          "page": 56,
+          "arabe": "وَمِمَّا يَتَأَكَّدُ مَعْرِفَتُهُ أَذْكَارُ الصَّلَاةِ وَنَحْنُ نَذْكُرُهَا هُنَا بِاخْتِصَارٍ فَيَقُولُ الْمُصَلِّى أُصَلِّى فَرْضَ الظُّهْرِ أَرْبَعَ رَكَعَاتٍ أَدَاءً مُسْتَقْبِلَ الْقِبْلَةِ مَأْمُوماً للهِ تَعَالَى اللهُ أَكْبَرُ",
+          "traduction_fr": "Parmi ce qu'il importe le plus de connaître, il y a les formules de la prière ; nous les rapportons ici en abrégé. Celui qui prie dit : « J'accomplis la prière obligatoire du zuhr, quatre unités, à son heure, tourné vers la qibla, en suivant l'imam, pour Allah le Très-Haut. Allâhu akbar. »",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch11-s02-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.809,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch11-s02-fr.mp3",
+          "_duree_audio_fr": 16.32
+        },
+        {
+          "id": "safinat-as-salat-ch11-s03",
+          "position": 3,
+          "page": 56,
+          "arabe": "وَيُبْدِلُ الظُّهْرَ فِى غَيْرِهَا بِاسْمِهَا وَيَذْكُرُ عَدَدَ رَكَعَاتِهَا وَيَقُولُ إِمَاماً بَدَلَ مَأْمُوماً إِنْ كَانَ إِمَاماً وَيَتْرُكُهُمَا إِنْ كَانَ مُنْفَرِداً",
+          "traduction_fr": "Pour une autre prière, il remplace « zuhr » par son nom et en indique le nombre d'unités. S'il dirige, il dit « en dirigeant » au lieu de « en suivant l'imam » ; et s'il prie seul, il laisse les deux.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch11-s03-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 1,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch11-s03-fr.mp3",
+          "_duree_audio_fr": 12.32
+        },
+        {
+          "id": "safinat-as-salat-ch11-s04",
+          "position": 4,
+          "page": "56-58",
+          "arabe": "ثُمَّ يَقُولُ وَجَّهْتُ وَجْهِىَ لِلَّذِى فَطَرَ السَّمَوَاتِ وَالأَرْضَ حَنِيفاً مُسْلِماً وَمَا أَنَا مِنَ الْمُشْرِكِينَ. إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى للهِ رَبِّ الْعَالَمِينَ لَا شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ",
+          "traduction_fr": "Puis il dit : « J'ai tourné mon visage vers Celui qui a créé les cieux et la terre, en monothéiste soumis, et je ne suis pas de ceux qui Lui associent. Ma prière, mes actes de dévotion, ma vie et ma mort appartiennent à Allah, Seigneur des mondes, qui n'a pas d'associé. Cela m'a été ordonné, et je suis de ceux qui se soumettent. »",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "C'est l'invocation d'ouverture, dite après la formule d'entrée et avant la Fâtiha.",
+          "audio_arabe": "safinat-as-salat-ch11-s04-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.9,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch11-s04-fr.mp3",
+          "_duree_audio_fr": 19.04
+        },
+        {
+          "id": "safinat-as-salat-ch11-s05",
+          "position": 5,
+          "page": 58,
+          "arabe": "أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ (بِسْمِ اللهِ الرَّحْمنِ الرَّحِيمِ) الْحَمْدُ للهِ رَبِّ الْعَالَمِينَ. الرَّحْمنِ الرَّحِيمِ. مَالِكِ يَوْمِ الدِّينِ. إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ. اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ. صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ. آمِينَ",
+          "traduction_fr": "« Je cherche refuge auprès d'Allah contre Satan le maudit. Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux. Louange à Allah, Seigneur des mondes. Le Tout Miséricordieux, le Très Miséricordieux. Maître du Jour de la rétribution. C'est Toi que nous adorons, et c'est Toi dont nous implorons l'aide. Guide-nous sur le droit chemin, le chemin de ceux que Tu as comblés de Tes bienfaits, non de ceux qui ont encouru Ta colère ni des égarés. Amen. »",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "C'est la sourate al-Fâtiha, récitée à chaque unité de prière.",
+          "coran": true,
+          "_decision_coran": "DÉCISION DU PROPRIÉTAIRE, 09/12/2026 : « Garde-les sans voix, comme les versets du premier livre. » Passage coranique : pas de voix arabe de synthèse. Il attend une récitation authentique aux droits vérifiés. L'audio français de la traduction est produit — c'est une traduction, pas une récitation. Ne pas rouvrir sans un nouvel accord du propriétaire.",
+          "audio_fr": "safinat-as-salat-ch11-s05-fr.mp3",
+          "_duree_audio_fr": 24.8
+        },
+        {
+          "id": "safinat-as-salat-ch11-s06",
+          "position": 6,
+          "page": 58,
+          "arabe": "ثُمَّ يَقْرَأُ السُّورَةَ اللهُ أَكْبَرُ سُبْحَانَ رَبِّىَ الْعَظِيمِ وَبِحَمْدِهِ (ثَلَاثَ مَرَّاتٍ) سَمِعَ اللهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ مِلْءُ السَّمَوَاتِ وَمِلْءُ الأَرْضِ وَمِلْءُ مَا شِئْتَ مِنْ شَىْءٍ بَعْدُ",
+          "traduction_fr": "Puis il récite une sourate. « Allâhu akbar. Gloire à mon Seigneur l'Immense, et louange à Lui » — trois fois. « Allah entend celui qui Le loue. Notre Seigneur, à Toi la louange, autant qu'en contiennent les cieux et la terre, et autant qu'en contient ce que Tu voudras ensuite. »",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "La première formule se dit pendant l'inclinaison ; la seconde en se redressant.",
+          "audio_arabe": "safinat-as-salat-ch11-s06-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.857,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch11-s06-fr.mp3",
+          "_duree_audio_fr": 15.84
+        },
+        {
+          "id": "safinat-as-salat-ch11-s07",
+          "position": 7,
+          "page": 58,
+          "arabe": "اللهُ أَكْبَرُ سُبْحَانَ رَبِّىَ الأَعْلَى وَبِحَمْدِهِ (ثَلَاثَ مَرَّاتٍ) اللهُ أَكْبَرُ رَبِّ اغْفِرْ لِى وَارْحَمْنِى وَاجْبُرْنِى وَارْفَعْنِى وَارْزُقْنِى وَاهْدِنِى وَعَافِنِى وَاعْفُ عَنِّى اللهُ أَكْبَرُ سُبْحَانَ رَبِّىَ الأَعْلَى وَبِحَمْدِهِ (ثَلَاثَ مَرَّاتٍ) فَهَذِهِ رَكْعَةٌ",
+          "traduction_fr": "« Allâhu akbar. Gloire à mon Seigneur le Très-Haut, et louange à Lui » — trois fois. « Allâhu akbar. Mon Seigneur, pardonne-moi, fais-moi miséricorde, répare ce qui est brisé en moi, élève-moi, pourvois à mes besoins, guide-moi, préserve-moi et efface mes fautes. Allâhu akbar. Gloire à mon Seigneur le Très-Haut, et louange à Lui » — trois fois. Voilà une unité de prière.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "La première formule se dit dans la prosternation, l'invocation entre les deux prosternations, la dernière dans la seconde prosternation.",
+          "audio_arabe": "safinat-as-salat-ch11-s07-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.9,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch11-s07-fr.mp3",
+          "_duree_audio_fr": 23.52
+        },
+        {
+          "id": "safinat-as-salat-ch11-s08",
+          "position": 8,
+          "page": 58,
+          "arabe": "وَيَفْعَلُ فِى بَاقِى الرَّكَعَاتِ جَمِيعَ مَا ذَكَرْنَاهُ إِلَّا النِّيَّةَ وَتَكْبِيرَةَ الإِحْرَامِ فَهِىَ فِى الأُولَى",
+          "traduction_fr": "Il fait dans les autres unités tout ce que nous venons de dire, à l'exception de l'intention et de la formule d'entrée, qui n'ont lieu que dans la première.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch11-s08-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.857,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch11-s08-fr.mp3",
+          "_duree_audio_fr": 8.32
+        },
+        {
+          "id": "safinat-as-salat-ch11-s09",
+          "position": 9,
+          "page": "58-60",
+          "arabe": "وَإِذَا زَادَتْ صَلَاتُهُ رَكْعَتَيْنِ جَلَسَ لِلتَّشَهُّدِ الأَوَّلِ فَيَقُولُ: التَّحِيَّاتُ الْمُبَارَكَاتُ الصَّلَوَاتُ الطَّيِّبَاتُ للهِ السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِىُّ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللهِ الصَّالِحِينَ أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَشْهَدُ أَنَّ مُحَمَّداً رَسُولُ اللهِ اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ اللهُ أَكْبَرُ ثُمَّ يَقُومُ وَيَأْتِى بِبَاقِى رَكَعَاتِ صَلَاتِهِ لَكِنْ لَا يَقْرَأُ سُورَةً بَعْدَ التَّشَهُّدِ الأَوَّلِ",
+          "traduction_fr": "Et si sa prière dépasse deux unités, il s'assoit pour le premier tashahhud et dit : « Les salutations, les bénédictions, les prières et les bonnes paroles appartiennent à Allah. Paix sur toi, ô Prophète, ainsi que la miséricorde d'Allah et Ses bénédictions. Paix sur nous et sur les serviteurs vertueux d'Allah. J'atteste qu'il n'y a de divinité qu'Allah, et j'atteste que Muhammad est le Messager d'Allah. Mon Dieu, prie sur Muhammad. Allâhu akbar. » Puis il se lève et accomplit les unités qui restent, mais sans réciter de sourate après le premier tashahhud.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Dernière indication de ce passage, facile à manquer : après le premier tashahhud, on récite la Fâtiha seule, sans sourate supplémentaire.",
+          "audio_arabe": "safinat-as-salat-ch11-s09-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.893,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch11-s09-fr.mp3",
+          "_duree_audio_fr": 32.0
+        }
+      ],
+      "questions": [
+        {
+          "id": "safinat-as-salat-ch11-q01",
+          "position": 1,
+          "enonce_fr": "Selon l'auteur, qui délaisse les actes recommandés ?",
+          "bonne_reponse": "b",
+          "explication_fr": "Quatre manières, dont aucune n'est flatteuse.",
+          "segment_source": "safinat-as-salat-ch11-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Celui qui manque de temps"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Un négligent, un distrait, un homme de mauvaise conduite ou un ignorant"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Celui qui prie seul"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch11-q02",
+          "position": 2,
+          "enonce_fr": "Dans la formule d'intention, celui qui prie seul :",
+          "bonne_reponse": "c",
+          "explication_fr": "Il laisse les deux mentions.",
+          "segment_source": "safinat-as-salat-ch11-s03",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Dit « en suivant l'imam »"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Dit « en dirigeant »"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Ne dit ni « en suivant l'imam » ni « en dirigeant »"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch11-q03",
+          "position": 3,
+          "enonce_fr": "L'invocation « J'ai tourné mon visage… » se dit :",
+          "bonne_reponse": "c",
+          "explication_fr": "C'est l'invocation d'ouverture.",
+          "segment_source": "safinat-as-salat-ch11-s04",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Avant la formule d'entrée"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Après la Fâtiha"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Après la formule d'entrée et avant la Fâtiha"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch11-q04",
+          "position": 4,
+          "enonce_fr": "« Gloire à mon Seigneur l'Immense » se dit :",
+          "bonne_reponse": "a",
+          "explication_fr": "« Gloire à mon Seigneur le Très-Haut » est celle de la prosternation.",
+          "segment_source": "safinat-as-salat-ch11-s06",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Dans l'inclinaison"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Dans la prosternation"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. En se redressant"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch11-q05",
+          "position": 5,
+          "enonce_fr": "« Allah entend celui qui Le loue » se dit :",
+          "bonne_reponse": "b",
+          "explication_fr": "C'est la formule du redressement.",
+          "segment_source": "safinat-as-salat-ch11-s06",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. En se prosternant"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. En se redressant de l'inclinaison"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Au début de la prière"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch11-q06",
+          "position": 6,
+          "enonce_fr": "L'invocation « Mon Seigneur, pardonne-moi… » se dit :",
+          "bonne_reponse": "b",
+          "explication_fr": "Elle prend place dans l'assise qui sépare les deux prosternations.",
+          "segment_source": "safinat-as-salat-ch11-s07",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Après le salut"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Entre les deux prosternations"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Avant la Fâtiha"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch11-q07",
+          "position": 7,
+          "enonce_fr": "Combien de fois dit-on la formule de glorification dans l'inclinaison ?",
+          "bonne_reponse": "a",
+          "explication_fr": "Comme dans la prosternation.",
+          "segment_source": "safinat-as-salat-ch11-s06",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Trois fois"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Deux fois"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Une fois"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch11-q08",
+          "position": 8,
+          "enonce_fr": "Après le premier tashahhud, on récite :",
+          "bonne_reponse": "a",
+          "explication_fr": "C'est la dernière indication du passage.",
+          "segment_source": "safinat-as-salat-ch11-s09",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. La Fâtiha seule, sans sourate"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. La Fâtiha et une sourate"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Rien"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safinat-as-salat-ch12",
+      "position": 12,
+      "titre": "L'assise finale et le salut.",
+      "introduction_fr": "La fin de la prière, et la fin du livre. L'auteur donne le dernier tashahhud, la prière sur le Prophète ﷺ dans sa forme complète, puis trois invocations — le pardon, le bien des deux mondes, la protection contre les épreuves — et enfin le salut. Le volume se referme sur une louange.",
+      "publie_en_base": false,
+      "segments": [
+        {
+          "id": "safinat-as-salat-ch12-s01",
+          "position": 1,
+          "page": 60,
+          "arabe": "ثُمَّ إِذَا أَتَمَّ الرَّكَعَاتِ جَلَسَ الْجُلُوسَ الأَخِيرَ وَيَقُولُ فِيهِ التَّحِيَّاتُ الْمُبَارَكَاتُ الصَّلَوَاتُ الطَّيِّبَاتُ للهِ السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِىُّ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللهِ الصَّالِحِينَ أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَشْهَدُ أَنَّ مُحَمَّداً رَسُولُ اللهِ",
+          "traduction_fr": "Puis, lorsqu'il a achevé les unités, il s'assoit pour l'assise finale et y dit : « Les salutations, les bénédictions, les prières et les bonnes paroles appartiennent à Allah. Paix sur toi, ô Prophète, ainsi que la miséricorde d'Allah et Ses bénédictions. Paix sur nous et sur les serviteurs vertueux d'Allah. J'atteste qu'il n'y a de divinité qu'Allah, et j'atteste que Muhammad est le Messager d'Allah. »",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch12-s01-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.921,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch12-s01-fr.mp3",
+          "_duree_audio_fr": 23.68
+        },
+        {
+          "id": "safinat-as-salat-ch12-s02",
+          "position": 2,
+          "page": 60,
+          "arabe": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ عَبْدِكَ وَرَسُولِكَ النَّبِىِّ الأُمِّىِّ وَعَلَى آلِ مُحَمَّدٍ وَأَزْوَاجِهِ وَذُرِّيَّتِهِ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ وَبَارِكْ عَلَى مُحَمَّدٍ النَّبِىِّ الأُمِّىِّ وَعَلَى آلِ مُحَمَّدٍ وَأَزْوَاجِهِ وَذُرِّيَّتِهِ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ فِى الْعَالَمِينَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+          "traduction_fr": "« Mon Dieu, prie sur Muhammad, Ton serviteur et Ton envoyé, le Prophète illettré, ainsi que sur la famille de Muhammad, sur ses épouses et sur sa descendance, comme Tu as prié sur Abraham et sur la famille d'Abraham. Bénis Muhammad, le Prophète illettré, ainsi que la famille de Muhammad, ses épouses et sa descendance, comme Tu as béni Abraham et la famille d'Abraham, dans les mondes. Tu es digne de louange et de gloire. »",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "C'est la salât ibrâhîmiyya, la forme complète de la prière sur le Prophète ﷺ. Elle figure aussi, avec quelques variantes, dans le livre « Babou ».",
+          "audio_arabe": "safinat-as-salat-ch12-s02-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.952,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch12-s02-fr.mp3",
+          "_duree_audio_fr": 22.88
+        },
+        {
+          "id": "safinat-as-salat-ch12-s03",
+          "position": 3,
+          "page": 60,
+          "arabe": "اللَّهُمَّ اغْفِرْ لِى مَا قَدَّمْتُ وَمَا أَخَّرْتُ وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ وَمَا أَسْرَفْتُ وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّى أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ لَا إِلَهَ إِلَّا أَنْتَ",
+          "traduction_fr": "« Mon Dieu, pardonne-moi ce que j'ai avancé et ce que j'ai différé, ce que j'ai caché et ce que j'ai montré, ce en quoi j'ai été excessif, et ce que Tu connais mieux que moi. C'est Toi qui fais avancer et Toi qui fais reculer. Il n'y a de divinité que Toi. »",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch12-s03-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.902,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch12-s03-fr.mp3",
+          "_duree_audio_fr": 14.88
+        },
+        {
+          "id": "safinat-as-salat-ch12-s04",
+          "position": 4,
+          "page": 60,
+          "arabe": "رَبَّنَا آتِنَا فِى الدُّنْيَا حَسَنَةً وَفِى الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+          "traduction_fr": "« Notre Seigneur, accorde-nous un bien en ce monde et un bien dans l'au-delà, et préserve-nous du châtiment du Feu. »",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Ce verset est le 201 de la sourate al-Baqara, repris ici comme invocation.",
+          "coran": true,
+          "_decision_coran": "DÉCISION DU PROPRIÉTAIRE, 09/12/2026 : « Garde-les sans voix, comme les versets du premier livre. » Passage coranique : pas de voix arabe de synthèse. Il attend une récitation authentique aux droits vérifiés. L'audio français de la traduction est produit — c'est une traduction, pas une récitation. Ne pas rouvrir sans un nouvel accord du propriétaire.",
+          "audio_fr": "safinat-as-salat-ch12-s04-fr.mp3",
+          "_duree_audio_fr": 6.24
+        },
+        {
+          "id": "safinat-as-salat-ch12-s05",
+          "position": 5,
+          "page": 60,
+          "arabe": "اللَّهُمَّ إِنِّى أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ وَمِنْ عَذَابِ النَّارِ وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ وَمِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+          "traduction_fr": "« Mon Dieu, je cherche refuge auprès de Toi contre le châtiment de la tombe, contre le châtiment du Feu, contre l'épreuve de la vie et de la mort, et contre l'épreuve du faux messie trompeur. »",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "audio_arabe": "safinat-as-salat-ch12-s05-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.944,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch12-s05-fr.mp3",
+          "_duree_audio_fr": 10.72
+        },
+        {
+          "id": "safinat-as-salat-ch12-s06",
+          "position": 6,
+          "page": 60,
+          "arabe": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ. وَصَلَّى اللهُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ، وَالْحَمْدُ للهِ رَبِّ الْعَالَمِينَ. آمِينَ",
+          "traduction_fr": "« Que la paix soit sur vous, ainsi que la miséricorde d'Allah et Ses bénédictions. » Qu'Allah prie sur notre maître Muhammad, sur sa famille et sur ses compagnons, et qu'Il les salue. Louange à Allah, Seigneur des mondes. Amen.",
+          "statut": "valide",
+          "source": "lot-01-20261209",
+          "explication_fr": "Le salut clôt la prière ; la louange qui suit clôt le livre.",
+          "audio_arabe": "safinat-as-salat-ch12-s06-ar.mp3",
+          "moteur_audio_arabe": "clartts",
+          "score_audio_arabe": 0.973,
+          "debit_audio_arabe": 1.45,
+          "audio_fr": "safinat-as-salat-ch12-s06-fr.mp3",
+          "_duree_audio_fr": 13.76
+        }
+      ],
+      "questions": [
+        {
+          "id": "safinat-as-salat-ch12-q01",
+          "position": 1,
+          "enonce_fr": "Le dernier tashahhud se dit :",
+          "bonne_reponse": "c",
+          "explication_fr": "C'est l'assise finale de la prière.",
+          "segment_source": "safinat-as-salat-ch12-s01",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Debout"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Pendant la prosternation"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Assis, à l'assise finale"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch12-q02",
+          "position": 2,
+          "enonce_fr": "La forme complète de la prière sur le Prophète ﷺ s'appelle :",
+          "bonne_reponse": "a",
+          "explication_fr": "Parce qu'elle mentionne Abraham et sa famille.",
+          "segment_source": "safinat-as-salat-ch12-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. La salât ibrâhîmiyya"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Le qunût"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Le tashahhud"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch12-q03",
+          "position": 3,
+          "enonce_fr": "Dans cette prière, à qui le Prophète ﷺ est-il comparé ?",
+          "bonne_reponse": "c",
+          "explication_fr": "« Comme Tu as prié sur Abraham et sur la famille d'Abraham ».",
+          "segment_source": "safinat-as-salat-ch12-s02",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. À Jésus"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. À Moïse"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. À Abraham"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch12-q04",
+          "position": 4,
+          "enonce_fr": "L'invocation « pardonne-moi ce que j'ai avancé et ce que j'ai différé » se dit :",
+          "bonne_reponse": "b",
+          "explication_fr": "Elle prend place dans l'assise finale.",
+          "segment_source": "safinat-as-salat-ch12-s03",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Avant la Fâtiha"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Après la prière sur le Prophète ﷺ, avant le salut"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Après le salut"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch12-q05",
+          "position": 5,
+          "enonce_fr": "« Notre Seigneur, accorde-nous un bien en ce monde… » est :",
+          "bonne_reponse": "c",
+          "explication_fr": "C'est le verset 201 de la sourate al-Baqara.",
+          "segment_source": "safinat-as-salat-ch12-s04",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Une invention de l'auteur"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Un hadith"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Un verset du Coran repris comme invocation"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch12-q06",
+          "position": 6,
+          "enonce_fr": "Contre combien de choses l'invocation finale cherche-t-elle refuge ?",
+          "bonne_reponse": "b",
+          "explication_fr": "Le châtiment de la tombe, celui du Feu, l'épreuve de la vie et de la mort, et le faux messie.",
+          "segment_source": "safinat-as-salat-ch12-s05",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Deux"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Quatre"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. Six"
+            }
+          ]
+        },
+        {
+          "id": "safinat-as-salat-ch12-q07",
+          "position": 7,
+          "enonce_fr": "Le salut qui clôt la prière est :",
+          "bonne_reponse": "c",
+          "explication_fr": "C'est la formule par laquelle on sort de la prière.",
+          "segment_source": "safinat-as-salat-ch12-s06",
+          "choix": [
+            {
+              "cle": "a",
+              "texte_fr": "A. Allâhu akbar"
+            },
+            {
+              "cle": "b",
+              "texte_fr": "B. Al-hamdu li-Llâh"
+            },
+            {
+              "cle": "c",
+              "texte_fr": "C. As-salâmu 'alaykum wa rahmatu-Llâhi wa barakâtuh"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "_segmentation": "RÈGLE DE SEGMENTATION, 09/12/2026. Cet ouvrage n'est pas fait de fusûl courts comme la Safîna : c'est de la prose suivie, où une même phrase peut courir sur dix lignes. On coupe donc aux articulations que l'auteur marque lui-même — (الأَوَّلُ)، (الثَّانِى)، « وَأَمَّا »، « ثُمَّ » — et jamais au milieu d'une proposition. Au-delà d'environ 400 caractères sans marqueur, on coupe à la conjonction qui ouvre une proposition nouvelle. L'ordre du livre est respecté sans exception."
+}

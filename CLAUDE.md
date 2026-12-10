@@ -60,6 +60,12 @@ QCM, puis l'intégrer dans Babou : **`backend/production/`**.
 L'atelier (photographies, manifestes, audios, rapports) est sur le disque
 externe : `/Volumes/DEV-TRAVAIL/Developpement/Babou-Production/`.
 
+Seuls les **manifestes** sont aussi versionnés, dans
+`backend/production/manifestes/` : ils portent des champs que la base ne connaît
+pas — prononciations, marquages coraniques, statuts, pages sources, validations
+à l'oreille — qu'un export ne saurait pas régénérer. Copie de sauvegarde, pas
+source de vérité ; voir le LISEZMOI de ce dossier.
+
 ## Documentation
 
 - `docs/roadmap.md` — ce qui est fait, ce qui reste

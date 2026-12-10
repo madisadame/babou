@@ -1,0 +1,1376 @@
+{
+ "_note": "Exporté de la base le 2026-12-10 par exporter.mjs. Fidèle à la base : réimporté tel quel, il ne change rien.",
+ "livre": {
+  "id": "la-transmission-de-l-islam-zsukj",
+  "titre": "La transmission de l'islam",
+  "titre_arabe": "",
+  "auteur": "",
+  "categorie": "Sciences islamiques",
+  "description": "Depuis plus de quatorze siècles, le Coran et la Sunna sont transmis de génération en génération. Ce livre vous permettra de comprendre comment les enseignements de l'islam sont parvenus jusqu'à nous, le rôle du Prophète ﷺ, des Compagnons, des savants et des écoles juridiques. Vous découvrirez les principales étapes de cette transmission afin de mieux comprendre l'histoire de la science islamique.",
+  "position": 3,
+  "vitrine": false,
+  "publie_en_base": true,
+  "droits": {
+   "diffusion_autorisee": false,
+   "source": "à renseigner"
+  }
+ },
+ "chapitres": [
+  {
+   "id": "la-revelation-le-debut-de-la-transmissio-h389e",
+   "position": 1,
+   "titre": "La Révélation : le début de la transmission",
+   "introduction_fr": "Tout commence avec la Révélation qu'Allah a transmise à Son Prophète Muhammad ﷺ. Dans ce chapitre, vous découvrirez comment le Coran a commencé à être révélé et pourquoi le Prophète ﷺ est le premier enseignant de l'islam.",
+   "publie_en_base": true,
+   "segments": [
+    {
+     "id": "la-revelation-le-debut-de-la-transmissio-h389e-kebpx",
+     "position": 1,
+     "arabe": "Coran — Sourate Al-'Alaq (96), versets 1 à 5\nاقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ\nخَلَقَ الْإِنسَانَ مِنْ عَلَقٍ\nاقْرَأْ وَرَبُّكَ الْأَكْرَمُ\nالَّذِي عَلَّمَ بِالْقَلَمِ\nعَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ",
+     "traduction_fr": "Coran — Sourate Al-'Alaq (96), versets 1 à 5\n« Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Généreux, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »",
+     "explication_fr": "Ces versets sont les premiers révélés au Prophète Muhammad ﷺ. Ils marquent le début de la Révélation du Coran. Allah commence par le mot « Lis », montrant ainsi l'importance de la science et de la transmission du savoir.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-'Alaq (96), versets 1 à 5 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "la-revelation-le-debut-de-la-transmissio-h389e-kebpx-fr.mp3"
+    },
+    {
+     "id": "la-revelation-le-debut-de-la-transmissio-h389e-335rt",
+     "position": 2,
+     "arabe": "Coran — Sourate An-Najm (53), versets 3 et 4\nوَمَا يَنطِقُ عَنِ الْهَوَىٰ\nإِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ",
+     "traduction_fr": "Coran — Sourate An-Najm (53), versets 3 et 4\n« Il ne parle pas sous l'effet de la passion. Ce n'est rien d'autre qu'une révélation inspirée. »",
+     "explication_fr": "Le Prophète ﷺ ne transmettait pas la religion selon son opinion personnelle. Lorsqu'il enseignait la religion par révélation, il transmettait ce qu'Allah lui avait révélé. C'est pour cette raison que les musulmans accordent une grande importance à la Sunna authentique.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Najm (53), versets 3 et 4 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "la-revelation-le-debut-de-la-transmissio-h389e-335rt-fr.mp3"
+    },
+    {
+     "id": "la-revelation-le-debut-de-la-transmissio-h389e-pzdro",
+     "position": 3,
+     "arabe": "Coran — Sourate Al-Mâ'idah (5), verset 67\nيَا أَيُّهَا الرَّسُولُ بَلِّغْ مَا أُنزِلَ إِلَيْكَ مِن رَّبِّكَ",
+     "traduction_fr": "Coran — Sourate Al-Mâ'idah (5), verset 67\n« Ô Messager ! Transmets ce qui t'a été révélé de la part de ton Seigneur. »",
+     "explication_fr": "La mission du Prophète ﷺ était de transmettre fidèlement la Révélation. Il n'avait pas le droit de la modifier ni d'en cacher une partie. Son rôle était d'enseigner le message reçu d'Allah.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Mâ'idah (5), verset 67 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "la-revelation-le-debut-de-la-transmissio-h389e-pzdro-fr.mp3"
+    },
+    {
+     "id": "la-revelation-le-debut-de-la-transmissio-h389e-aolf3",
+     "position": 4,
+     "arabe": "Coran — Sourate An-Naḥl (16), verset 44\nوَأَنزَلْنَا إِلَيْكَ الذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ",
+     "traduction_fr": "Coran — Sourate An-Naḥl (16), verset 44\n« Et Nous avons fait descendre vers toi le Rappel afin que tu expliques clairement aux gens ce qui a été révélé pour eux. »",
+     "explication_fr": "Le Coran indique que le Prophète ﷺ n'était pas seulement chargé de réciter le Coran. Il devait également l'expliquer afin que les musulmans comprennent comment appliquer ses enseignements dans leur vie quotidienne. C'est l'une des raisons pour lesquelles la Sunna occupe une place essentielle dans l'islam.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Naḥl (16), verset 44 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "la-revelation-le-debut-de-la-transmissio-h389e-aolf3-fr.mp3",
+     "traduction_fr_prononciation": "Coran — Sourate An-Nahl (16), verset 44\n« Et Nous avons fait descendre vers toi le Rappel afin que tu expliques clairement aux gens ce qui a été révélé pour eux. »"
+    },
+    {
+     "id": "la-revelation-le-debut-de-la-transmissio-h389e-jqng0",
+     "position": 5,
+     "arabe": "Coran — Sourate Al-Aḥzâb (33), verset 21\nلَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ لِّمَن كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيرًا",
+     "traduction_fr": "Coran — Sourate Al-Aḥzâb (33), verset 21\n« En effet, vous avez dans le Messager d'Allah un excellent modèle à suivre, pour quiconque espère en Allah et au Jour dernier et invoque Allah fréquemment. »",
+     "explication_fr": "Le Prophète ﷺ est le premier exemple pour les musulmans. Les Compagnons ont appris directement de lui, puis ils ont transmis ce qu'ils avaient vu et entendu aux générations suivantes.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Aḥzâb (33), verset 21 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "la-revelation-le-debut-de-la-transmissio-h389e-jqng0-fr.mp3",
+     "traduction_fr_prononciation": "Coran — Sourate Al-Ahzâb (33), verset 21\n« En effet, vous avez dans le Messager d'Allah un excellent modèle à suivre, pour quiconque espère en Allah et au Jour dernier et invoque Allah fréquemment. »"
+    },
+    {
+     "id": "la-revelation-le-debut-de-la-transmissio-h389e-l5tle",
+     "position": 6,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Conclusion du chapitre\nLa transmission de l'islam commence avec Allah, qui révèle le Coran à Son Prophète ﷺ. Celui-ci le récite, l'explique et le met en pratique. Les Compagnons apprennent directement auprès de lui avant de transmettre cet enseignement aux générations suivantes. C'est ainsi que commence la chaîne de transmission de la religion.",
+     "statut": "valide",
+     "source": "base"
+    }
+   ],
+   "questions": [
+    {
+     "id": "la-revelation-le-debut-de-la-transmissio-h389e-q-eunz7",
+     "position": 1,
+     "enonce_fr": "Quel est le premier mot révélé du Coran ?",
+     "bonne_reponse": "b",
+     "explication_fr": "le premier mot révélé du Coran est Lis (Iqra')",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Crois"
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Lis (Iqra')"
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Prie"
+      }
+     ]
+    },
+    {
+     "id": "la-revelation-le-debut-de-la-transmissio-h389e-q-l846m",
+     "position": 2,
+     "enonce_fr": "Qui a révélé le Coran au Prophète Muhammad ﷺ ?",
+     "bonne_reponse": "b",
+     "explication_fr": "Allah a révélé le Coran au Prophète Muhammad ﷺ par l'intermédiaire de l'ange Djibril alayhi salam",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Les religieux de la mecque"
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Allah"
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Les savants"
+      }
+     ]
+    },
+    {
+     "id": "la-revelation-le-debut-de-la-transmissio-h389e-q-mwcz3",
+     "position": 3,
+     "enonce_fr": "Selon la sourate An-Najm, le Prophète ﷺ parlait-il de la religion selon ses passions ?",
+     "bonne_reponse": "a",
+     "explication_fr": "Non, il transmettait la révélation.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Non, il transmettait la révélation."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Oui, parfois."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Le Coran ne le précise pas."
+      }
+     ]
+    },
+    {
+     "id": "la-revelation-le-debut-de-la-transmissio-h389e-q-obdo4",
+     "position": 4,
+     "enonce_fr": "Quelle était la mission principale du Prophète ﷺ ?",
+     "bonne_reponse": "b",
+     "explication_fr": "la mission principale du Prophète ﷺ était de transmettre et expliquer la Révélation.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Imposer le coran à tout le monde."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Transmettre et expliquer la Révélation."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Choisir les règles de la religion."
+      }
+     ]
+    },
+    {
+     "id": "la-revelation-le-debut-de-la-transmissio-h389e-q-j5f1b",
+     "position": 5,
+     "enonce_fr": "Pourquoi les musulmans suivent-ils également la Sunna ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Les musulmans suivent également la Sunna parce que le Prophète ﷺ expliquait et appliquait la Révélation.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Parce qu'elle remplace le Coran."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Parce qu'elle est plus complète que le Coran."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Parce que le Prophète ﷺ expliquait et appliquait la Révélation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "la-preservation-du-coran-7meyi",
+   "position": 2,
+   "titre": "La préservation du Coran",
+   "introduction_fr": "Le Coran est la parole d'Allah révélée au Prophète Muhammad ﷺ. Dans ce chapitre, découvrez comment il a été mémorisé, écrit et transmis jusqu'à nos jours, et pourquoi les musulmans ont confiance dans son authenticité.",
+   "publie_en_base": true,
+   "segments": [
+    {
+     "id": "la-preservation-du-coran-7meyi-ipm7x",
+     "position": 1,
+     "arabe": "Coran — Sourate Al-Ḥijr (15), verset 9\nإِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ",
+     "traduction_fr": "Coran — Sourate Al-Ḥijr (15), verset 9\n« En vérité, c'est Nous qui avons fait descendre le Rappel (le Coran), et c'est Nous qui en sommes les gardiens. »",
+     "explication_fr": "Allah annonce Lui-même qu'Il préservera le Coran. Les musulmans considèrent ce verset comme la promesse divine que Son Livre sera protégé au fil des générations.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Ḥijr (15), verset 9 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "la-preservation-du-coran-7meyi-ipm7x-fr.mp3",
+     "traduction_fr_prononciation": "Coran — Sourate Al-Hijr (15), verset 9\n« En vérité, c'est Nous qui avons fait descendre le Rappel (le Coran), et c'est Nous qui en sommes les gardiens. »"
+    },
+    {
+     "id": "la-preservation-du-coran-7meyi-xzf8m",
+     "position": 2,
+     "arabe": "Coran — Sourate Al-Qiyâmah (75), versets 16 à 19\nلَا تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ\nإِنَّ عَلَيْنَا جَمْعَهُ وَقُرْآنَهُ\nفَإِذَا قَرَأْنَاهُ فَاتَّبِعْ قُرْآنَهُ\nثُمَّ إِنَّ عَلَيْنَا بَيَانَهُ",
+     "traduction_fr": "Coran — Sourate Al-Qiyâmah (75), versets 16 à 19\n« Ne remue pas ta langue pour hâter sa récitation. Son rassemblement et sa récitation Nous incombent. Lorsque Nous le récitons, suis attentivement sa récitation. Puis il Nous appartient d'en donner l'explication. »",
+     "explication_fr": "Au début de la Révélation, le Prophète ﷺ craignait d'oublier certains versets. Allah le rassure en lui promettant que le Coran sera parfaitement préservé et qu'Il facilitera sa mémorisation.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Qiyâmah (75), versets 16 à 19 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "la-preservation-du-coran-7meyi-xzf8m-fr.mp3"
+    },
+    {
+     "id": "la-preservation-du-coran-7meyi-mjsk6",
+     "position": 3,
+     "arabe": "Coran — Sourate Al-Burûj (85), versets 21 et 22\nبَلْ هُوَ قُرْآنٌ مَّجِيدٌ\nفِي لَوْحٍ مَّحْفُوظٍ",
+     "traduction_fr": "Coran — Sourate Al-Burûj (85), versets 21 et 22\n« C'est plutôt un Coran glorieux, inscrit sur une Table préservée. »",
+     "explication_fr": "Le Coran est une révélation préservée auprès d'Allah. Les musulmans croient que ce Livre est protégé avant même sa révélation aux hommes.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Burûj (85), versets 21 et 22 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "la-preservation-du-coran-7meyi-mjsk6-fr.mp3"
+    },
+    {
+     "id": "la-preservation-du-coran-7meyi-t5z4n",
+     "position": 4,
+     "arabe": "",
+     "traduction_fr": "Hadith authentique – Ṣaḥîḥ Al-Bukhârî\nAprès la bataille de Yamâmah, de nombreux Compagnons qui connaissaient le Coran par cœur furent tués. Craignant que cette perte ne se reproduise, le calife Abû Bakr, sur le conseil de 'Umar ibn Al-Khaṭṭâb, demanda à Zayd ibn Thâbit de rassembler les versets dans un seul recueil.",
+     "explication_fr": "Du vivant du Prophète ﷺ, le Coran était mémorisé par de nombreux Compagnons et écrit sur différents supports (parchemins, omoplates, feuilles de palmier...). Après son décès, les Compagnons décidèrent de réunir ces écrits dans un seul manuscrit afin d'assurer une conservation encore plus sûre.",
+     "statut": "valide",
+     "source": "base",
+     "audio_fr": "la-preservation-du-coran-7meyi-t5z4n-fr.mp3",
+     "traduction_fr_prononciation": "Hadith authentique – Sahîh Al-Bukhârî\nAprès la bataille de Yamâmah, de nombreux Compagnons qui connaissaient le Coran par cœur furent tués. Craignant que cette perte ne se reproduise, le calife Abû Bakr, sur le conseil de 'Umar ibn Al-Khattâb, demanda à Zayd ibn Thâbit de rassembler les versets dans un seul recueil."
+    },
+    {
+     "id": "la-preservation-du-coran-7meyi-r4v1b",
+     "position": 5,
+     "arabe": "",
+     "traduction_fr": "Hadith authentique – Ṣaḥîḥ Al-Bukhârî\nSous le califat de 'Uthmân ibn 'Affân, plusieurs copies officielles du Coran furent réalisées à partir du manuscrit conservé depuis Abû Bakr, puis envoyées dans différentes régions du monde musulman.",
+     "explication_fr": "À mesure que l'islam se répandait, des musulmans de régions différentes lisaient selon plusieurs lectures reconnues. Afin d'éviter les confusions, 'Uthmân fit copier un texte de référence fidèle au manuscrit déjà conservé. Ces copies furent envoyées dans les grandes villes afin d'unifier la récitation autour d'un texte authentique.",
+     "statut": "valide",
+     "source": "base",
+     "audio_fr": "la-preservation-du-coran-7meyi-r4v1b-fr.mp3",
+     "traduction_fr_prononciation": "Hadith authentique – Sahîh Al-Bukhârî\nSous le califat de 'Uthmân ibn 'Affân, plusieurs copies officielles du Coran furent réalisées à partir du manuscrit conservé depuis Abû Bakr, puis envoyées dans différentes régions du monde musulman."
+    },
+    {
+     "id": "la-preservation-du-coran-7meyi-dqmi1",
+     "position": 6,
+     "arabe": "Coran — Sourate Al-Qamar (54), verset 17\nوَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
+     "traduction_fr": "Coran — Sourate Al-Qamar (54), verset 17\n« Nous avons certes facilité le Coran pour qu'il soit retenu. Y a-t-il quelqu'un pour réfléchir ? »",
+     "explication_fr": "Depuis l'époque du Prophète ﷺ jusqu'à aujourd'hui, des millions de musulmans apprennent le Coran par cœur. Cette mémorisation constitue l'un des moyens par lesquels Allah préserve Son Livre.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Qamar (54), verset 17 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "la-preservation-du-coran-7meyi-dqmi1-fr.mp3"
+    },
+    {
+     "id": "la-preservation-du-coran-7meyi-6kn1m",
+     "position": 7,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Conclusion du chapitre\nLe Coran a été transmis de plusieurs façons à la fois :\n- par la récitation du Prophète ﷺ ;\n- par la mémorisation des Compagnons ;\n- par les écrits réalisés pendant sa vie ;\n- par le rassemblement du Coran sous Abû Bakr ;\n- par les copies officielles réalisées sous 'Uthmân.\nCes moyens de transmission se complètent et expliquent pourquoi le Coran occupe une place unique dans l'islam.",
+     "statut": "valide",
+     "source": "base"
+    }
+   ],
+   "questions": [
+    {
+     "id": "la-preservation-du-coran-7meyi-q-vsd7k",
+     "position": 1,
+     "enonce_fr": "Qui a promis de préserver le Coran ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Allah a promis de préserver le Coran.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Les Compagnons."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Les savants."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Allah."
+      }
+     ]
+    },
+    {
+     "id": "la-preservation-du-coran-7meyi-q-3125z",
+     "position": 2,
+     "enonce_fr": "Comment le Coran était-il conservé du vivant du Prophète ﷺ ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Du vivant du Prophète ﷺ, le Coran était conservé par la mémorisation et par l'écriture.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Uniquement par la mémoire."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Uniquement par écrit."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Par la mémorisation et par l'écriture."
+      }
+     ]
+    },
+    {
+     "id": "la-preservation-du-coran-7meyi-q-j89bs",
+     "position": 3,
+     "enonce_fr": "Quel calife a demandé le premier rassemblement du Coran dans un seul recueil ?",
+     "bonne_reponse": "a",
+     "explication_fr": "Abû Bakr a demandé le premier rassemblement du Coran dans un seul recueil après la mort du prophète.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Abû Bakr."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "'Umar."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "'Uthmân."
+      }
+     ]
+    },
+    {
+     "id": "la-preservation-du-coran-7meyi-q-m3smm",
+     "position": 4,
+     "enonce_fr": "Qui a été chargé de rassembler le Coran ?",
+     "bonne_reponse": "a",
+     "explication_fr": "Zayd ibn Thâbit a été chargé de rassembler le Coran.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Zayd ibn Thâbit."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Abû Hurayrah."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Ibn 'Abbâs."
+      }
+     ]
+    },
+    {
+     "id": "la-preservation-du-coran-7meyi-q-illa0",
+     "position": 5,
+     "enonce_fr": "Pourquoi 'Uthmân a-t-il fait réaliser plusieurs copies officielles du Coran ?",
+     "bonne_reponse": "b",
+     "explication_fr": "'Uthmân a fait réaliser plusieurs copies officielles du Coran pour préserver une récitation authentique et éviter les confusions.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Pour modifier le Coran."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Pour préserver une récitation authentique et éviter les confusions."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Pour ajouter de nouveaux versets."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "la-transmission-de-la-sunna-0q8bg",
+   "position": 3,
+   "titre": "La transmission de la Sunna",
+   "introduction_fr": "Le Coran est la parole d'Allah. La Sunna regroupe les paroles, les actes et les approbations du Prophète Muhammad ﷺ. Dans ce chapitre, découvrez comment la Sunna a été transmise, préservée et vérifiée jusqu'à nos jours.",
+   "publie_en_base": true,
+   "segments": [
+    {
+     "id": "la-transmission-de-la-sunna-0q8bg-oph5j",
+     "position": 1,
+     "arabe": "Coran — Sourate An-Naḥl (16), verset 44\nوَأَنزَلْنَا إِلَيْكَ الذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ",
+     "traduction_fr": "Coran — Sourate An-Naḥl (16), verset 44\n« Et Nous avons fait descendre vers toi le Rappel afin que tu expliques clairement aux gens ce qui a été révélé pour eux. »",
+     "explication_fr": "Le Prophète ﷺ n'avait pas seulement pour mission de transmettre le Coran. Allah lui a également confié la mission d'en expliquer le sens et la mise en pratique. Cette explication est appelée la Sunna.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Naḥl (16), verset 44 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "la-transmission-de-la-sunna-0q8bg-oph5j-fr.mp3",
+     "traduction_fr_prononciation": "Coran — Sourate An-Nahl (16), verset 44\n« Et Nous avons fait descendre vers toi le Rappel afin que tu expliques clairement aux gens ce qui a été révélé pour eux. »"
+    },
+    {
+     "id": "la-transmission-de-la-sunna-0q8bg-afft5",
+     "position": 2,
+     "arabe": "Coran — Sourate Al-Hashr (59), verset 7\nوَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا",
+     "traduction_fr": "Coran — Sourate Al-Hashr (59), verset 7\n« Prenez ce que le Messager vous donne et abstenez-vous de ce qu'il vous interdit. »",
+     "explication_fr": "Ce verset montre que les musulmans doivent suivre les enseignements authentiques du Prophète ﷺ. Pour cela, il fallait préserver fidèlement ses paroles et ses actes.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Hashr (59), verset 7 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "la-transmission-de-la-sunna-0q8bg-afft5-fr.mp3"
+    },
+    {
+     "id": "la-transmission-de-la-sunna-0q8bg-r76e2",
+     "position": 3,
+     "arabe": "",
+     "traduction_fr": "Hadith authentique — Ṣaḥîḥ Al-Bukhârî et Ṣaḥîḥ Muslim\n« Que celui qui est présent transmette à celui qui est absent. »",
+     "explication_fr": "Le Prophète ﷺ encourageait ses Compagnons à transmettre ce qu'ils avaient appris. La transmission de la Sunna a donc commencé de son vivant. Les Compagnons enseignaient ensuite à leurs familles, à leurs élèves et aux nouveaux musulmans.",
+     "statut": "valide",
+     "source": "base",
+     "audio_fr": "la-transmission-de-la-sunna-0q8bg-r76e2-fr.mp3",
+     "traduction_fr_prononciation": "Hadith authentique — Sahîh Al-Bukhârî et Sahîh Muslim\n« Que celui qui est présent transmette à celui qui est absent. »"
+    },
+    {
+     "id": "la-transmission-de-la-sunna-0q8bg-ns0lo",
+     "position": 4,
+     "arabe": "",
+     "traduction_fr": "Hadith authentique — Ṣaḥîḥ Muslim\n« Qu'Allah illumine le visage de celui qui entend une parole de ma part, la mémorise et la transmet comme il l'a entendue. »",
+     "explication_fr": "Le Prophète ﷺ encourageait les musulmans à transmettre ses enseignements avec exactitude, sans ajouter ni retirer de paroles. Cette exigence de fidélité est devenue une règle essentielle chez les savants du hadith.",
+     "statut": "valide",
+     "source": "base",
+     "audio_fr": "la-transmission-de-la-sunna-0q8bg-ns0lo-fr.mp3",
+     "traduction_fr_prononciation": "Hadith authentique — Sahîh Muslim\n« Qu'Allah illumine le visage de celui qui entend une parole de ma part, la mémorise et la transmet comme il l'a entendue. »"
+    },
+    {
+     "id": "la-transmission-de-la-sunna-0q8bg-sk6mw",
+     "position": 5,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Méthodologie des savants du hadith\n\nExplication\nPour vérifier un hadith, les savants étudiaient deux éléments :\n- La chaîne de transmission (isnâd) : qui a rapporté le hadith ? Chaque narrateur a-t-il réellement rencontré celui dont il rapporte les paroles ?\n- Le texte (matn) : le contenu est-il conforme au Coran et aux autres hadiths authentiques ? Présente-t-il une anomalie ou une contradiction ?\n\nGrâce à cette méthode, les savants ont pu distinguer les hadiths authentiques des hadiths faibles ou inventés.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "la-transmission-de-la-sunna-0q8bg-yl4k2",
+     "position": 6,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Travaux des spécialistes du hadith\n\nAu fil des générations, de grands savants ont parcouru le monde musulman pour recueillir et vérifier les hadiths. Parmi les plus connus figurent :\n- l'imam Al-Bukhârî ;\n- l'imam Muslim ;\n- l'imam Abû Dâwûd ;\n- l'imam At-Tirmidhî ;\n- l'imam An-Nasâ'î ;\n- l'imam Ibn Mâjah.\n\nLeurs recueils sont encore étudiés aujourd'hui dans les écoles et les universités islamiques.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "la-transmission-de-la-sunna-0q8bg-07u5t",
+     "position": 7,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Science du hadith\n\nLes savants ne considèrent pas tous les hadiths comme ayant le même degré de fiabilité.\n\nLes principales catégories sont :\n- Ṣaḥîḥ (authentique) : chaîne de transmission continue, narrateurs dignes de confiance et texte sans défaut connu.\n- Ḥasan (bon) : fiable, mais avec une précision légèrement inférieure à celle d'un hadith ṣaḥîḥ.\n- Ḍa'îf (faible) : une faiblesse existe dans la chaîne de transmission ou chez un narrateur.\n- Mawḍû' (inventé) : faux hadith attribué au Prophète ﷺ.\n\nCette classification aide les savants à s'appuyer sur les preuves les plus solides.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "la-transmission-de-la-sunna-0q8bg-mlsme",
+     "position": 8,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Conclusion du chapitre\n\nLa Sunna a été transmise de génération en génération grâce aux Compagnons, à leurs élèves et aux grands spécialistes du hadith. Les savants ont développé une méthode rigoureuse pour vérifier chaque transmission. C'est cette science qui explique pourquoi certains recueils sont devenus des références dans le monde musulman.",
+     "statut": "valide",
+     "source": "base"
+    }
+   ],
+   "questions": [
+    {
+     "id": "la-transmission-de-la-sunna-0q8bg-q-vydcr",
+     "position": 1,
+     "enonce_fr": "Qu'est-ce que la Sunna ?",
+     "bonne_reponse": "b",
+     "explication_fr": "La Sunna c'est les paroles, les actes et les approbations du Prophète ﷺ.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Tous les hadiths sans condition."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Les paroles, les actes et les approbations du Prophète ﷺ."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Les avis personnels des savants."
+      }
+     ]
+    },
+    {
+     "id": "la-transmission-de-la-sunna-0q8bg-q-0f3ny",
+     "position": 2,
+     "enonce_fr": "Pourquoi la Sunna est-elle importante ?",
+     "bonne_reponse": "a",
+     "explication_fr": "La Sunna est importante parce qu'elle explique et montre comment appliquer le Coran.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Parce qu'elle explique et montre comment appliquer le Coran."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Parce qu'elle remplace le Coran."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Parce qu'elle est plus complète que le Coran."
+      }
+     ]
+    },
+    {
+     "id": "la-transmission-de-la-sunna-0q8bg-q-i1w72",
+     "position": 3,
+     "enonce_fr": "Comment appelle-t-on la chaîne des personnes qui transmettent un hadith ?",
+     "bonne_reponse": "b",
+     "explication_fr": "La chaîne des personnes qui transmettent un hadith est appelé l'isnâd.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Le fiqh."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "L'isnâd."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Le tafsîr."
+      }
+     ]
+    },
+    {
+     "id": "la-transmission-de-la-sunna-0q8bg-q-857su",
+     "position": 4,
+     "enonce_fr": "Quel savant est connu pour avoir compilé un des recueils de hadiths les plus célèbres ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Al-Bukhârî est le savant connu pour avoir compilé un des recueils de hadiths les plus célèbres.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Al-Khawârizmî."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Ibn Sînâ."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Al-Bukhârî."
+      }
+     ]
+    },
+    {
+     "id": "la-transmission-de-la-sunna-0q8bg-q-b8yq7",
+     "position": 5,
+     "enonce_fr": "Pourquoi les savants vérifiaient-ils les hadiths ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Les savants vérifiaient les hadiths pour distinguer les hadiths authentiques des hadiths faibles ou inventés.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Pour modifier les paroles du Prophète ﷺ."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Pour créer de nouveaux enseignements."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Pour distinguer les hadiths authentiques des hadiths faibles ou inventés."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "les-compagnons-les-premiers-transmetteur-oq3r5",
+   "position": 4,
+   "titre": "Les Compagnons : les premiers transmetteurs.",
+   "introduction_fr": "Les Compagnons du Prophète Muhammad ﷺ sont les premiers musulmans à avoir appris directement auprès de lui. Ils ont mémorisé le Coran, observé sa manière de vivre et transmis son enseignement aux générations suivantes.",
+   "publie_en_base": true,
+   "segments": [
+    {
+     "id": "les-compagnons-les-premiers-transmetteur-oq3r5-r9ko2",
+     "position": 1,
+     "arabe": "Coran — Sourate At-Tawbah (9), verset 100\nوَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنصَارِ وَالَّذِينَ اتَّبَعُوهُم بِإِحْسَانٍ رَّضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ...",
+     "traduction_fr": "Coran — Sourate At-Tawbah (9), verset 100\n« Les tout premiers parmi les Émigrés (Muhâjirûn) et les Auxiliaires (Anṣâr), ainsi que ceux qui les ont suivis avec excellence, Allah les agrée et ils L'agréent... »",
+     "explication_fr": "Allah fait l'éloge des premiers musulmans qui ont accompagné le Prophète ﷺ. Ils ont appris directement de lui et ont consacré leur vie à transmettre la religion.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate At-Tawbah (9), verset 100 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "les-compagnons-les-premiers-transmetteur-oq3r5-r9ko2-fr.mp3",
+     "traduction_fr_prononciation": "Coran — Sourate At-Tawbah (9), verset 100\n« Les tout premiers parmi les Émigrés (Muhâjirûn) et les Auxiliaires (Ansâr), ainsi que ceux qui les ont suivis avec excellence, Allah les agrée et ils L'agréent... »"
+    },
+    {
+     "id": "les-compagnons-les-premiers-transmetteur-oq3r5-vk4i9",
+     "position": 2,
+     "arabe": "Coran — Sourate Al-Fatḥ (48), verset 29\nمُّحَمَّدٌ رَّسُولُ اللَّهِ ۚ وَالَّذِينَ مَعَهُ أَشِدَّاءُ عَلَى الْكُفَّارِ رُحَمَاءُ بَيْنَهُمْ...",
+     "traduction_fr": "Coran — Sourate Al-Fatḥ (48), verset 29\n« Muhammad est le Messager d'Allah. Ceux qui sont avec lui sont fermes envers les ennemis et miséricordieux entre eux... »",
+     "explication_fr": "Ce verset décrit les qualités des Compagnons. Ils ont vécu auprès du Prophète ﷺ, observé son comportement et mis ses enseignements en pratique avant de les transmettre aux autres musulmans.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Fatḥ (48), verset 29 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "les-compagnons-les-premiers-transmetteur-oq3r5-vk4i9-fr.mp3",
+     "traduction_fr_prononciation": "Coran — Sourate Al-Fath (48), verset 29\n« Muhammad est le Messager d'Allah. Ceux qui sont avec lui sont fermes envers les ennemis et miséricordieux entre eux... »"
+    },
+    {
+     "id": "les-compagnons-les-premiers-transmetteur-oq3r5-f3bd6",
+     "position": 3,
+     "arabe": "",
+     "traduction_fr": "Hadith authentique — Ṣaḥîḥ Al-Bukhârî et Ṣaḥîḥ Muslim\n\n« Les meilleurs des hommes sont les gens de ma génération, puis ceux qui viennent après eux, puis ceux qui viennent après eux. »",
+     "explication_fr": "Le Prophète ﷺ explique que les premières générations de musulmans sont les meilleures. Les savants leur accordent donc une grande importance lorsqu'ils cherchent à comprendre le Coran et la Sunna.",
+     "statut": "valide",
+     "source": "base",
+     "audio_fr": "les-compagnons-les-premiers-transmetteur-oq3r5-f3bd6-fr.mp3",
+     "traduction_fr_prononciation": "Hadith authentique — Sahîh Al-Bukhârî et Sahîh Muslim\n\n« Les meilleurs des hommes sont les gens de ma génération, puis ceux qui viennent après eux, puis ceux qui viennent après eux. »"
+    },
+    {
+     "id": "les-compagnons-les-premiers-transmetteur-oq3r5-4kaz5",
+     "position": 4,
+     "arabe": "",
+     "traduction_fr": "Histoire de la transmission \n\nLes Compagnons ont transmis la religion de plusieurs façons :\n- en mémorisant le Coran ;\n- en écrivant certains passages de la Révélation ;\n- en racontant les paroles et les actes du Prophète ﷺ ;\n- en enseignant leurs élèves dans différentes régions du monde musulman.\n\nGrâce à eux, la religion s'est propagée bien au-delà de Médine.",
+     "statut": "valide",
+     "source": "base",
+     "audio_fr": "les-compagnons-les-premiers-transmetteur-oq3r5-4kaz5-fr.mp3"
+    },
+    {
+     "id": "les-compagnons-les-premiers-transmetteur-oq3r5-13yld",
+     "position": 5,
+     "arabe": "",
+     "traduction_fr": "Les Compagnons enseignants\n\nTous les Compagnons n'avaient pas les mêmes connaissances.\n\nCertains étaient particulièrement connus pour enseigner :\n- Abû Bakr ;\n- 'Umar ibn Al-Khaṭṭâb ;\n- 'Uthmân ibn 'Affân ;\n- 'Alî ibn Abî Ṭâlib ;\n- 'Â'ishah ;\n- Ibn 'Abbâs ;\n- Ibn Mas'ûd ;\n- Zayd ibn Thâbit ;\n- Abû Hurayrah.\n\nLeurs élèves sont ensuite devenus les savants de la génération suivante.",
+     "statut": "valide",
+     "source": "base",
+     "audio_fr": "les-compagnons-les-premiers-transmetteur-oq3r5-13yld-fr.mp3",
+     "traduction_fr_prononciation": "Les Compagnons enseignants\n\nTous les Compagnons n'avaient pas les mêmes connaissances.\n\nCertains étaient particulièrement connus pour enseigner :\n- Abû Bakr ;\n- 'Umar ibn Al-Khattâb ;\n- 'Uthmân ibn 'Affân ;\n- 'Alî ibn Abî Tâlib ;\n- 'Â'ishah ;\n- Ibn 'Abbâs ;\n- Ibn Mas'ûd ;\n- Zayd ibn Thâbit ;\n- Abû Hurayrah.\n\nLeurs élèves sont ensuite devenus les savants de la génération suivante."
+    },
+    {
+     "id": "les-compagnons-les-premiers-transmetteur-oq3r5-fasjq",
+     "position": 6,
+     "arabe": "Coran — Sourate An-Naḥl (16), verset 43\nفَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+     "traduction_fr": "Coran — Sourate An-Naḥl (16), verset 43\n« Interrogez les gens du rappel si vous ne savez pas. »",
+     "explication_fr": "Dès l'époque des Compagnons, les musulmans demandaient des explications à ceux qui avaient davantage de connaissances. Cette manière d'apprendre auprès de personnes qualifiées s'est poursuivie de génération en génération.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Naḥl (16), verset 43 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "les-compagnons-les-premiers-transmetteur-oq3r5-fasjq-fr.mp3",
+     "traduction_fr_prononciation": "Coran — Sourate An-Nahl (16), verset 43\n« Interrogez les gens du rappel si vous ne savez pas. »"
+    },
+    {
+     "id": "les-compagnons-les-premiers-transmetteur-oq3r5-7jkk6",
+     "position": 7,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Transmission de la science\n\nAprès le décès du Prophète ﷺ, les Compagnons partirent enseigner dans différentes villes comme La Mecque, Médine, Koufa, Bassora, Damas ou encore l'Égypte.\nChaque ville devint progressivement un centre d'enseignement où de nombreux élèves vinrent apprendre le Coran et la Sunna. C'est dans ces écoles que se formeront plus tard les grands imams du fiqh.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "les-compagnons-les-premiers-transmetteur-oq3r5-l25by",
+     "position": 8,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Conclusion du chapitre\n\nLes Compagnons sont le lien direct entre le Prophète ﷺ et les générations suivantes. Ils ont transmis le Coran, la Sunna et leur compréhension de la religion à leurs élèves. Sans leur travail de transmission, les enseignements de l'islam ne seraient pas parvenus jusqu'à nous.",
+     "statut": "valide",
+     "source": "base"
+    }
+   ],
+   "questions": [
+    {
+     "id": "les-compagnons-les-premiers-transmetteur-oq3r5-q-u6jps",
+     "position": 1,
+     "enonce_fr": "Qui sont les Compagnons du Prophète ﷺ ?",
+     "bonne_reponse": "a",
+     "explication_fr": "Les Compagnons du Prophète ﷺ sont les musulmans qui ont rencontré le Prophète ﷺ, ont cru en lui et sont morts musulmans.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Les musulmans qui ont rencontré le Prophète ﷺ, ont cru en lui et sont morts musulmans."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Tous les musulmans vivant à Médine."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Les premiers savants des quatre écoles."
+      }
+     ]
+    },
+    {
+     "id": "les-compagnons-les-premiers-transmetteur-oq3r5-q-hd9hf",
+     "position": 2,
+     "enonce_fr": "Pourquoi les Compagnons sont-ils importants ?",
+     "bonne_reponse": "b",
+     "explication_fr": "Les Compagnons sont importants parce qu'ils ont appris directement auprès du Prophète ﷺ et ont transmis son enseignement.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Parce qu'ils ont écrit un nouveau Coran."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Parce qu'ils ont appris directement auprès du Prophète ﷺ et ont transmis son enseignement."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Parce qu'ils ont créé les écoles juridiques."
+      }
+     ]
+    },
+    {
+     "id": "les-compagnons-les-premiers-transmetteur-oq3r5-q-l9lh9",
+     "position": 3,
+     "enonce_fr": "Selon le hadith, quelle est la meilleure génération ?",
+     "bonne_reponse": "a",
+     "explication_fr": "Selon le hadith, la meilleure génération est la génération du Prophète ﷺ et de ses Compagnons.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "La génération du Prophète ﷺ et de ses Compagnons."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Les générations actuelles."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Les grands imams."
+      }
+     ]
+    },
+    {
+     "id": "les-compagnons-les-premiers-transmetteur-oq3r5-q-qj4nr",
+     "position": 4,
+     "enonce_fr": "Qu'ont transmis les Compagnons ?",
+     "bonne_reponse": "b",
+     "explication_fr": "les Compagnons ont transmis le Coran, la Sunna et leur compréhension des enseignements du Prophète ﷺ.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Leurs opinions personnelles."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Le Coran, la Sunna et leur compréhension des enseignements du Prophète ﷺ."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Seulement des récits historiques."
+      }
+     ]
+    },
+    {
+     "id": "les-compagnons-les-premiers-transmetteur-oq3r5-q-2f819",
+     "position": 5,
+     "enonce_fr": "Vers qui les musulmans se tournaient-ils lorsqu'ils ne connaissaient pas une règle religieuse ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Les musulmans se tournaient vers les Compagnons les plus savants lorsqu'ils ne connaissaient pas une règle religieuse.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Vers n'importe quelle personne."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Ils décidaient seuls."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Vers les Compagnons les plus savants."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "les-tabi-in-la-transmission-continue-f2u9w",
+   "position": 5,
+   "titre": "Les Tâbi'în : la transmission continue.",
+   "introduction_fr": "Après le décès du Prophète Muhammad ﷺ, les Compagnons ont enseigné la religion à leurs élèves. Ces élèves sont appelés les Tâbi'în. Ils ont poursuivi la transmission du Coran et de la Sunna et sont à l'origine des grands centres de savoir qui donneront naissance aux écoles juridiques.",
+   "publie_en_base": true,
+   "segments": [
+    {
+     "id": "les-tabi-in-la-transmission-continue-f2u9w-zjpj6",
+     "position": 1,
+     "arabe": "",
+     "traduction_fr": "Hadith authentique — Ṣaḥîḥ Al-Bukhârî et Ṣaḥîḥ Muslim\n\n« Les meilleurs des hommes sont les gens de ma génération, puis ceux qui viennent après eux, puis ceux qui viennent après eux. »",
+     "explication_fr": "Le Prophète ﷺ distingue trois générations particulièrement reconnues :\n- les Compagnons (Ṣaḥâbah) ;\n- les Tâbi'în (ceux qui ont appris des Compagnons) ;\n- les Tâbi' at-Tâbi'în (ceux qui ont appris des Tâbi'în).\n\nCes générations sont appelées les Salaf (les pieux prédécesseurs). Les savants leur accordent une grande importance car elles étaient les plus proches de l'époque de la Révélation.",
+     "statut": "valide",
+     "source": "base",
+     "audio_fr": "les-tabi-in-la-transmission-continue-f2u9w-zjpj6-fr.mp3",
+     "traduction_fr_prononciation": "Hadith authentique — Sahîh Al-Bukhârî et Sahîh Muslim\n\n« Les meilleurs des hommes sont les gens de ma génération, puis ceux qui viennent après eux, puis ceux qui viennent après eux. »"
+    },
+    {
+     "id": "les-tabi-in-la-transmission-continue-f2u9w-p4857",
+     "position": 2,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Transmission historique\n\nAprès le décès du Prophète ﷺ, les Compagnons ne sont pas tous restés à Médine.\n\nIls sont partis enseigner dans différentes régions :\n- Médine\n- La Mecque\n- Koufa\n- Bassora\n- Damas\n- Le Yémen\n- L'Égypte\n\nChaque ville est progressivement devenue un centre d'enseignement.\n\nLes élèves y apprenaient :\n- le Coran ;\n- les hadiths ;\n- les explications des Compagnons ;\n- les règles du fiqh.\n\nC'est ainsi que la science islamique s'est diffusée dans tout le monde musulman.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "les-tabi-in-la-transmission-continue-f2u9w-hg4f4",
+     "position": 3,
+     "arabe": "Coran — Sourate At-Tawbah (9), verset 122\nفَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْهِمْ",
+     "traduction_fr": "Coran — Sourate At-Tawbah (9), verset 122\n« Pourquoi, de chaque groupe, quelques-uns ne partiraient-ils pas pour acquérir une connaissance approfondie de la religion afin d'instruire leur peuple lorsqu'ils reviendront vers eux ? »",
+     "explication_fr": "Ce verset montre que tous les musulmans n'ont pas besoin de devenir savants.\n\nUne partie de la communauté se consacre à l'étude approfondie de la religion afin de transmettre ensuite ce savoir aux autres.\n\nLes Tâbi'în ont accompli cette mission en étudiant auprès des Compagnons.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate At-Tawbah (9), verset 122 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "les-tabi-in-la-transmission-continue-f2u9w-hg4f4-fr.mp3"
+    },
+    {
+     "id": "les-tabi-in-la-transmission-continue-f2u9w-jqlk5",
+     "position": 4,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Naissance des écoles de savoir.\n\nLes Tâbi'în n'ont pas tous étudié auprès des mêmes Compagnons.\n\nPar exemple :\n- à Médine, beaucoup d'élèves apprenaient auprès de Zayd ibn Thâbit, d'Abû Hurayrah et de 'Â'ishah ;\n- à Koufa, beaucoup apprenaient auprès d'Ibn Mas'ûd ;\n- à La Mecque, beaucoup apprenaient auprès d'Ibn 'Abbâs.\n\nLes enseignements restaient fondés sur le Coran et la Sunna, mais chaque ville héritait davantage des savants qui y enseignaient.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "les-tabi-in-la-transmission-continue-f2u9w-r6ab4",
+     "position": 5,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Pourquoi existe-t-il parfois plusieurs avis ?\n\nAvec le temps, les savants ont rencontré des questions nouvelles.\n\nIls cherchaient toujours leurs réponses dans :\n- le Coran ;\n- la Sunna authentique.\n\nCependant, il arrivait que :\n- un hadith soit connu dans une ville mais pas encore dans une autre ;\n- deux preuves semblent, à première vue, conduire à des conclusions différentes ;\n- plusieurs Compagnons rapportent des pratiques différentes selon les circonstances.\n\nLes savants étudiaient alors les preuves avant de donner leur avis.\n\nCes différences ne signifient pas que chacun suivait une religion différente. Elles montrent que les savants faisaient un effort de compréhension (ijtihâd) à partir des mêmes sources.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "les-tabi-in-la-transmission-continue-f2u9w-je8xz",
+     "position": 6,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Transmission des élèves aux générations suivantes.\n\nLes élèves des Tâbi'în sont appelés les Tâbi' at-Tâbi'în.\n\nC'est au sein de cette génération que grandissent les grands imams, comme :\n- Abû Hanîfa ;\n- Mâlik ibn Anas ;\n- Ach-Châfi'î ;\n- Ahmad ibn Hanbal.\n\nIls héritent de plusieurs générations de transmission :\n- Prophète ﷺ → Compagnons → Tâbi'în → Tâbi' at-Tâbi'în.\n\nLeur objectif est de comprendre le Coran et la Sunna avec la plus grande fidélité possible.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "les-tabi-in-la-transmission-continue-f2u9w-nnnwn",
+     "position": 7,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Conclusion.\n\nComprendre le rôle des Tâbi'în permet de mieux comprendre la naissance des grandes écoles du fiqh. Les divergences qui apparaîtront plus tard ne viennent pas d'un changement des sources de l'islam, mais de la manière dont les savants ont étudié et appliqué ces sources dans des situations variées.",
+     "statut": "valide",
+     "source": "base"
+    }
+   ],
+   "questions": [
+    {
+     "id": "les-tabi-in-la-transmission-continue-f2u9w-q-12xdy",
+     "position": 1,
+     "enonce_fr": "Pourquoi les Tâbi'în occupent-ils une place importante dans la transmission de l'islam ?",
+     "bonne_reponse": "b",
+     "explication_fr": "Les Tâbi'în n'ont pas connu le Prophète ﷺ, mais ils ont appris auprès de ceux qui l'ont connu.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Parce qu'ils ont reçu une nouvelle révélation après le Prophète ﷺ."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Parce qu'ils ont appris directement auprès des Compagnons et ont transmis leur enseignement."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Parce qu'ils ont remplacé les Compagnons dans la rédaction du Coran."
+      }
+     ]
+    },
+    {
+     "id": "les-tabi-in-la-transmission-continue-f2u9w-q-gaxyt",
+     "position": 2,
+     "enonce_fr": "Pourquoi différentes villes sont-elles devenues des centres de savoir ?",
+     "bonne_reponse": "a",
+     "explication_fr": "Les Compagnons ont diffusé la science dans tout le monde musulman.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Les Compagnons se sont installés dans différentes régions pour enseigner le Coran et la Sunna."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Chaque ville possédait son propre Coran."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Chaque ville suivait un prophète différent."
+      }
+     ]
+    },
+    {
+     "id": "les-tabi-in-la-transmission-continue-f2u9w-q-tjhpu",
+     "position": 3,
+     "enonce_fr": "Pourquoi les savants pouvaient-ils parfois donner des avis différents tout en reconnaissant les mêmes sources ?",
+     "bonne_reponse": "c",
+     "explication_fr": "L'existence de divergences ne signifie pas que les sources sont différentes. Les méthodes d'analyse et les preuves disponibles pouvaient conduire à des conclusions distinctes.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Parce que chacun suivait un Coran différent."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Parce qu'ils choisissaient librement les règles qu'ils préféraient."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Parce qu'ils pouvaient avoir accès à des preuves différentes ou comprendre différemment leur application, tout en se référant au Coran et à la Sunna."
+      }
+     ]
+    },
+    {
+     "id": "les-tabi-in-la-transmission-continue-f2u9w-q-t5ae2",
+     "position": 4,
+     "enonce_fr": "Quelle affirmation est la plus juste ?",
+     "bonne_reponse": "b",
+     "explication_fr": "Les écoles sont le résultat d'un travail de transmission et d'étude sur plusieurs générations.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Les quatre écoles juridiques existaient déjà du vivant du Prophète ﷺ."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Les écoles juridiques se sont développées progressivement à partir de l'enseignement transmis par les Compagnons puis leurs élèves."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Les écoles juridiques ont remplacé le Coran et la Sunna."
+      }
+     ]
+    },
+    {
+     "id": "les-tabi-in-la-transmission-continue-f2u9w-q-2yn6m",
+     "position": 5,
+     "enonce_fr": "Quelle chaîne représente correctement la transmission de la science islamique ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Prophète ﷺ → Compagnons → Tâbi'în → Tâbi' at-Tâbi'în → Grands imams. Cette progression montre comment le savoir a été transmis de génération en génération.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Prophète ﷺ → Grands imams → Compagnons → Tâbi'în."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Prophète ﷺ → Tâbi'în → Compagnons → Grands imams."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Prophète ﷺ → Compagnons → Tâbi'în → Tâbi' at-Tâbi'în → Grands imams."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv",
+   "position": 6,
+   "titre": "La naissance des écoles juridiques (Madhâhib)",
+   "introduction_fr": "Les quatre écoles juridiques ne sont pas apparues du vivant du Prophète Muhammad ﷺ. Elles se sont développées progressivement à partir du travail des grands savants qui ont étudié le Coran et la Sunna. Dans ce chapitre, découvrez pourquoi ces écoles sont nées, qui sont leurs fondateurs et pourquoi elles occupent encore aujourd'hui une place importante dans le monde musulman.",
+   "publie_en_base": true,
+   "segments": [
+    {
+     "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-jzr9n",
+     "position": 1,
+     "arabe": "Coran — Sourate An-Nisâ' (4), verset 59\nيَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ ۖ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ",
+     "traduction_fr": "Coran — Sourate An-Nisâ' (4), verset 59\n« Ô vous qui avez cru ! Obéissez à Allah, obéissez au Messager et à ceux d'entre vous qui détiennent l'autorité. Puis, si vous divergez en quoi que ce soit, renvoyez-le à Allah et au Messager. »",
+     "explication_fr": "Ce verset rappelle que le Coran et la Sunna sont les références de tous les musulmans. Lorsque les savants cherchaient à résoudre une question religieuse, ils commençaient toujours par revenir à ces deux sources.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Nisâ' (4), verset 59 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "la-naissance-des-ecoles-juridiques-madha-z1lcv-jzr9n-fr.mp3"
+    },
+    {
+     "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-v1rmn",
+     "position": 2,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Développement historique des écoles juridiques.\n\nAprès les Tâbi'în, de nombreux savants enseignaient dans différentes villes du monde musulman.\n\nAu fil du temps, certains devinrent particulièrement connus pour leur science, leur méthode de travail et le nombre de leurs élèves.\n\nParmi eux se distinguent quatre grands imams :\n- Abû Hanîfa (Koufa)\n- Mâlik ibn Anas (Médine)\n- Ach-Châfi'î (La Mecque, Médine, Bagdad puis Égypte)\n- Ahmad ibn Hanbal (Bagdad)\n\nIls n'ont pas fondé une nouvelle religion. Ils ont consacré leur vie à comprendre le Coran et la Sunna et à répondre aux questions des musulmans.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-ykt5n",
+     "position": 3,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Les méthodes de travail des imams.\n\nLes quatre imams avaient les mêmes objectifs :\n- suivre le Coran ;\n- suivre la Sunna authentique ;\n- rechercher la vérité.\n\nCependant, ils pouvaient parfois arriver à des conclusions différentes.\n\nPar exemple :\n- un hadith pouvait être connu d'un imam mais pas encore d'un autre ;\n- certains hadiths étaient jugés plus solides par un savant que par un autre ;\n- plusieurs textes pouvaient sembler conduire à des solutions différentes ;\n- certaines situations nouvelles demandaient un effort de réflexion (ijtihâd).\n\nCes différences ont donné naissance à des avis juridiques variés tout en restant fondés sur les mêmes sources.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-k6wq1",
+     "position": 4,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Paroles des grands imams.\n\nLes quatre imams invitaient leurs élèves à suivre les preuves avant leurs propres avis.\n\nPar exemple, l'imam Ach-Châfi'î disait :\n- « Si un hadith est authentique, alors c'est mon avis. »\n\nCette parole montre que les imams ne souhaitaient pas être suivis aveuglément. Ils considéraient que la preuve révélée restait toujours supérieure à leur propre opinion.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-9kfvs",
+     "position": 5,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Pourquoi les écoles ont-elles continué après les imams ?\n\nLes quatre imams n'ont pas écrit seuls toutes les règles de leurs écoles.\n\nLeurs élèves ont :\n- conservé leurs enseignements ;\n- comparé leurs avis ;\n- étudié leurs preuves ;\n- répondu à de nouvelles situations ;\n- rédigé des ouvrages.\n\nAu fil des siècles, ces travaux ont permis de préserver les méthodes de chaque école juridique.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-epnr2",
+     "position": 6,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Pourquoi certains musulmans suivent-ils un madhhab ?\n\nBeaucoup de musulmans suivent une école juridique parce qu'ils estiment qu'il est plus sûr d'apprendre la religion auprès d'une méthode transmise et étudiée depuis des siècles.\n\nD'autres pensent qu'il faut revenir directement au Coran et à la Sunna sans s'attacher à une école en particulier, tout en s'appuyant sur les travaux des savants.\n\nDans les deux cas, les musulmans qui adoptent ces approches cherchent généralement à suivre les enseignements d'Allah et de Son Messager ﷺ. Les discussions portent surtout sur la méthode à utiliser pour comprendre et appliquer les textes.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-9ucdn",
+     "position": 7,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "À retenir.\n\nLes quatre écoles juridiques ne remplacent ni le Coran ni la Sunna.\n\nElles représentent quatre méthodes d'étude développées par de grands savants afin de comprendre les textes révélés et d'aider les musulmans à pratiquer leur religion.\n\nComprendre cette origine permet de mieux respecter les divergences lorsqu'elles reposent sur un effort de compréhension des preuves.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-6imll",
+     "position": 8,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Conclusion.\n\nLes madhâhib sont le résultat de plusieurs générations de transmission et d'étude. Les quatre imams avaient le même objectif : suivre le Coran et la Sunna avec fidélité. Les différences entre leurs écoles proviennent principalement de leurs méthodes d'analyse et de leur effort d'interprétation (ijtihâd), et non d'un changement des sources de l'islam.",
+     "statut": "valide",
+     "source": "base"
+    }
+   ],
+   "questions": [
+    {
+     "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-q-tc8gj",
+     "position": 1,
+     "enonce_fr": "Pourquoi les quatre écoles juridiques sont-elles apparues ?",
+     "bonne_reponse": "a",
+     "explication_fr": "Les quatre écoles sont nées d'un travail d'étude et de transmission, et non d'une nouvelle révélation.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Parce que des grands savants ont développé des méthodes d'étude du Coran et de la Sunna pour répondre aux questions juridiques."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Parce que chaque imam a reçu une nouvelle révélation."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Parce que le Coran était différent selon les régions."
+      }
+     ]
+    },
+    {
+     "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-q-wla71",
+     "position": 2,
+     "enonce_fr": "Quelle affirmation est la plus conforme à l'histoire ?",
+     "bonne_reponse": "a",
+     "explication_fr": "Chaque imam s'est formé dans un contexte particulier, ce qui a influencé sa méthode d'étude.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Les quatre imams ont vécu à des époques proches mais dans des centres de savoir différents, avec des maîtres et des élèves différents."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Les quatre imams vivaient tous dans la même ville et enseignaient ensemble."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Les quatre écoles existaient déjà du vivant du Prophète ﷺ."
+      }
+     ]
+    },
+    {
+     "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-q-yj69z",
+     "position": 3,
+     "enonce_fr": "Pourquoi deux imams pouvaient-ils parfois aboutir à des avis différents ?",
+     "bonne_reponse": "b",
+     "explication_fr": "Les divergences proviennent principalement de la méthode d'analyse et de l'effort d'interprétation (ijtihâd).",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Parce que chacun suivait un Coran différent."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Parce qu'ils pouvaient évaluer différemment les preuves ou disposer d'informations différentes, tout en reconnaissant le Coran et la Sunna comme références."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Parce que chacun voulait créer sa propre religion."
+      }
+     ]
+    },
+    {
+     "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-q-nqqyh",
+     "position": 4,
+     "enonce_fr": "Que signifie la phrase attribuée à l'imam Ach-Châfi'î : « Si un hadith est authentique, alors c'est mon avis » ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Cette parole illustre l'humilité des imams face aux textes révélés.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Qu'il demandait à ses élèves de suivre uniquement ses livres."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Qu'il refusait tous les hadiths."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Qu'il considérait qu'une preuve authentique du Prophète ﷺ devait être privilégiée sur son opinion personnelle."
+      }
+     ]
+    },
+    {
+     "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-q-vsqza",
+     "position": 5,
+     "enonce_fr": "Laquelle de ces affirmations est la plus juste ?",
+     "bonne_reponse": "a",
+     "explication_fr": "Les discussions portent surtout sur la manière d'étudier et d'appliquer les sources, et non sur l'existence de sources différentes.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Les musulmans qui suivent un madhhab et ceux qui choisissent de ne pas s'y rattacher explicitement cherchent généralement à suivre le Coran et la Sunna ; leur divergence porte principalement sur la méthode."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Suivre un madhhab signifie remplacer le Coran et la Sunna."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Les écoles juridiques sont des religions différentes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "les-grands-savants-et-la-preservation-de-4o2rx",
+   "position": 7,
+   "titre": "Les grands savants et la préservation de la science.",
+   "introduction_fr": "Après les Compagnons, les Tâbi'în et les grands imams, d'autres savants ont consacré leur vie à préserver et transmettre la science islamique. Ils ont étudié le Coran, les hadiths et les avis des générations précédentes afin de transmettre un savoir fiable aux musulmans.",
+   "publie_en_base": true,
+   "segments": [
+    {
+     "id": "les-grands-savants-et-la-preservation-de-4o2rx-dgmll",
+     "position": 1,
+     "arabe": "Coran — Sourate Fâṭir (35), verset 28\nإِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ ۗ إِنَّ اللَّهَ عَزِيزٌ غَفُورٌ",
+     "traduction_fr": "Coran — Sourate Fâṭir (35), verset 28\n« Parmi Ses serviteurs, seuls les savants craignent véritablement Allah. Certes, Allah est Puissant et Pardonneur. »",
+     "explication_fr": "Le Coran montre l'importance de la science. Les savants ne sont pas honorés simplement parce qu'ils connaissent beaucoup de choses, mais parce que leur connaissance les rapproche d'Allah et les pousse à transmettre la vérité.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Fâṭir (35), verset 28 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "les-grands-savants-et-la-preservation-de-4o2rx-dgmll-fr.mp3",
+     "traduction_fr_prononciation": "Coran — Sourate Fâtir (35), verset 28\n« Parmi Ses serviteurs, seuls les savants craignent véritablement Allah. Certes, Allah est Puissant et Pardonneur. »"
+    },
+    {
+     "id": "les-grands-savants-et-la-preservation-de-4o2rx-oob08",
+     "position": 2,
+     "arabe": "Coran — Sourate Az-Zumar (39), verset 9\nقُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ",
+     "traduction_fr": "Coran — Sourate Az-Zumar (39), verset 9\n« Dis : Ceux qui savent sont-ils égaux à ceux qui ne savent pas ? »",
+     "explication_fr": "Allah rappelle que la science a une grande valeur. C'est pourquoi les musulmans ont toujours cherché à apprendre auprès de personnes reconnues pour leur savoir et leur piété.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Az-Zumar (39), verset 9 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "les-grands-savants-et-la-preservation-de-4o2rx-oob08-fr.mp3"
+    },
+    {
+     "id": "les-grands-savants-et-la-preservation-de-4o2rx-3m34a",
+     "position": 3,
+     "arabe": "",
+     "traduction_fr": "Hadith authentique — Sunan Abî Dâwûd et Jâmi' At-Tirmidhî\n\n« Les savants sont les héritiers des prophètes. »",
+     "explication_fr": "Les prophètes n'ont pas laissé d'héritage matériel. Leur héritage est la science. Les savants ont pour mission de préserver cet héritage et de le transmettre fidèlement aux générations suivantes.",
+     "statut": "valide",
+     "source": "base",
+     "audio_fr": "les-grands-savants-et-la-preservation-de-4o2rx-3m34a-fr.mp3"
+    },
+    {
+     "id": "les-grands-savants-et-la-preservation-de-4o2rx-i43d0",
+     "position": 4,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Transmission historique.\n\nAu fil des siècles, certains savants sont devenus des références parce qu'ils ont consacré toute leur vie à l'étude.\n\nIls voyageaient parfois pendant plusieurs années afin de vérifier un seul hadith.\n\nIls comparaient les récits, interrogeaient les narrateurs et vérifiaient les chaînes de transmission avant d'écrire leurs ouvrages.\n\nLeur réputation s'est construite grâce à leur rigueur et à la reconnaissance de leurs contemporains.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "les-grands-savants-et-la-preservation-de-4o2rx-4xv0c",
+     "position": 5,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Quelques grands savants de l'islam.\n\nParmi les savants les plus connus figurent notamment :\n- Al-Bukhârî : auteur du Ṣaḥîḥ Al-Bukhârî, l'un des recueils de hadiths les plus étudiés.\n- Muslim : auteur du Ṣaḥîḥ Muslim.\n- An-Nawawî : juriste shaféite, auteur de nombreux ouvrages de fiqh et de hadith.\n- Ibn Hajar Al-'Asqalânî : spécialiste du hadith, connu pour son commentaire du Ṣaḥîḥ Al-Bukhârî.\n- Ibn Kathîr : célèbre pour son commentaire du Coran (Tafsîr).\n\nCes savants ne sont pas suivis parce qu'ils seraient infaillibles, mais parce que leurs travaux ont été largement étudiés et reconnus par les savants après eux.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "les-grands-savants-et-la-preservation-de-4o2rx-4bd0j",
+     "position": 6,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Pourquoi les savants ne sont-ils pas toujours d'accord ?\n\nLes savants partagent les mêmes sources principales : le Coran et la Sunna.\n\nCependant, ils peuvent parfois diverger sur :\n- l'authenticité d'un hadith ;\n- la manière de comprendre un verset ;\n- la façon de concilier plusieurs preuves ;\n- l'application d'une règle à une situation nouvelle.\n\nCes divergences existent depuis les premières générations de l'islam et ne signifient pas nécessairement que l'un rejette les sources de la religion.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "les-grands-savants-et-la-preservation-de-4o2rx-or4ax",
+     "position": 7,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "À retenir.\n\nLes grands savants ont consacré leur vie à préserver la religion.\n\nIls ne remplacent ni le Coran ni la Sunna.\n\nLeur rôle est d'aider les musulmans à comprendre les textes révélés à partir d'un travail d'étude approfondi.",
+     "statut": "valide",
+     "source": "base"
+    },
+    {
+     "id": "les-grands-savants-et-la-preservation-de-4o2rx-h45cy",
+     "position": 8,
+     "arabe": "",
+     "traduction_fr": null,
+     "explication_fr": "Conclusion.\n\nLa science islamique s'est transmise grâce au travail de milliers de savants. Certains sont devenus des références en raison de leur sérieux, de leur connaissance et de la confiance que les autres savants leur ont accordée. Les connaître permet de mieux comprendre pourquoi leurs ouvrages sont encore étudiés aujourd'hui.",
+     "statut": "valide",
+     "source": "base"
+    }
+   ],
+   "questions": [
+    {
+     "id": "les-grands-savants-et-la-preservation-de-4o2rx-q-vyhre",
+     "position": 1,
+     "enonce_fr": "Pourquoi certains savants sont-ils devenus des références dans le monde musulman ?",
+     "bonne_reponse": "b",
+     "explication_fr": "Leur autorité repose sur leur travail scientifique et la reconnaissance de leurs pairs, non sur une révélation.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Parce qu'ils ont reçu une nouvelle révélation."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Parce que leurs travaux ont été reconnus pour leur rigueur dans l'étude du Coran, de la Sunna et de leur transmission."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Parce qu'ils dirigeaient les États musulmans."
+      }
+     ]
+    },
+    {
+     "id": "les-grands-savants-et-la-preservation-de-4o2rx-q-9bzfv",
+     "position": 2,
+     "enonce_fr": "Que signifie le hadith : « Les savants sont les héritiers des prophètes » ?",
+     "bonne_reponse": "a",
+     "explication_fr": "L'héritage des prophètes est la science religieuse, pas la richesse.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Les savants héritent de leur mission de transmettre la science."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Les savants héritent des biens matériels des prophètes."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Les savants deviennent des prophètes."
+      }
+     ]
+    },
+    {
+     "id": "les-grands-savants-et-la-preservation-de-4o2rx-q-hvxoo",
+     "position": 3,
+     "enonce_fr": "Pourquoi deux savants reconnus peuvent-ils parfois arriver à des conclusions différentes ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Une divergence peut provenir de la méthodologie ou de l'analyse des preuves.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Parce qu'ils suivent des Corans différents."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Parce qu'ils inventent chacun leurs propres règles."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Parce qu'ils peuvent évaluer différemment certaines preuves tout en reconnaissant les mêmes sources."
+      }
+     ]
+    },
+    {
+     "id": "les-grands-savants-et-la-preservation-de-4o2rx-q-doehl",
+     "position": 4,
+     "enonce_fr": "Quelle affirmation est la plus juste concernant les grands savants ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Les savants expliquent les sources, ils ne les remplacent pas.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Leurs avis sont toujours supérieurs au Coran et à la Sunna."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Ils ont remplacé les Compagnons comme source de la religion."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Ils cherchent à comprendre et expliquer le Coran et la Sunna ; leurs avis sont étudiés à la lumière des preuves."
+      }
+     ]
+    },
+    {
+     "id": "les-grands-savants-et-la-preservation-de-4o2rx-q-oub9a",
+     "position": 5,
+     "enonce_fr": "Pourquoi les ouvrages d'Al-Bukhârî ou de Muslim sont-ils encore étudiés aujourd'hui ?",
+     "bonne_reponse": "a",
+     "explication_fr": "Ces recueils occupent une place importante en raison de la méthodologie employée pour sélectionner les hadiths.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Parce que leurs recueils ont été reconnus pour la rigueur de leur méthode de vérification des hadiths."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Parce qu'ils ont été écrits avant le Coran."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Parce qu'ils sont les seuls livres autorisés après le Coran."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,655 @@
+{
+ "_note": "Exporté de la base le 2026-12-10 par exporter.mjs. Fidèle à la base : réimporté tel quel, il ne change rien.",
+ "livre": {
+  "id": "madhahib-nwkar",
+  "titre": "Introduction au fiqh (Coran, Sunna, Madhâhib, Fiqh).",
+  "titre_arabe": "",
+  "auteur": "",
+  "categorie": "Introduction",
+  "description": "Découvrez les bases indispensables pour commencer l'étude du fiqh. Vous apprendrez quelles sont les deux sources de l'islam, pourquoi les écoles juridiques existent et ce que signifie le fiqh.",
+  "position": 2,
+  "vitrine": false,
+  "publie_en_base": true,
+  "droits": {
+   "diffusion_autorisee": false,
+   "source": "à renseigner"
+  }
+ },
+ "chapitres": [
+  {
+   "id": "le-coran-et-la-sunna-2b177",
+   "position": 1,
+   "titre": "Le Coran et la Sunna",
+   "introduction_fr": "Le Coran et la Sunna sont les deux sources fondamentales de l'islam. Dans ce chapitre, vous découvrirez pourquoi tout musulman doit s'y référer et quelle est la place du Prophète ﷺ dans la religion.",
+   "publie_en_base": true,
+   "segments": [
+    {
+     "id": "le-coran-et-la-sunna-2b177-1pui6",
+     "position": 1,
+     "arabe": "Coran — Sourate An-Nisâ' (4), verset 59\nيَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ ۖ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ...",
+     "traduction_fr": "Coran — Sourate An-Nisâ' (4), verset 59\n« Ô vous qui avez cru ! Obéissez à Allah, obéissez au Messager et à ceux d'entre vous qui détiennent l'autorité. Puis, si vous divergez en quoi que ce soit, renvoyez-le à Allah et au Messager... »",
+     "explication_fr": "Ce verset nous enseigne que le Coran et la Sunna sont les deux références de tous les musulmans. En cas de désaccord, nous devons toujours revenir aux enseignements d'Allah et de Son Messager ﷺ.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Nisâ' (4), verset 59 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "le-coran-et-la-sunna-2b177-1pui6-fr.mp3"
+    },
+    {
+     "id": "le-coran-et-la-sunna-2b177-1jhd2",
+     "position": 2,
+     "arabe": "Coran — Sourate Al-Aḥzâb (33), verset 21\nلَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ...",
+     "traduction_fr": "Coran — Sourate Al-Aḥzâb (33), verset 21\n« En effet, vous avez dans le Messager d'Allah un excellent modèle à suivre... »",
+     "explication_fr": "Le Prophète ﷺ est le meilleur exemple pour les musulmans. Sa manière d'adorer Allah, de parler et de se comporter nous montre comment appliquer le Coran dans notre vie.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Aḥzâb (33), verset 21 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "le-coran-et-la-sunna-2b177-1jhd2-fr.mp3",
+     "traduction_fr_prononciation": "Coran — Sourate Al-Ahzâb (33), verset 21\n« En effet, vous avez dans le Messager d'Allah un excellent modèle à suivre... »"
+    },
+    {
+     "id": "le-coran-et-la-sunna-2b177-lgy0o",
+     "position": 3,
+     "arabe": "Coran — Sourate Âl 'Imrân (3), verset 31\nقُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ...",
+     "traduction_fr": "Coran — Sourate Âl 'Imrân (3), verset 31\n« Dis : \"Si vous aimez vraiment Allah, alors suivez-moi ; Allah vous aimera...\" »",
+     "explication_fr": "Le véritable amour d'Allah se manifeste en suivant le Prophète ﷺ. Plus le croyant suit sa Sunna, plus il se rapproche d'Allah.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Âl 'Imrân (3), verset 31 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "le-coran-et-la-sunna-2b177-lgy0o-fr.mp3"
+    },
+    {
+     "id": "le-coran-et-la-sunna-2b177-fz17a",
+     "position": 4,
+     "arabe": "Coran — Sourate An-Nisâ' (4), verset 80\nمَّن يُطِعِ الرَّسُولَ فَقَدْ أَطَاعَ اللَّهَ",
+     "traduction_fr": "Coran — Sourate An-Nisâ' (4), verset 80\n« Quiconque obéit au Messager obéit certainement à Allah. »",
+     "explication_fr": "Obéir au Prophète ﷺ, c'est obéir à Allah, car il transmet fidèlement la révélation. C'est pourquoi la Sunna fait partie des fondements de l'islam.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Nisâ' (4), verset 80 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "le-coran-et-la-sunna-2b177-fz17a-fr.mp3"
+    },
+    {
+     "id": "le-coran-et-la-sunna-2b177-9vyic",
+     "position": 5,
+     "arabe": "Coran — Sourate Al-Hashr (59), verset 7\nوَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا",
+     "traduction_fr": "Coran — Sourate Al-Hashr (59), verset 7\n« Prenez ce que le Messager vous donne et abstenez-vous de ce qu'il vous interdit. »",
+     "explication_fr": "Allah demande aux croyants de suivre les enseignements du Prophète ﷺ et de s'éloigner de ce qu'il interdit. Le Coran et la Sunna sont inséparables pour comprendre et pratiquer l'islam.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Hashr (59), verset 7 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "le-coran-et-la-sunna-2b177-9vyic-fr.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "id": "le-coran-et-la-sunna-2b177-q-usfi4",
+     "position": 1,
+     "enonce_fr": "Quelles sont les deux sources fondamentales de l'islam ?",
+     "bonne_reponse": "b",
+     "explication_fr": "Le Coran et la Sunna sont les deux sources fondamentales de l'islam.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Le Coran et les avis des savants"
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Le Coran et la Sunna"
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Les traditions et les coutumes"
+      }
+     ]
+    },
+    {
+     "id": "le-coran-et-la-sunna-2b177-q-eibrr",
+     "position": 2,
+     "enonce_fr": "Selon le Coran, vers qui devons-nous revenir lorsque nous sommes en désaccord ?",
+     "bonne_reponse": "c",
+     "explication_fr": "En cas de désaccord, le musulman doit automatiquement revenir vers Allah et Son Messager.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Vers la majorité des gens."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Vers notre propre avis."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Vers Allah et Son Messager"
+      }
+     ]
+    },
+    {
+     "id": "le-coran-et-la-sunna-2b177-q-xitqf",
+     "position": 3,
+     "enonce_fr": "Qui est le meilleur modèle pour les musulmans ?",
+     "bonne_reponse": "b",
+     "explication_fr": "Le Prophète Muhammad ﷺ est le meilleur modèle pour les musulmans.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Les grands imams."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Le Prophète Muhammad ﷺ"
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Les compagnons."
+      }
+     ]
+    },
+    {
+     "id": "le-coran-et-la-sunna-2b177-q-t6rfb",
+     "position": 4,
+     "enonce_fr": "Complète le verset : \"Quiconque obéit au Messager...\"",
+     "bonne_reponse": "a",
+     "explication_fr": "Quiconque obéit au Messager, obéit certainement à Allah.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "« ...obéit certainement à Allah. »"
+      },
+      {
+       "cle": "b",
+       "texte_fr": "« ...sera toujours sans difficulté. »"
+      },
+      {
+       "cle": "c",
+       "texte_fr": "« ...recevra une grande récompense. »"
+      }
+     ]
+    },
+    {
+     "id": "le-coran-et-la-sunna-2b177-q-m4st8",
+     "position": 5,
+     "enonce_fr": "Que demande Allah dans la sourate Al-Hashr (59:7) ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Allah nous dit dans la sourate Al-Hashr (59:7) de prendre ce que le Messager donne et délaisser ce qu'il interdit.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Suivre uniquement le Coran."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Suivre uniquement les savants."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Prendre ce que le Messager donne et délaisser ce qu'il interdit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "les-madhahib-ecoles-juridiques-dfen7",
+   "position": 2,
+   "titre": "Les Madhâhib (écoles juridiques)",
+   "introduction_fr": "Découvrez ce qu'est un madhhab, pourquoi les écoles juridiques existent et comment les grands imams ont étudié le Coran et la Sunna pour guider les musulmans.",
+   "publie_en_base": true,
+   "segments": [
+    {
+     "id": "les-madhahib-ecoles-juridiques-dfen7-ive6e",
+     "position": 1,
+     "arabe": "Coran — Sourate An-Nisâ' (4), verset 59\nيَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ ۖ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ...",
+     "traduction_fr": "Coran — Sourate An-Nisâ' (4), verset 59\n« Ô vous qui avez cru ! Obéissez à Allah, obéissez au Messager et à ceux d'entre vous qui détiennent l'autorité. Puis, si vous divergez en quoi que ce soit, renvoyez-le à Allah et au Messager... »",
+     "explication_fr": "Le Coran et la Sunna sont les références de tous les musulmans. Pour comprendre correctement ces textes, les grands savants ont développé des méthodes d'étude. C'est ainsi que sont nées les écoles juridiques (madhâhib).",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Nisâ' (4), verset 59 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "les-madhahib-ecoles-juridiques-dfen7-ive6e-fr.mp3"
+    },
+    {
+     "id": "les-madhahib-ecoles-juridiques-dfen7-kvur5",
+     "position": 2,
+     "arabe": "Coran — Sourate Az-Zumar (39), verset 18\nالَّذِينَ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُ ۚ أُولَٰئِكَ الَّذِينَ هَدَاهُمُ اللَّهُ ۖ وَأُولَٰئِكَ هُمْ أُولُو الْأَلْبَابِ",
+     "traduction_fr": "Coran — Sourate Az-Zumar (39), verset 18\n« Ceux qui écoutent la parole et suivent ce qu'elle contient de meilleur. Voilà ceux qu'Allah a guidés, et voilà les doués d'intelligence. »",
+     "explication_fr": "Les grands imams ont consacré leur vie à étudier les preuves du Coran et de la Sunna. Les suivre permet de bénéficier de leur science et de leur méthode de compréhension.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Az-Zumar (39), verset 18 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "les-madhahib-ecoles-juridiques-dfen7-kvur5-fr.mp3"
+    },
+    {
+     "id": "les-madhahib-ecoles-juridiques-dfen7-sqfok",
+     "position": 3,
+     "arabe": "Coran — Sourate An-Naḥl (16), verset 43\nفَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+     "traduction_fr": "Coran — Sourate An-Naḥl (16), verset 43\n« Interrogez donc les gens du rappel si vous ne savez pas. »",
+     "explication_fr": "Lorsqu'un musulman ne connaît pas une règle religieuse, Allah lui demande de s'adresser aux personnes compétentes. Les grands imams faisaient partie des plus grands savants de leur époque.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Naḥl (16), verset 43 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "les-madhahib-ecoles-juridiques-dfen7-sqfok-fr.mp3",
+     "traduction_fr_prononciation": "Coran — Sourate An-Nahl (16), verset 43\n« Interrogez donc les gens du rappel si vous ne savez pas. »"
+    },
+    {
+     "id": "les-madhahib-ecoles-juridiques-dfen7-fmhep",
+     "position": 4,
+     "arabe": "Coran — Sourate At-Tawbah (9), verset 122\nفَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ...",
+     "traduction_fr": "Coran — Sourate At-Tawbah (9), verset 122\n« Pourquoi, de chaque groupe, quelques-uns ne partiraient-ils pas pour acquérir une connaissance approfondie de la religion afin d'instruire leur peuple lorsqu'ils reviendront vers eux ? »",
+     "explication_fr": "Tous les musulmans n'ont pas le même niveau de connaissance. Allah montre qu'une partie des croyants doit approfondir la religion afin d'enseigner les autres. Les écoles juridiques sont le fruit de ce travail de transmission.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate At-Tawbah (9), verset 122 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "les-madhahib-ecoles-juridiques-dfen7-fmhep-fr.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "id": "les-madhahib-ecoles-juridiques-dfen7-q-5159k",
+     "position": 1,
+     "enonce_fr": "Qu'est-ce qu'un madhhab ?",
+     "bonne_reponse": "a",
+     "explication_fr": "Madhhab une école juridique qui explique comment comprendre et appliquer le Coran et la Sunna.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Une école juridique qui explique comment comprendre et appliquer le Coran et la Sunna."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Une nouvelle religion."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Une tradition propre à un seul pays."
+      }
+     ]
+    },
+    {
+     "id": "les-madhahib-ecoles-juridiques-dfen7-q-gdgir",
+     "position": 2,
+     "enonce_fr": "Les écoles juridiques utilisent-elles les mêmes sources ?",
+     "bonne_reponse": "b",
+     "explication_fr": "La source des écoles juridiques est le Coran et la Sunna.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Non, chacune possède son propre Coran."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Oui, le Coran et la Sunna."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Elles suivent uniquement les avis des savants."
+      }
+     ]
+    },
+    {
+     "id": "les-madhahib-ecoles-juridiques-dfen7-q-jb75c",
+     "position": 3,
+     "enonce_fr": "Selon le Coran, que doit faire celui qui ne sait pas ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Allah nous dit \"interrogez donc les gens du rappel si vous ne savez pas\".",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Suivre la majorité sans vérifier."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Décider seul."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Demander aux gens de science."
+      }
+     ]
+    },
+    {
+     "id": "les-madhahib-ecoles-juridiques-dfen7-q-a90yl",
+     "position": 4,
+     "enonce_fr": "Pourquoi les écoles juridiques existent-elles ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Les écoles juridiques existent pour aider à comprendre et appliquer correctement le Coran et la Sunna.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Pour remplacer le Coran."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Pour créer plusieurs religions."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Pour aider à comprendre et appliquer correctement le Coran et la Sunna."
+      }
+     ]
+    },
+    {
+     "id": "les-madhahib-ecoles-juridiques-dfen7-q-ky3u1",
+     "position": 5,
+     "enonce_fr": "Combien d'écoles juridiques sunnites sont reconnues ?",
+     "bonne_reponse": "a",
+     "explication_fr": "Les grandes écoles sunnites reconnues sont au nombre de 4.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Quatre."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Deux."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Sept."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-fiqh-mgi9s",
+   "position": 3,
+   "titre": "Le fiqh",
+   "introduction_fr": "Découvrez ce qu'est le fiqh, pourquoi il est important et comment il aide les musulmans à mettre en pratique les enseignements du Coran et de la Sunna.",
+   "publie_en_base": true,
+   "segments": [
+    {
+     "id": "le-fiqh-mgi9s-7pi3g",
+     "position": 1,
+     "arabe": "Coran — Sourate At-Tawbah (9), verset 122\nفَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ...",
+     "traduction_fr": "Coran — Sourate At-Tawbah (9), verset 122\n« Pourquoi, de chaque groupe, quelques-uns ne partiraient-ils pas pour acquérir une connaissance approfondie de la religion afin d'instruire leur peuple lorsqu'ils reviendront vers eux ? »",
+     "explication_fr": "Le mot fiqh signifie la compréhension de la religion. Il permet au musulman de savoir comment adorer Allah et vivre selon les enseignements de l'islam.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate At-Tawbah (9), verset 122 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "le-fiqh-mgi9s-7pi3g-fr.mp3"
+    },
+    {
+     "id": "le-fiqh-mgi9s-x4m6e",
+     "position": 2,
+     "arabe": "Coran — Sourate Ṭâ-Hâ (20), versets 25 à 28\nرَبِّ اشْرَحْ لِي صَدْرِي • وَيَسِّرْ لِي أَمْرِي • وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي • يَفْقَهُوا قَوْلِي",
+     "traduction_fr": "Coran — Sourate Ṭâ-Hâ (20), versets 25 à 28\n« Seigneur ! Ouvre ma poitrine, facilite ma mission, dénoue un nœud de ma langue afin qu'ils comprennent mes paroles. »",
+     "explication_fr": "Le verbe employé dans ce verset signifie « comprendre ». Le fiqh consiste justement à comprendre correctement la religion pour mieux la mettre en pratique.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Ṭâ-Hâ (20), versets 25 à 28 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "le-fiqh-mgi9s-x4m6e-fr.mp3",
+     "traduction_fr_prononciation": "Coran — Sourate Tâ-Hâ (20), versets 25 à 28\n« Seigneur ! Ouvre ma poitrine, facilite ma mission, dénoue un nœud de ma langue afin qu'ils comprennent mes paroles. »"
+    },
+    {
+     "id": "le-fiqh-mgi9s-nxcuo",
+     "position": 3,
+     "arabe": "Coran — Sourate Az-Zumar (39), verset 9\nقُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ",
+     "traduction_fr": "Coran — Sourate Az-Zumar (39), verset 9\n« Dis : Ceux qui savent sont-ils égaux à ceux qui ne savent pas ? »",
+     "explication_fr": "Allah montre la valeur de la science. Étudier le fiqh permet au musulman d'adorer Allah avec une meilleure connaissance de Sa religion.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Az-Zumar (39), verset 9 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "le-fiqh-mgi9s-nxcuo-fr.mp3"
+    },
+    {
+     "id": "le-fiqh-mgi9s-349qx",
+     "position": 4,
+     "arabe": "Coran — Sourate Al-Mujâdilah (58), verset 11\nيَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ",
+     "traduction_fr": "Coran — Sourate Al-Mujâdilah (58), verset 11\n« Allah élèvera en degrés ceux d'entre vous qui ont cru et ceux qui ont reçu le savoir. »",
+     "explication_fr": "L'étude du fiqh fait partie de la recherche de la science religieuse. Allah promet une grande récompense à ceux qui apprennent et mettent en pratique leur savoir.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Mujâdilah (58), verset 11 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "le-fiqh-mgi9s-349qx-fr.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "id": "le-fiqh-mgi9s-q-na0l9",
+     "position": 1,
+     "enonce_fr": "Que signifie le mot \"fiqh\" ?",
+     "bonne_reponse": "a",
+     "explication_fr": "Le Fiqh est la compréhension de la religion.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "La compréhension de la religion."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "La récitation du Coran."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "L'histoire des prophètes."
+      }
+     ]
+    },
+    {
+     "id": "le-fiqh-mgi9s-q-fk00m",
+     "position": 2,
+     "enonce_fr": "Pourquoi apprend-on le fiqh ?",
+     "bonne_reponse": "a",
+     "explication_fr": "On apprend le Fiqh pour savoir comment pratiquer correctement l'islam.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Pour savoir comment pratiquer correctement l'islam."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Pour apprendre uniquement l'arabe."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Pour connaître tous les pays musulmans."
+      }
+     ]
+    },
+    {
+     "id": "le-fiqh-mgi9s-q-fkn5i",
+     "position": 3,
+     "enonce_fr": "Le fiqh s'appuie principalement sur :",
+     "bonne_reponse": "c",
+     "explication_fr": "Le fiqh s'appuie principalement sur le Coran et la Sunna.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Les traditions familiales."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Les coutumes."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Le Coran et la Sunna."
+      }
+     ]
+    },
+    {
+     "id": "le-fiqh-mgi9s-q-ky1iv",
+     "position": 4,
+     "enonce_fr": "Selon la sourate Az-Zumar (39:9), qui est honoré ?",
+     "bonne_reponse": "b",
+     "explication_fr": "elon la sourate Az-Zumar (39:9) : \"Allah élèvera en degrés ceux d'entre vous qui ont cru et ceux qui ont reçu le savoir\"",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Celui qui possède le plus d'argent."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Celui qui possède la science."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Celui qui voyage le plus."
+      }
+     ]
+    },
+    {
+     "id": "le-fiqh-mgi9s-q-x002s",
+     "position": 5,
+     "enonce_fr": "Quel est le but principal du fiqh ?",
+     "bonne_reponse": "b",
+     "explication_fr": "Le but principal du Fiqh est de comprendre et appliquer sa religion dans sa vie quotidienne.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Connaître uniquement l'histoire des savants."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Comprendre et appliquer la religion dans sa vie quotidienne."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Apprendre uniquement les invocations."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qu-est-ce-q-un-madhab-vrl9p",
+   "position": 4,
+   "titre": "Qu'est-ce q'un Madhâb ?",
+   "introduction_fr": "En jurisprudence islamique, un madhhab est une méthode élaborée par des savants pour comprendre et appliquer les règles du Coran et de la Sunna.\nUn madhhab n'est ni une nouvelle religion, ni un nouveau Coran. Il s'agit d'une école juridique qui transmet une méthodologie d'étude et de déduction des règles religieuses.",
+   "publie_en_base": true,
+   "segments": [
+    {
+     "id": "qu-est-ce-q-un-madhab-vrl9p-fw1um",
+     "position": 1,
+     "arabe": "الْمَذْهَبُ فِي اللُّغَةِ: الطَّرِيقُ الَّذِي يُذْهَبُ فِيهِ.",
+     "traduction_fr": "Dans la langue arabe, le mot madhhab signifie : la voie, le chemin ou la méthode que l'on emprunte.",
+     "traduction_shimaore": "Ha louha ya shanrabou, Madhhab iyo ndziya aou Namna yahou fagna trongo.",
+     "statut": "valide",
+     "source": "base",
+     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-fw1um-fr.mp3",
+     "audio_arabe": "qu-est-ce-q-un-madhab-vrl9p-fw1um-ar.mp3",
+     "moteur_audio_arabe": "clartts",
+     "score_audio_arabe": 1,
+     "debit_audio_arabe": 1.45
+    },
+    {
+     "id": "qu-est-ce-q-un-madhab-vrl9p-rjz3o",
+     "position": 2,
+     "arabe": "Coran — Sourate Al-Aḥzâb (33), verset 21\nلَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ لِّمَن كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيرًا",
+     "traduction_fr": "Coran — Sourate Al-Aḥzâb (33), verset 21\nEn effet, vous avez dans le Messager d'Allah un excellent modèle à suivre, pour quiconque espère en Allah et au Jour dernier et invoque Allah fréquemment.",
+     "explication_fr": "Allah nous enseigne que le Prophète Muhammad ﷺ est le meilleur exemple à suivre. Ses paroles, ses actes et son comportement montrent comment appliquer les enseignements du Coran dans la vie de tous les jours. C'est pourquoi la Sunna est une source essentielle de l'islam.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Aḥzâb (33), verset 21 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-rjz3o-fr.mp3",
+     "traduction_fr_prononciation": "Coran — Sourate Al-Ahzâb (33), verset 21\nEn effet, vous avez dans le Messager d'Allah un excellent modèle à suivre, pour quiconque espère en Allah et au Jour dernier et invoque Allah fréquemment."
+    },
+    {
+     "id": "qu-est-ce-q-un-madhab-vrl9p-xg7wd",
+     "position": 3,
+     "arabe": "Coran — Sourate Az-Zumar (39), verset 18\n﴿ الَّذِينَ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُ ۚ أُولَٰئِكَ الَّذِينَ هَدَاهُمُ اللَّهُ وَأُولَٰئِكَ هُمْ أُولُو الْأَلْبَابِ ﴾",
+     "traduction_fr": "Coran — Sourate Az-Zumar (39), verset 18\n« Ceux qui écoutent la parole et suivent ce qu'elle contient de meilleur. Voilà ceux qu'Allah a guidés, et voilà les doués d'intelligence. »",
+     "explication_fr": "Ce verset encourage le croyant à apprendre, à réfléchir et à suivre ce qui est le plus juste. Les grands imams ont consacré leur vie à étudier le Coran et la Sunna afin de guider les musulmans. Suivre une école juridique reconnue permet de bénéficier de ce travail de science transmis de génération en génération.\nCependant, il n'est pas obligatoire de suivre une école juridique (Madhab).",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Az-Zumar (39), verset 18 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-xg7wd-fr.mp3"
+    },
+    {
+     "id": "qu-est-ce-q-un-madhab-vrl9p-zvtzn",
+     "position": 4,
+     "arabe": "Coran — Sourate An-Nisâ' (4), verset 59\n﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ... فَإِنْ تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ ﴾",
+     "traduction_fr": "Coran — Sourate An-Nisâ' (4), verset 59\n« Ô vous qui avez cru ! Obéissez à Allah, obéissez au Messager... Puis, si vous divergez en quoi que ce soit, renvoyez-le à Allah et au Messager. »",
+     "explication_fr": "Ce verset nous rappelle que le Coran et la Sunna sont les deux références de tous les musulmans. Mais comprendre correctement ces textes demande de la science et une méthode.\nLes grands imams ont étudié le Coran et la Sunna avec rigueur afin d'en déduire les règles de l'islam. Leurs méthodes de compréhension ont donné naissance aux écoles juridiques (madhâhib).\nToutes les écoles reconnues suivent le Coran et la Sunna. Leurs différences portent sur la manière de comprendre certains textes, et non sur leurs sources.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Nisâ' (4), verset 59 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-zvtzn-fr.mp3"
+    },
+    {
+     "id": "qu-est-ce-q-un-madhab-vrl9p-rf1kt",
+     "position": 5,
+     "arabe": "Coran — Sourate An-Nisâ' (4), verset 80\nمَّن يُطِعِ الرَّسُولَ فَقَدْ أَطَاعَ اللَّهَ ۖ وَمَن تَوَلَّىٰ فَمَا أَرْسَلْنَاكَ عَلَيْهِمْ حَفِيظًا",
+     "traduction_fr": "Coran — Sourate An-Nisâ' (4), verset 80\n\"Quiconque obéit au Messager obéit certainement à Allah. Quant à celui qui se détourne, Nous ne t'avons pas envoyé pour être leur gardien.\"",
+     "explication_fr": "Le Prophète ﷺ transmet le message d'Allah. Lui obéir, c'est donc obéir à Allah. Ce verset montre que les enseignements authentiques du Prophète ﷺ font partie de la religion et doivent être respectés.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Nisâ' (4), verset 80 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-rf1kt-fr.mp3"
+    },
+    {
+     "id": "qu-est-ce-q-un-madhab-vrl9p-dxueo",
+     "position": 6,
+     "arabe": "Coran — Sourate Al-Hashr (59), verset 7\nوَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا ۚ وَاتَّقُوا اللَّهَ ۖ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ",
+     "traduction_fr": "Coran — Sourate Al-Hashr (59), verset 7\n« Prenez ce que le Messager vous donne, abstenez-vous de ce qu'il vous interdit, et craignez Allah. Certes, Allah est dur en châtiment. »",
+     "explication_fr": "Allah ordonne aux croyants de suivre les ordres du Prophète ﷺ et d'éviter ce qu'il interdit. Ce verset rappelle que la Sunna complète le Coran et aide les musulmans à appliquer correctement les enseignements de l'islam.",
+     "statut": "valide",
+     "source": "base",
+     "coran": true,
+     "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Hashr (59), verset 7 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
+     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-dxueo-fr.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "id": "qu-est-ce-q-un-madhab-vrl9p-q-dcm2x",
+     "position": 1,
+     "enonce_fr": "Que signifie le mot madhhab dans la langue arabe ?",
+     "bonne_reponse": "c",
+     "explication_fr": "Linguistiquement, madhhab désigne une voie ou un chemin que l'on emprunte.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Une religion."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Un livre."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Une voie ou une méthode."
+      }
+     ]
+    },
+    {
+     "id": "qu-est-ce-q-un-madhab-vrl9p-q-vpc4i",
+     "position": 2,
+     "enonce_fr": "Les écoles juridiques ont-elles les mêmes sources principales ?",
+     "bonne_reponse": "b",
+     "explication_fr": "Les écoles juridiques se fondent toutes sur le Coran et la Sunna.",
+     "choix": [
+      {
+       "cle": "a",
+       "texte_fr": "Non, chacune possède ses propres sources."
+      },
+      {
+       "cle": "b",
+       "texte_fr": "Oui, elles se fondent toutes sur le Coran et la Sunna."
+      },
+      {
+       "cle": "c",
+       "texte_fr": "Non, chacune suit uniquement les avis de son imam."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
