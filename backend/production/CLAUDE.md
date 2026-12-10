@@ -22,6 +22,20 @@ qualité pédagogique priment toujours sur la rapidité de production.**
   `mount | grep ' on /Volumes/DEV-TRAVAIL (apfs'` puis `df -h / /Volumes/DEV-TRAVAIL`.
   **Disque absent : suspendre les opérations volumineuses, prévenir, et ne rien
   écrire sur le Mac à la place.**
+- **Le disque à vérifier pour Babou est DEV-TRAVAIL, pas DEV-HOURNEWS.** Décision
+  du propriétaire, 09/12/2026. Les consignes générales demandent de contrôler
+  `$DEV_HOURNEWS_MONTE` avant d'installer, de compiler ou de lancer des tests :
+  cela ne s'applique pas à cette mission. **Plus rien de la chaîne Babou ne vit
+  sur DEV-HOURNEWS** — Node 22 a été copié dans `OUTILS/NODE22` le 09/12/2026,
+  et VOICE-STUDIO, Piper, le modèle Whisper et l'atelier y étaient déjà.
+  Vérifié ce jour-là, PATH nettoyé de toute trace de DEV-HOURNEWS :
+  `valider.mjs` conforme et `npm run check` compile iOS, Android et web.
+  On peut donc travailler DEV-HOURNEWS débranché.
+- **Node, DEV-HOURNEWS débranché** : `~/.nvm` est un lien vers ce disque et
+  devient mort. Préfixer le PATH :
+  `. /Volumes/DEV-TRAVAIL/OUTILS/NODE22/activer.sh`, ou
+  `PATH="/Volumes/DEV-TRAVAIL/OUTILS/NODE22/bin:$PATH" node …`.
+  Notice : `OUTILS/NODE22/LISEZMOI.md`.
 - **Aucun secret sur ce disque** : il n'est pas chiffré. La clé `service_role`
   ne vient que de l'environnement.
 - Ne rien supprimer ni déplacer sans l'accord du propriétaire. Ne jamais
