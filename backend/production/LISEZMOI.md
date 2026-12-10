@@ -169,6 +169,33 @@ c'est la contrepartie de la licence.
 par `produire-audio.mjs`. Il faut une récitation authentique dont les droits
 sont vérifiés, ou une validation explicite.
 
+## Faire entrer dans l'atelier un livre déjà en base
+
+Les premiers livres de Babou ont été saisis dans l'espace d'administration, pas
+par cette chaîne. Pour leur ajouter quelque chose — des audios, une traduction,
+un chapitre — il faut d'abord en tirer un manifeste :
+
+```bash
+node backend/production/exporter.mjs <slug> [--ecraser]
+```
+
+Ce script ne lit que la base, il n'y écrit jamais. **Son contrat : le manifeste
+produit, réimporté tel quel, ne change RIEN.** Le vérifier d'une simulation
+(`importer.mjs <slug>` sans `--appliquer`) qui doit annoncer *0 ligne*.
+
+⚠️ **Un livre déjà publié n'a pas d'étape de brouillon.** `chapter_segments`
+n'a pas de colonne `published` : ce qu'on y écrit est sous les yeux des lecteurs
+à la seconde où il arrive, sans qu'aucun drapeau n'ait été demandé. L'absence de
+`--publier` ne protège que l'acte de publier, pas l'acte d'écrire dans ce qui
+l'est déjà. **Pour ces livres, l'import EST la mise en production : c'est une
+décision du propriétaire.** Les 49 audios des trois premiers livres ont été
+importés le 10/12/2026 sur cette base, avec son accord explicite.
+
+Ces livres ne respectent pas forcément les règles de la chaîne : `valider.mjs`
+les juge à l'aune d'un matn arabe traduit, et refusera un livre de commentaire
+français pour « texte arabe vide ». `importer.mjs` ne l'appelle pas ; lire le
+rapport et décider, plutôt que de s'y fier mécaniquement.
+
 ## Contrôles
 
 `valider.mjs` (hors ligne) vérifie : identifiants uniques et bien formés,
