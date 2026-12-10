@@ -304,8 +304,29 @@ const ORDRE = ['books', 'chapters', 'chapter_segments', 'questions', 'question_c
 for (const table of ORDRE) {
   const lot = [...plan[table].nouveaux, ...plan[table].modifies];
   if (!lot.length) continue;
-  for (let i = 0; i < lot.length; i += 200) await upsert(cle, table, lot.slice(i, i + 200));
-  console.log(`  ${table} : ${lot.length} ligne(s) écrite(s)`);
+  // PostgREST exige que TOUTES les lignes d'un même envoi portent exactement
+  // les mêmes clés : sinon « PGRST102 : All object keys must match », et aucune
+  // ligne ne passe. Or certaines colonnes ne sont posées que si le manifeste
+  // les renseigne — « translation_shimaore ». Mesuré le 10/12/2026 sur
+  // « Introduction au fiqh » : un seul segment sur dix-neuf avait sa traduction
+  // shimaore, et l'import des dix-neuf a échoué en bloc.
+  //
+  // On groupe donc par jeu de clés au lieu d'uniformiser. Uniformiser voudrait
+  // écrire « translation_shimaore: null » sur les dix-huit autres, c'est-à-dire
+  // EFFACER une traduction shimaore saisie par l'administration — exactement ce
+  // que l'absence de colonne est censée empêcher, comme pour les colonnes audio
+  // sans --audio.
+  const parCles = new Map();
+  for (const l of lot) {
+    const signature = Object.keys(l).sort().join('|');
+    if (!parCles.has(signature)) parCles.set(signature, []);
+    parCles.get(signature).push(l);
+  }
+  for (const groupe of parCles.values()) {
+    for (let i = 0; i < groupe.length; i += 200) await upsert(cle, table, groupe.slice(i, i + 200));
+  }
+  console.log(`  ${table} : ${lot.length} ligne(s) écrite(s)`
+    + (parCles.size > 1 ? ` (${parCles.size} jeux de colonnes)` : ''));
 }
 
 if (PURGER && orphelins.length) {
@@ -330,5 +351,16 @@ await ecrireJson(JOURNAL, { version: 2, livre: slug, date: new Date().toISOStrin
 
 console.log(vert(`\n✅ Import terminé.`));
 console.log(`   ${aEcrire} ligne(s) écrite(s) · ${televerses} fichier(s) téléversé(s)${deja ? ` · ${deja} déjà présent(s)` : ''}`);
-console.log(`   ${publie ? 'Contenu PUBLIÉ' : 'Contenu en BROUILLON — visible des seuls administrateurs'}`);
+// Dire la vérité sur ce que les lecteurs voient, et non ce que les drapeaux
+// demandaient. Sans --publier, ce message annonçait « Contenu en BROUILLON —
+// visible des seuls administrateurs » même quand le livre était DÉJÀ publié et
+// que l'import venait d'écrire sous les yeux des lecteurs. Mesuré le
+// 10/12/2026 sur les trois premiers livres, publiés de longue date : l'import
+// de leurs 49 audios les a rendus audibles sur-le-champ, et annonçait le
+// contraire. Un rapport faux est pire que pas de rapport, et celui-ci porte
+// sur la seule chose qu'on ne peut pas reprendre : ce qui est déjà vu.
+if (publie) console.log('   Contenu PUBLIÉ');
+else if (dejaPubliees) console.log(jaune(`   Écrit dans du contenu DÉJÀ PUBLIÉ (${dejaPubliees} ligne(s))`
+  + ' — visible des lecteurs immédiatement. Les lignes NOUVELLES, elles, sont en brouillon.'));
+else console.log('   Contenu en BROUILLON — visible des seuls administrateurs');
 console.log(`   Contrôle : node backend/production/verifier.mjs ${slug}\n`);
