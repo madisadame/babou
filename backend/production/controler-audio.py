@@ -69,9 +69,33 @@ def preparer_ffmpeg() -> None:
 
 DIACRITIQUES_AR = re.compile(r"[ً-ْٰٓ-ٖـ]")
 
+# LE GLYPHE ﷺ DOIT ÊTRE DÉPLIÉ, PAS EFFACÉ.
+#
+# « ﷺ » (U+FDFA) est une ligature : un seul caractère qui vaut les quatre mots
+# « صلى الله عليه وسلم ». Les deux nettoyages ci-dessous ne gardent que des
+# lettres — l'arabe que [ء-ي], le français que [a-z0-9] — et faisaient donc
+# disparaître ce caractère du texte attendu. Le texte attendu ne demandait alors
+# RIEN à cet endroit, et un audio qui n'y disait rien d'intelligible passait le
+# contrôle.
+#
+# Mesuré le 19/12/2026 sur ce livre. Côté arabe, Piper rend le glyphe brut
+# « لتفتيفي » — une suite de syllabes sans sens — sur les huit segments sondés,
+# et les huit notaient pourtant 73 à 97 %. Côté français, VoxCPM2 le rend
+# « sous Allah », « Muhammad Iw », « Allélieu à Salam » : sur les 282 segments
+# concernés, 9 % seulement laissaient entendre la formule entière, et 38 % rien
+# du tout — tous au-dessus du seuil. La salutation sur le Prophète était donc
+# absente de l'audio de 40 % du livre sans qu'aucun contrôle ne le voie.
+#
+# Déplier le glyphe des DEUX côtés rend le défaut visible sans rien relâcher :
+# le texte attendu reste celui du livre, et la note est toujours calculée contre
+# lui — une graphie d'appoint ne peut pas la gonfler.
+SALUTATION_AR = " صلى الله عليه وسلم "
+SALUTATION_FR = " salla llahu alayhi wa sallam "
+
 
 def normaliser(texte: str, langue: str) -> list[str]:
     t = texte.strip()
+    t = t.replace("\ufdfa", SALUTATION_AR if langue == "ar" else SALUTATION_FR)
     if langue == "ar":
         t = DIACRITIQUES_AR.sub("", t)
         t = t.replace("أ", "ا").replace("إ", "ا").replace("آ", "ا").replace("ى", "ي").replace("ة", "ه")
@@ -87,6 +111,69 @@ def ressemblance(attendu: list[str], entendu: list[str]) -> float:
     if not attendu:
         return 0.0
     return difflib.SequenceMatcher(None, attendu, entendu).ratio()
+
+
+# ---------------------------------------------------------------------------
+# LA NOTE NE SUFFIT PAS : IL FAUT CHERCHER LES TROUS.
+#
+# Mesuré le 19/12/2026 sur les 1 293 audios de kanz-al-barahin. La note est une
+# ressemblance d'ensemble : un segment de 316 mots auquel il en manque 61 d'un
+# seul tenant obtient encore 86 %, donc « ok ». Trois segments étaient dans ce
+# cas — ch62-s03 (61 mots perdus, 86 %), ch64-s03 (8 mots, 84 %) et, de peu,
+# ch68-s09 — et la seule note les aurait laissés passer.
+#
+# D'où ce second contrôle, indépendant du seuil : la plus longue suite de mots
+# attendus que l'on n'entend pas. VoxCPM2 ne tronque pas toujours la fin ; il
+# lui arrive d'escamoter un passage au milieu et de reprendre correctement,
+# auquel cas ni la durée ni la fin du texte ne trahissent rien.
+#
+# Deux précautions contre les fausses alertes :
+#   — un « replace » dont la sortie fait au moins 60 % de l'entrée est une
+#     mauvaise transcription, pas un trou : Whisper écorche les noms arabes
+#     translittérés (« Maʿqil b. Yasâr » → « Mahil Beyassar ») sans rien perdre ;
+#   — les mots de la formule de salutation ne comptent pas à eux seuls, Whisper
+#     l'entendant mal en français comme en arabe.
+TROU_MAX = 8  # mots consécutifs manquants au-delà desquels on alerte
+
+# UN TROU SUR UN FICHIER LONG DOIT ÊTRE CONFIRMÉ MORCEAU PAR MORCEAU.
+#
+# Whisper abandonne parfois en cours de route, et il le cache. Mesuré le
+# 19/12/2026 sur ch58-s03 : MP3 de 27,0 s, sortie d'un seul segment, texte
+# interrompu au milieu d'une phrase — et pourtant un horodatage de fin à 30,0 s,
+# soit AU-DELÀ de la durée du fichier, parce qu'il rend la frontière de sa
+# fenêtre et non l'endroit où il s'est tu. Un garde-fou fondé sur cet horodatage
+# a donc été écrit puis retiré le même jour : il laissait passer ch58-s03,
+# ch55-s03 et ch62-s03, les trois cas qu'il visait, tout en inventant 36 fausses
+# alertes sur des fichiers d'une seconde et demie lus jusqu'à 1,2 s — la
+# respiration finale de loudnorm.
+#
+# Il n'y a pas de signal fiable dans la sortie de Whisper. La seule manière de
+# trancher est de relire les morceaux séparément : trop courts pour qu'il
+# abandonne. Les trois segments ci-dessus ont ainsi été innocentés — chaque
+# morceau dit son texte, zéro trou, 97 %, 94 % et 94 % bout à bout, alors que la
+# lecture d'un seul tenant annonçait des trous de 69, 42 et 58 mots.
+#
+#   ⇒ TOUT TROU SIGNALÉ SUR UN FICHIER DE PLUS DE ~25 s DOIT ÊTRE VÉRIFIÉ AVEC
+#     « outils/verifier-morceaux.py » AVANT D'ÊTRE TENU POUR UN DÉFAUT.
+
+
+def plus_grand_trou(attendu: list[str], entendu: list[str]) -> tuple[int, str]:
+    """Plus longue suite de mots attendus absents de ce qui est entendu."""
+    if len(attendu) < 12:
+        return 0, ""          # trop court pour que la mesure ait un sens
+    pire, passage = 0, ""
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, attendu, entendu).get_opcodes():
+        if tag not in ("delete", "replace"):
+            continue
+        if tag == "replace" and (j2 - j1) >= 0.6 * (i2 - i1):
+            continue
+        manquants = [m for m in attendu[i1:i2] if m not in MOTS_SALUTATION]
+        if len(manquants) > pire:
+            pire, passage = len(manquants), " ".join(attendu[i1:i2])
+    return pire, passage
+
+
+MOTS_SALUTATION = set(SALUTATION_FR.split()) | set(SALUTATION_AR.split())
 
 
 def main() -> int:
@@ -130,21 +217,36 @@ def main() -> int:
             language="ar" if langue == "ar" else "fr", verbose=False, **LECTURE,
         )
         entendu = sortie.get("text", "")
-        score = ressemblance(normaliser(attendu, langue), normaliser(entendu, langue))
-        etat = "ok" if score >= SEUIL else "ALERTE"
+        duree_fichier = fichier.stat().st_size / 6000  # MP3 48 kb/s : 6000 o/s
+        att_n, ent_n = normaliser(attendu, langue), normaliser(entendu, langue)
+        score = ressemblance(att_n, ent_n)
+        trou, passage = plus_grand_trou(att_n, ent_n)
+        etat = "ok" if score >= SEUIL and trou < TROU_MAX else "ALERTE"
         resultats.append({"segment": sid, "langue": langue, "score": round(score, 3),
+                          "trou": trou, "duree": round(duree_fichier, 1),
+                          "a_confirmer_par_morceaux": trou >= TROU_MAX and duree_fichier > 25,
                           "etat": etat, "entendu": entendu.strip()})
         marque = "  " if etat == "ok" else "⚠ "
-        print(f"{marque}{sid} [{langue}] {score:.0%}")
+        print(f"{marque}{sid} [{langue}] {score:.0%}"
+              + (f" · trou de {trou} mots" if trou >= TROU_MAX else ""))
         if etat != "ok":
-            alertes.append(f"{sid} [{langue}] : {score:.0%} de correspondance")
+            motif = []
+            if score < SEUIL:
+                motif.append(f"{score:.0%} de correspondance")
+            if trou >= TROU_MAX:
+                motif.append(f"{trou} mots consécutifs manquants"
+                             + (" — À CONFIRMER avec verifier-morceaux.py, fichier long"
+                                if duree_fichier > 25 else ""))
+            alertes.append(f"{sid} [{langue}] : " + ", ".join(motif))
             print(f"     attendu : {attendu.strip()[:90]}")
             print(f"     entendu : {entendu.strip()[:90]}")
+            if trou >= TROU_MAX:
+                print(f"     manque  : {passage[:90]}")
 
     rapport = dossier / "rapports" / "controle-audio.json"
     rapport.parent.mkdir(parents=True, exist_ok=True)
     rapport.write_text(json.dumps(
-        {"livre": slug, "seuil": SEUIL, "modele": MODELE,
+        {"livre": slug, "seuil": SEUIL, "trou_max": TROU_MAX, "modele": MODELE,
          "resultats": resultats, "alertes": alertes,
          "verdict": "ALERTES" if alertes else "CONFORME"},
         ensure_ascii=False, indent=1), encoding="utf-8")
