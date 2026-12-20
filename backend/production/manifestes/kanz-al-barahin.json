@@ -5273,7 +5273,7 @@
      "page": 22,
      "arabe": "وَهُوَ شَهَادَةُ أَنْ لَا إِلٰهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ، وَأَنَّ الْجَنَّةَ حَقٌّ، وَأَنَّ النَّارَ حَقٌّ، وَأَنَّ الْمَوْتَ حَقٌّ، وَأَنَّ الْقَبْرَ حَقٌّ، وَأَنَّ الْمُنْكَرَ وَالنَّكِيرَ حَقٌّ، وَأَنَّ السُّؤَالَ حَقٌّ، وَأَنَّ الْجَوَابَ حَقٌّ، وَأَنَّ الْحِسَابَ حَقٌّ، وَأَنَّ الْمِيزَانَ حَقٌّ، وَأَنَّ الْبَعْثَ حَقٌّ، وَأَنَّ الْحَوْضَ حَقٌّ، وَأَنَّ الْقِصَاصَ حَقٌّ، وَأَنَّ الشَّفَاعَةَ حَقٌّ، وَأَنَّ الصِّرَاطَ حَقٌّ، وَأَنَّ الْمَحْشَرَ حَقٌّ، وَأَنَّ رُؤْيَةَ اللهِ تَعَالَى فِي الْجَنَّةِ لِلْمُؤْمِنِينَ حَقٌّ، وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا، وَأَنَّ اللهَ يَبْعَثُ مَنْ فِي الْقُبُورِ، وَأَنَّكَ رَضِيتَ بِاللهِ رَبًّا وَاحِدًا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ ﷺ رَسُولًا نَبِيًّا. *(ذكورا — نص مُقَوَّم)*",
      "traduction_fr": "C'est le témoignage qu'il n'est de dieu que Dieu et que Muhammad est le messager de Dieu ; que le Paradis est vrai, que le Feu est vrai, que la mort est vraie, que la tombe est vraie, que Munkar et Nakîr sont vrais, que l'interrogatoire est vrai, que la réponse est vraie, que le compte est vrai, que la balance est vraie, que la résurrection est vraie, que le bassin est vrai, que la réparation est vraie, que l'intercession est vraie, que le pont est vrai, que le rassemblement est vrai, que la vision de Dieu — qu'Il soit exalté — au Paradis par les croyants est vraie, que l'Heure vient sans aucun doute, et que Dieu ressuscitera ceux qui sont dans les tombes ; et que tu as agréé Dieu pour Seigneur unique, l'islam pour religion, et Muhammad ﷺ pour messager et prophète. *(pour un homme — texte régularisé)*",
-     "statut": "a_verifier",
+     "statut": "valide",
      "source": "lot-01-20261211",
      "coran": false,
      "explication_fr": "Dix-sept affirmations enchaînées, toutes bâties sur le même mot : haqq, « vrai, réel ». C'est le credo qu'on récapitule à l'oreille du mort avant l'interrogatoire — on ne lui demande pas d'y croire, on lui rappelle ce qu'il croyait. « Le bassin » est le bassin d'abondance où le Prophète donnera à boire aux siens ; « le pont » est le sirât, jeté sur le Feu ; « la réparation » est le règlement des torts entre les hommes au Jour du Jugement. Dans ce passage, un seul mot change au masculin : « que tu as agréé ».",
@@ -5286,7 +5286,9 @@
      "traduction_fr_prononciation": "C'est le témoignage qu'il n'est de dieu que Dieu et que Muhammad est le messager de Dieu ; que le Paradis est vrai, que le Feu est vrai, que la mort est vraie, que la tombe est vraie, que Munkar et Nakîr sont vrais, que l'interrogatoire est vrai, que la réponse est vraie, que le compte est vrai, que la balance est vraie, que la résurrection est vraie, que le bassin est vrai, que la réparation est vraie, que l'intercession est vraie, que le pont est vrai, que le rassemblement est vrai, que la vision de Dieu — qu'Il soit exalté — au Paradis par les croyants est vraie, que l'Heure vient sans aucun doute, et que Dieu ressuscitera ceux qui sont dans les tombes ; et que tu as agréé Dieu pour Seigneur unique, l'islam pour religion, et Muhammad sallâ Llâhu ʿalayhi wa sallam pour messager et prophète. *(pour un homme — texte régularisé)*",
      "arabe_prononciation": "وَهُوَ شَهَادَةُ أَنْ لَا إِلٰهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ، وَأَنَّ الْجَنَّةَ حَقٌّ، وَأَنَّ النَّارَ حَقٌّ، وَأَنَّ الْمَوْتَ حَقٌّ، وَأَنَّ الْقَبْرَ حَقٌّ، وَأَنَّ الْمُنْكَرَ وَالنَّكِيرَ حَقٌّ، وَأَنَّ السُّؤَالَ حَقٌّ، وَأَنَّ الْجَوَابَ حَقٌّ، وَأَنَّ الْحِسَابَ حَقٌّ، وَأَنَّ الْمِيزَانَ حَقٌّ، وَأَنَّ الْبَعْثَ حَقٌّ، وَأَنَّ الْحَوْضَ حَقٌّ، وَأَنَّ الْقِصَاصَ حَقٌّ، وَأَنَّ الشَّفَاعَةَ حَقٌّ، وَأَنَّ الصِّرَاطَ حَقٌّ، وَأَنَّ الْمَحْشَرَ حَقٌّ، وَأَنَّ رُؤْيَةَ اللهِ تَعَالَى فِي الْجَنَّةِ لِلْمُؤْمِنِينَ حَقٌّ، وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا، وَأَنَّ اللهَ يَبْعَثُ مَنْ فِي الْقُبُورِ، وَأَنَّكَ رَضِيتَ بِاللهِ رَبًّا وَاحِدًا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَسُولًا نَبِيًّا. *(ذكورا — نص مُقَوَّم)*",
      "audio_arabe_valide_le": "2026-12-20",
-     "audio_arabe_valide_par": "proprietaire"
+     "audio_arabe_valide_par": "proprietaire",
+     "texte_valide_le": "2026-12-20",
+     "texte_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch12-s05",
@@ -5339,7 +5341,7 @@
      "page": 22,
      "arabe": "الْآنَ يَأْتِيكَ الْمَلَكَانِ الْكَرِيمَانِ الْمُوَكَّلَانِ الْمُحَاسِبَانِ، فَلَا يُفْزِعَاكَ وَلَا يُرْهِبَاكَ وَلَا يُرَوِّعَاكَ وَلَا يَهُولَاكَ، فَإِنَّهُمَا خَلْقٌ مِنْ خَلْقِ اللهِ تَعَالَى. فَإِذَا سَأَلَاكَ: مَنْ رَبُّكَ؟ وَمَنْ نَبِيُّكَ؟ وَمَا إِمَامُكَ؟ وَمَا دِينُكَ؟ وَمَا قِبْلَتُكَ؟ وَمَنْ إِخْوَانُكَ؟ فَقُلْ: *(ذكورا — نص مُقَوَّم)*",
      "traduction_fr": "Maintenant viennent à toi les deux anges nobles, commis à ta charge, chargés du compte. Qu'ils ne t'effraient pas, qu'ils ne t'épouvantent pas, qu'ils ne te terrifient pas, qu'ils ne t'accablent pas : ils sont une créature parmi les créatures de Dieu, qu'Il soit exalté. Et lorsqu'ils te demanderont : Qui est ton Seigneur ? Qui est ton prophète ? Quel est ton guide ? Quelle est ta religion ? Quelle est ta direction de prière ? Qui sont tes frères ? — alors dis : *(pour un homme — texte régularisé)*",
-     "statut": "a_verifier",
+     "statut": "valide",
      "source": "lot-01-20261211",
      "coran": false,
      "explication_fr": "C'est le passage le plus humain du rite : on prévient le mort que deux anges arrivent, et on le rassure quatre fois de suite — qu'ils ne t'effraient pas, ne t'épouvantent pas, ne te terrifient pas, ne t'accablent pas — en lui donnant la seule raison qui vaille : ce sont des créatures, comme lui. Puis on lui souffle les six questions et, aussitôt, les réponses.",
@@ -5350,7 +5352,9 @@
      "debit_audio_arabe": 1.45,
      "audio_fr": "kanz-al-barahin-ch12-s08-fr.mp3",
      "audio_arabe_valide_le": "2026-12-20",
-     "audio_arabe_valide_par": "proprietaire"
+     "audio_arabe_valide_par": "proprietaire",
+     "texte_valide_le": "2026-12-20",
+     "texte_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch12-s09",
@@ -5375,7 +5379,7 @@
      "page": 23,
      "arabe": "اللهُ رَبِّي، وَمُحَمَّدٌ نَبِيِّي، وَالْقُرْآنُ إِمَامِي، وَالْكَعْبَةُ قِبْلَتِي، وَالْإِسْلَامُ دِينِي، وَالْمُؤْمِنُونَ وَالْمُسْلِمُونَ كُلُّهُمْ إِخْوَانِي. عَلَى ذٰلِكَ خُلِقْتَ، وَعَلَى ذٰلِكَ حُيِّيتَ، وَعَلَى ذٰلِكَ مُتَّ، وَعَلَى ذٰلِكَ تُبْعَثُ إِنْ شَاءَ اللهُ تَعَالَى، وَأَنْتَ مِنَ الْآمِنِينَ. ثَبَّتَكَ اللهُ تَعَالَى بِالْقَوْلِ الثَّابِتِ. اللّٰهُمَّ ثَبِّتْهُ بِالْقَوْلِ الثَّابِتِ. *(ذكورا — نص مُقَوَّم)*",
      "traduction_fr": "Dieu est mon Seigneur, Muhammad est mon prophète, le Coran est mon guide, la Kaʿba est ma direction de prière, l'islam est ma religion, et les croyants et les musulmans sont tous mes frères. C'est dans cela que tu as été créé, dans cela que tu as vécu, dans cela que tu es mort, et dans cela que tu seras ressuscité, si Dieu — qu'Il soit exalté — le veut ; et tu es de ceux qui sont en sûreté. Que Dieu, qu'Il soit exalté, t'affermisse par la parole ferme. Ô Dieu, affermis-la par la parole ferme. *(pour un homme — texte régularisé)*",
-     "statut": "a_verifier",
+     "statut": "valide",
      "source": "lot-01-20261211",
      "coran": false,
      "explication_fr": "Les six réponses, dans l'ordre des six questions. Puis la formule se retourne : on cesse de parler au mort pour parler à Dieu — « affermis-la ». « La parole ferme » est l'expression du verset qui suit immédiatement, et c'est pour cela que le livre l'enchaîne.",
@@ -5384,7 +5388,9 @@
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.889,
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch12-s10-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch12-s10-fr.mp3",
+     "texte_valide_le": "2026-12-20",
+     "texte_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch12-s11",
@@ -15271,7 +15277,7 @@
      "page": 87,
      "arabe": "اللّٰهُمَّ وَهٰذَا الطِّفْلُ *(أَوِ السَّقْطُ)* الَّذِي لَمْ يَبْلُغِ الْأَحْلَامَ وَلَمْ تَجْرِ عَلَيْهِ الْأَقْلَامُ، خَلَقْتَهَا بِرَحْمَتِكَ وَتَوَفَّيْتَهَا بِإِرَادَتِكَ، وَهِيَ مِنْ عِبَادِكَ الصَّالِحِينَ. اللّٰهُمَّ اجْعَلْهَا فَرَطًا لِأَبَوَيْهَا وَسَلَفًا وَذُخْرًا وَعِظَةً وَاعْتِبَارًا وَشَافِعًا وَمُشَفَّعًا لَهُمَا، وَثَقِّلِ اللّٰهُمَّ بِهَا مِيزَانَهُمَا، وَعَظِّمْ بِهَا أَجْرَهُمَا، وَارْفَعْ بِهَا دَرَجَاتِهِمَا، وَأَفْرِغِ الصَّبْرَ عَلَى قُلُوبِهِمَا. اللّٰهُمَّ اجْعَلْهَا مَهْبِطًا إِلَى بَابِ جَنَّتِكَ حَتَّى يَدْخُلَ أَبَوَاهَا فِيهَا وَيَنَالَا مَا يَتَمَنَّيَاهُ. اللّٰهُمَّ لَا تَحْرِمْهُمَا أَجْرَهَا، وَلَا تَفْتِنْهُمَا بَعْدَهَا، وَاغْفِرْ لَنَا وَلَهُمَا وَلِلْمُسْلِمِينَ.",
      "traduction_fr": "Ô Dieu, voici cette enfant *(ou : ce mort-né)* qui n'a pas atteint l'âge de la puberté et sur qui les plumes n'ont pas couru. Tu l'as créée par Ta miséricorde et Tu l'as rappelée par Ta volonté, et elle est de Tes serviteurs vertueux. Ô Dieu, fais d'elle celle qui précède ses parents, celle qui part devant, un trésor mis de côté, une exhortation, un objet de méditation, une intercédante dont l'intercession est agréée pour eux deux. Alourdis par elle, ô Dieu, leur balance ; grandis par elle leur récompense ; élève par elle leurs degrés ; et répands la patience sur leurs cœurs. Ô Dieu, fais de lui une descente vers la porte de Ton Paradis, jusqu'à ce que ses deux parents y entrent et obtiennent ce qu'ils désirent. Ô Dieu, ne les prive pas de sa récompense, ne les éprouve pas après elle, et pardonne-nous, pardonne-leur, et pardonne aux musulmans.",
-     "statut": "a_verifier",
+     "statut": "valide",
      "source": "lot-01-20261211",
      "coran": false,
      "explication_fr": "Tout est renversé dans cette invocation, et c'est ce qui la rend juste : on ne demande rien pour l'enfant — « les plumes n'ont pas couru sur lui », il n'a rien à son compte — on demande POUR SES PARENTS, et c'est l'enfant qui devient leur intercesseur, le poids qui alourdit leur balance du bon côté, celui qui les attend à la porte du Paradis. La demande « répands la patience sur leurs cœurs » est la seule du livre qui porte sur le chagrin lui-même. En français, le féminin oblige à accorder ce que l'arabe porte dans ses pronoms.",
@@ -15280,7 +15286,9 @@
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.849,
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch45-s08-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch45-s08-fr.mp3",
+     "texte_valide_le": "2026-12-20",
+     "texte_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch45-s09",
