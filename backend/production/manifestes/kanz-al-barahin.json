@@ -1386,9 +1386,10 @@
      "audio_arabe": "kanz-al-barahin-ch01-s03-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.667,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch01-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch01-s03-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch01-s04",
@@ -1571,9 +1572,10 @@
      "audio_arabe": "kanz-al-barahin-ch01-s16-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.696,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch01-s16-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch01-s16-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch01-s17",
@@ -2226,9 +2228,10 @@
      "audio_arabe": "kanz-al-barahin-ch03-s01-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.774,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch03-s01-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch03-s01-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch03-s02",
@@ -2259,9 +2262,10 @@
      "audio_arabe": "kanz-al-barahin-ch03-s03-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.667,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch03-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch03-s03-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch03-s04",
@@ -2275,9 +2279,10 @@
      "audio_arabe": "kanz-al-barahin-ch03-s04-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.778,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch03-s04-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch03-s04-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch03-s05",
@@ -3294,9 +3299,10 @@
      "audio_arabe": "kanz-al-barahin-ch06-s05-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.788,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch06-s05-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch06-s05-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch06-s06",
@@ -4043,9 +4049,10 @@
      "audio_arabe": "kanz-al-barahin-ch08-s03-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch08-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch08-s03-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch08-s04",
@@ -4346,9 +4353,10 @@
      "audio_arabe": "kanz-al-barahin-ch09-s03-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch09-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch09-s03-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch09-s04",
@@ -5252,11 +5260,12 @@
      "audio_arabe": "kanz-al-barahin-ch12-s03-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.627,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
      "audio_fr": "kanz-al-barahin-ch12-s03-fr.mp3",
      "traduction_fr_prononciation": "C'est le témoignage qu'il n'est de dieu que Dieu et que Muhammad est le messager de Dieu ; que le Paradis est vrai, que le Feu est vrai, que la mort est vraie, que la tombe est vraie, que Munkar et Nakîr sont vrais, que l'interrogatoire est vrai, que la réponse est vraie, que le compte est vrai, que la balance est vraie, que la résurrection est vraie, que le bassin est vrai, que la réparation est vraie, que l'intercession est vraie, que le pont est vrai, que le rassemblement est vrai, que la vision de Dieu — qu'Il soit exalté — au Paradis par les croyants est vraie, que l'Heure vient sans aucun doute, et que Dieu ressuscitera ceux qui sont dans les tombes ; et que tu as agréé Dieu pour Seigneur unique, l'islam pour religion, et Muhammad sallâ Llâhu ʿalayhi wa sallam pour messager et prophète. *(pour une femme — texte imprimé)*",
-     "arabe_prononciation": "وَهُوَ شَهَادَةُ أَنْ لَا إِلٰهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ، وَأَنَّ الْجَنَّةَ حَقٌّ، وَأَنَّ النَّارَ حَقٌّ، وَأَنَّ الْمَوْتَ حَقٌّ، وَأَنَّ الْقَبْرَ حَقٌّ، وَأَنَّ الْمُنْكَرَ وَالنَّكِيرَ حَقٌّ، وَأَنَّ السُّؤَالَ حَقٌّ، وَأَنَّ الْجَوَابَ حَقٌّ، وَأَنَّ الْحِسَابَ حَقٌّ، وَأَنَّ الْمِيزَانَ حَقٌّ، وَأَنَّ الْبَعْثَ حَقٌّ، وَأَنَّ الْحَوْضَ حَقٌّ، وَأَنَّ الْقِصَاصَ حَقٌّ، وَأَنَّ الشَّفَاعَةَ حَقٌّ، وَأَنَّ الصِّرَاطَ حَقٌّ، وَأَنَّ الْمَحْشَرَ حَقٌّ، وَأَنَّ رُؤْيَةَ اللهِ تَعَالَى فِي الْجَنَّةِ لِلْمُؤْمِنِينَ حَقٌّ، وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا، وَأَنَّ اللهَ يَبْعَثُ مَنْ فِي الْقُبُورِ، وَأَنَّكِ رَضِيتِ بِاللهِ رَبًّا وَاحِدًا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَسُولًا نَبِيًّا. *(أنثى — نص المطبوع)*"
+     "arabe_prononciation": "وَهُوَ شَهَادَةُ أَنْ لَا إِلٰهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ، وَأَنَّ الْجَنَّةَ حَقٌّ، وَأَنَّ النَّارَ حَقٌّ، وَأَنَّ الْمَوْتَ حَقٌّ، وَأَنَّ الْقَبْرَ حَقٌّ، وَأَنَّ الْمُنْكَرَ وَالنَّكِيرَ حَقٌّ، وَأَنَّ السُّؤَالَ حَقٌّ، وَأَنَّ الْجَوَابَ حَقٌّ، وَأَنَّ الْحِسَابَ حَقٌّ، وَأَنَّ الْمِيزَانَ حَقٌّ، وَأَنَّ الْبَعْثَ حَقٌّ، وَأَنَّ الْحَوْضَ حَقٌّ، وَأَنَّ الْقِصَاصَ حَقٌّ، وَأَنَّ الشَّفَاعَةَ حَقٌّ، وَأَنَّ الصِّرَاطَ حَقٌّ، وَأَنَّ الْمَحْشَرَ حَقٌّ، وَأَنَّ رُؤْيَةَ اللهِ تَعَالَى فِي الْجَنَّةِ لِلْمُؤْمِنِينَ حَقٌّ، وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا، وَأَنَّ اللهَ يَبْعَثُ مَنْ فِي الْقُبُورِ، وَأَنَّكِ رَضِيتِ بِاللهِ رَبًّا وَاحِدًا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَسُولًا نَبِيًّا. *(أنثى — نص المطبوع)*",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch12-s04",
@@ -5272,11 +5281,12 @@
      "audio_arabe": "kanz-al-barahin-ch12-s04-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.317,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
      "audio_fr": "kanz-al-barahin-ch12-s04-fr.mp3",
      "traduction_fr_prononciation": "C'est le témoignage qu'il n'est de dieu que Dieu et que Muhammad est le messager de Dieu ; que le Paradis est vrai, que le Feu est vrai, que la mort est vraie, que la tombe est vraie, que Munkar et Nakîr sont vrais, que l'interrogatoire est vrai, que la réponse est vraie, que le compte est vrai, que la balance est vraie, que la résurrection est vraie, que le bassin est vrai, que la réparation est vraie, que l'intercession est vraie, que le pont est vrai, que le rassemblement est vrai, que la vision de Dieu — qu'Il soit exalté — au Paradis par les croyants est vraie, que l'Heure vient sans aucun doute, et que Dieu ressuscitera ceux qui sont dans les tombes ; et que tu as agréé Dieu pour Seigneur unique, l'islam pour religion, et Muhammad sallâ Llâhu ʿalayhi wa sallam pour messager et prophète. *(pour un homme — texte régularisé)*",
-     "arabe_prononciation": "وَهُوَ شَهَادَةُ أَنْ لَا إِلٰهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ، وَأَنَّ الْجَنَّةَ حَقٌّ، وَأَنَّ النَّارَ حَقٌّ، وَأَنَّ الْمَوْتَ حَقٌّ، وَأَنَّ الْقَبْرَ حَقٌّ، وَأَنَّ الْمُنْكَرَ وَالنَّكِيرَ حَقٌّ، وَأَنَّ السُّؤَالَ حَقٌّ، وَأَنَّ الْجَوَابَ حَقٌّ، وَأَنَّ الْحِسَابَ حَقٌّ، وَأَنَّ الْمِيزَانَ حَقٌّ، وَأَنَّ الْبَعْثَ حَقٌّ، وَأَنَّ الْحَوْضَ حَقٌّ، وَأَنَّ الْقِصَاصَ حَقٌّ، وَأَنَّ الشَّفَاعَةَ حَقٌّ، وَأَنَّ الصِّرَاطَ حَقٌّ، وَأَنَّ الْمَحْشَرَ حَقٌّ، وَأَنَّ رُؤْيَةَ اللهِ تَعَالَى فِي الْجَنَّةِ لِلْمُؤْمِنِينَ حَقٌّ، وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا، وَأَنَّ اللهَ يَبْعَثُ مَنْ فِي الْقُبُورِ، وَأَنَّكَ رَضِيتَ بِاللهِ رَبًّا وَاحِدًا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَسُولًا نَبِيًّا. *(ذكورا — نص مُقَوَّم)*"
+     "arabe_prononciation": "وَهُوَ شَهَادَةُ أَنْ لَا إِلٰهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ، وَأَنَّ الْجَنَّةَ حَقٌّ، وَأَنَّ النَّارَ حَقٌّ، وَأَنَّ الْمَوْتَ حَقٌّ، وَأَنَّ الْقَبْرَ حَقٌّ، وَأَنَّ الْمُنْكَرَ وَالنَّكِيرَ حَقٌّ، وَأَنَّ السُّؤَالَ حَقٌّ، وَأَنَّ الْجَوَابَ حَقٌّ، وَأَنَّ الْحِسَابَ حَقٌّ، وَأَنَّ الْمِيزَانَ حَقٌّ، وَأَنَّ الْبَعْثَ حَقٌّ، وَأَنَّ الْحَوْضَ حَقٌّ، وَأَنَّ الْقِصَاصَ حَقٌّ، وَأَنَّ الشَّفَاعَةَ حَقٌّ، وَأَنَّ الصِّرَاطَ حَقٌّ، وَأَنَّ الْمَحْشَرَ حَقٌّ، وَأَنَّ رُؤْيَةَ اللهِ تَعَالَى فِي الْجَنَّةِ لِلْمُؤْمِنِينَ حَقٌّ، وَأَنَّ السَّاعَةَ آتِيَةٌ لَا رَيْبَ فِيهَا، وَأَنَّ اللهَ يَبْعَثُ مَنْ فِي الْقُبُورِ، وَأَنَّكَ رَضِيتَ بِاللهِ رَبًّا وَاحِدًا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَسُولًا نَبِيًّا. *(ذكورا — نص مُقَوَّم)*",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch12-s05",
@@ -5337,9 +5347,10 @@
      "audio_arabe": "kanz-al-barahin-ch12-s08-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.789,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch12-s08-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch12-s08-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch12-s09",
@@ -6759,9 +6770,10 @@
      "audio_arabe": "kanz-al-barahin-ch16-s02-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch16-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch16-s02-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch16-s03",
@@ -6827,9 +6839,10 @@
      "audio_arabe": "kanz-al-barahin-ch16-s07-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch16-s07-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch16-s07-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     }
    ],
    "questions": [
@@ -7517,11 +7530,12 @@
      "audio_arabe": "kanz-al-barahin-ch19-s03-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.719,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
      "audio_fr": "kanz-al-barahin-ch19-s03-fr.mp3",
      "traduction_fr_prononciation": "Et fais parvenir, ô Dieu, cette récompense à la présence de notre maître le Messager de Dieu, Muhammad fils de ʿAbd Allâh sallâ Llâhu ʿalayhi wa sallam, à sa famille, à ses compagnons et à tous les prophètes et envoyés ; aux serviteurs vertueux de Dieu ; à nos parents, nos enfants, nos frères, nos sœurs, nos oncles et tantes paternels, nos oncles et tantes maternels, nos maîtres, nos compagnons, nos épouses, ceux que nous aimons et ceux qui nous aiment ; à celui dont nos pères ont hérité et à ceux qui ont des droits sur nous ; à qui nous a recommandé de prier pour lui ; à celui que nous avons lésé ou envers qui nous avons mal agi, ou que la compassion de nos cœurs a entouré ; à tous les musulmans et musulmanes ; et à celui pour qui nous nous sommes réunis ici et pour qui nous avons lu le Coran immense — et Toi, Tu connais mieux que nous son nom, son lignage, ses ascendants, ses descendants et ses proches.",
-     "arabe_prononciation": "وَأَوْصِلِ اللّٰهُمَّ ذٰلِكَ الثَّوَابَ إِلَى حَضْرَةِ سَيِّدِنَا رَسُولِ اللهِ مُحَمَّدِ بْنِ عَبْدِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى آلِهِ وَصَحْبِهِ وَسَائِرِ الْأَنْبِيَاءِ وَالْمُرْسَلِينَ، وَعِبَادِ اللهِ الصَّالِحِينَ، وَوَالِدِينَا وَأَوْلَادِنَا وَإِخْوَانِنَا وَأَخَوَاتِنَا وَأَعْمَامِنَا وَعَمَّاتِنَا وَأَخْوَالِنَا وَخَالَاتِنَا وَمَشَايِخِنَا وَأَصْحَابِنَا وَأَزْوَاجِنَا وَمَحَابِّنَا وَأَهْلِ وُدِّنَا وَمُوَرِّثِ آبَائِنَا وَذَوِي الْحُقُوقِ عَلَيْنَا، وَمَنْ أَوْصَانَا بِالدُّعَاءِ، وَمَنْ ظَلَمْنَاهُ أَوْ أَسَأْنَا إِلَيْهِ، أَوْ أَحَاطَتْ بِهِ شَفَقَةُ قُلُوبِنَا، وَجَمِيعِ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ، وَلِمَنِ اجْتَمَعْنَا هٰهُنَا لِأَجْلِهِ وَقَرَأْنَا الْقُرْآنَ الْعَظِيمَ بِسَبَبِهِ، وَأَنْتَ أَعْلَمُ بِاسْمِهِ وَنَسَبِهِ وَأُصُولِهِ وَفُرُوعِهِ وَحَوَاشِيهِ."
+     "arabe_prononciation": "وَأَوْصِلِ اللّٰهُمَّ ذٰلِكَ الثَّوَابَ إِلَى حَضْرَةِ سَيِّدِنَا رَسُولِ اللهِ مُحَمَّدِ بْنِ عَبْدِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى آلِهِ وَصَحْبِهِ وَسَائِرِ الْأَنْبِيَاءِ وَالْمُرْسَلِينَ، وَعِبَادِ اللهِ الصَّالِحِينَ، وَوَالِدِينَا وَأَوْلَادِنَا وَإِخْوَانِنَا وَأَخَوَاتِنَا وَأَعْمَامِنَا وَعَمَّاتِنَا وَأَخْوَالِنَا وَخَالَاتِنَا وَمَشَايِخِنَا وَأَصْحَابِنَا وَأَزْوَاجِنَا وَمَحَابِّنَا وَأَهْلِ وُدِّنَا وَمُوَرِّثِ آبَائِنَا وَذَوِي الْحُقُوقِ عَلَيْنَا، وَمَنْ أَوْصَانَا بِالدُّعَاءِ، وَمَنْ ظَلَمْنَاهُ أَوْ أَسَأْنَا إِلَيْهِ، أَوْ أَحَاطَتْ بِهِ شَفَقَةُ قُلُوبِنَا، وَجَمِيعِ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ، وَلِمَنِ اجْتَمَعْنَا هٰهُنَا لِأَجْلِهِ وَقَرَأْنَا الْقُرْآنَ الْعَظِيمَ بِسَبَبِهِ، وَأَنْتَ أَعْلَمُ بِاسْمِهِ وَنَسَبِهِ وَأُصُولِهِ وَفُرُوعِهِ وَحَوَاشِيهِ.",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch19-s04",
@@ -7537,9 +7551,10 @@
      "audio_arabe": "kanz-al-barahin-ch19-s04-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.75,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch19-s04-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch19-s04-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch19-s05",
@@ -7555,9 +7570,10 @@
      "audio_arabe": "kanz-al-barahin-ch19-s05-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.75,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch19-s05-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch19-s05-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch19-s06",
@@ -11197,9 +11213,10 @@
      "audio_arabe": "kanz-al-barahin-ch30-s06-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.7,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch30-s06-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch30-s06-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     }
    ],
    "questions": [
@@ -11394,9 +11411,10 @@
      "audio_arabe": "kanz-al-barahin-ch31-s05-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.727,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch31-s05-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch31-s05-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch31-s06",
@@ -12239,9 +12257,10 @@
      "audio_arabe": "kanz-al-barahin-ch34-s02-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.784,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch34-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch34-s02-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch34-s03",
@@ -12274,9 +12293,10 @@
      "audio_arabe": "kanz-al-barahin-ch34-s04-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.691,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch34-s04-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch34-s04-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch34-s05",
@@ -12292,9 +12312,10 @@
      "audio_arabe": "kanz-al-barahin-ch34-s05-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.656,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch34-s05-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch34-s05-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch34-s06",
@@ -12330,9 +12351,10 @@
      "audio_arabe": "kanz-al-barahin-ch34-s07-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.757,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch34-s07-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch34-s07-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch34-s08",
@@ -12367,9 +12389,10 @@
      "audio_arabe": "kanz-al-barahin-ch34-s09-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.638,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch34-s09-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch34-s09-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     }
    ],
    "questions": [
@@ -13184,9 +13207,10 @@
      "audio_arabe": "kanz-al-barahin-ch37-s09-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.766,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch37-s09-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch37-s09-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch37-s10",
@@ -14862,9 +14886,10 @@
      "audio_arabe": "kanz-al-barahin-ch43-s05-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.762,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch43-s05-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch43-s05-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     }
    ],
    "questions": [
@@ -16932,9 +16957,10 @@
      "audio_arabe": "kanz-al-barahin-ch50-s01-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.789,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch50-s01-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch50-s01-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch50-s02",
@@ -16968,11 +16994,12 @@
      "audio_arabe": "kanz-al-barahin-ch50-s03-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.723,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
      "audio_fr": "kanz-al-barahin-ch50-s03-fr.mp3",
      "traduction_fr_prononciation": "Et si le nouveau-né a crié ou bougé, puis est mort, il est lavé, l'on prie sur lui, et il hérite — car le statut de ce monde lui est acquis, quant à l'islam et à l'héritage, pour lui et pour ses parents — d'après ce qu'a rapporté Ibn ʿAbbâs, que Dieu soit satisfait de lui : le Prophète sallâ Llâhu ʿalayhi wa sallam a dit : « Quand le nouveau-né a crié, il est lavé, l'on prie sur lui, il hérite et on hérite de lui. »",
-     "arabe_prononciation": "وَإِذَا اسْتَهَلَّ السَّقْطُ أَوْ تَحَرَّكَ ثُمَّ مَاتَ، غُسِّلَ وَصُلِّيَ عَلَيْهِ وَوُرِثَ، لِأَنَّهُ قَدْ ثَبَتَ لَهُ حُكْمُ الدُّنْيَا فِي الْإِسْلَامِ وَالْمِيرَاثِ، وَلِوَالِدَيْهِ، لِمَا رَوَى ابْنُ عَبَّاسٍ رضي الله عنه أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «إِذَا اسْتَهَلَّ السَّقْطُ غُسِّلَ وَصُلِّيَ عَلَيْهِ وَوَرِثَ وَوُرِّثَ.»"
+     "arabe_prononciation": "وَإِذَا اسْتَهَلَّ السَّقْطُ أَوْ تَحَرَّكَ ثُمَّ مَاتَ، غُسِّلَ وَصُلِّيَ عَلَيْهِ وَوُرِثَ، لِأَنَّهُ قَدْ ثَبَتَ لَهُ حُكْمُ الدُّنْيَا فِي الْإِسْلَامِ وَالْمِيرَاثِ، وَلِوَالِدَيْهِ، لِمَا رَوَى ابْنُ عَبَّاسٍ رضي الله عنه أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «إِذَا اسْتَهَلَّ السَّقْطُ غُسِّلَ وَصُلِّيَ عَلَيْهِ وَوَرِثَ وَوُرِّثَ.»",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch50-s04",
@@ -25079,9 +25106,10 @@
      "audio_arabe": "kanz-al-barahin-ch78-s02-ar.mp3",
      "moteur_audio_arabe": "clartts",
      "score_audio_arabe": 0.727,
-     "statut_audio_arabe": "a_reecouter",
      "debit_audio_arabe": 1.45,
-     "audio_fr": "kanz-al-barahin-ch78-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch78-s02-fr.mp3",
+     "audio_arabe_valide_le": "2026-12-20",
+     "audio_arabe_valide_par": "proprietaire"
     },
     {
      "id": "kanz-al-barahin-ch78-s03",
