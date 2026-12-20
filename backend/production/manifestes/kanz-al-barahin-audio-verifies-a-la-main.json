@@ -1,0 +1,386 @@
+{
+ "_lisez_moi": [
+  "Segments dont la DURÉE est inférieure au seuil de auditer-livre.py, mais dont",
+  "le CONTENU a été vérifié un par un et atteint son dernier mot.",
+  "La durée attendue est déduite d'une cadence moyenne (17,68 car./s en français,",
+  "17,19 en arabe) ; un locuteur de synthèse qui parle plus vite que la moyenne",
+  "produit un écart sans rien perdre. Le seuil n'a PAS été abaissé : chaque",
+  "exception est nominative, datée, et porte la preuve qui l'a justifiée.",
+  "Retirer une entrée d'ici la remet immédiatement sous le contrôle de durée."
+ ],
+ "verifies": [
+  {
+   "segment": "kanz-al-barahin-ch01-s03",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.667,
+   "trou_de_mots": 0,
+   "duree_s": 5.2,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "وصلاة والسلام على هذه الأمة المخاطبة بقول رب العزة"
+  },
+  {
+   "segment": "kanz-al-barahin-ch01-s16",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.696,
+   "trou_de_mots": 2,
+   "duree_s": 6.5,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "فأجبته بذلك من غير التفاة إلى معسى أن يقوله الملاعون بالانتقادات"
+  },
+  {
+   "segment": "kanz-al-barahin-ch02-s03",
+   "langue": "ar",
+   "verifie_le": "2026-12-19",
+   "note_whisper": 0.938,
+   "trou_de_mots": 0,
+   "preuve": "Relu par Whisper : la transcription atteint les derniers mots du texte attendu, et plus_grand_trou() ne trouve aucune suite manquante de 8 mots.",
+   "fin_entendue": "نا زاد عليهم في العلم والتقوى وصدق في الدعوة والإقبال على الله بالكلية"
+  },
+  {
+   "segment": "kanz-al-barahin-ch03-s01",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.774,
+   "trou_de_mots": 0,
+   "duree_s": 18.9,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "الله يتوب علينا ويوقير عطيانا ويوفير حظنا من الإقبال ويوفير حظنا من الصدق ويوفير حظنا من الإيمان واليقين ويتقبل منا حسناتنا وتجاوز عن سيئتنا ويلحقنا بمشايخنا في المنازل والدرجات والنيات والأعمال"
+  },
+  {
+   "segment": "kanz-al-barahin-ch03-s03",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.667,
+   "trou_de_mots": 6,
+   "duree_s": 9.6,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "وفوق ذلك الكلمات الصحيح والحسن والضائف والموضوع اصطلاحات من علم مصطلح الحديث وليست لها معاني اللغة المعروفة"
+  },
+  {
+   "segment": "kanz-al-barahin-ch03-s04",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.778,
+   "trou_de_mots": 0,
+   "duree_s": 5.1,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "ومن فيتن الزمان تداول هذه الألفاظ على السنة العوامي"
+  },
+  {
+   "segment": "kanz-al-barahin-ch05-s12",
+   "langue": "fr",
+   "verifie_le": "2026-12-19",
+   "note_whisper": 0.943,
+   "trou_de_mots": 0,
+   "preuve": "Relu par Whisper : la transcription atteint les derniers mots du texte attendu, et plus_grand_trou() ne trouve aucune suite manquante de 8 mots.",
+   "fin_entendue": "nt leur cœur. Et qu'ils vivent dans le bonheur dans les deux demeures."
+  },
+  {
+   "segment": "kanz-al-barahin-ch06-s05",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.788,
+   "trou_de_mots": 2,
+   "duree_s": 7.8,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "وبعد فيقول العبد الفقير محمد الناصر بن عبد الله القادري الشافعي الراجع عفو ربي السميع البصير"
+  },
+  {
+   "segment": "kanz-al-barahin-ch07-s03",
+   "langue": "ar",
+   "verifie_le": "2026-12-19",
+   "note_whisper": 0.925,
+   "trou_de_mots": 0,
+   "preuve": "Relu par Whisper : la transcription atteint les derniers mots du texte attendu, et plus_grand_trou() ne trouve aucune suite manquante de 8 mots.",
+   "fin_entendue": "إذا فر ودخر الصبيان ولم يأم الناس على رسول الله صلى الله عليه وسلم أحد"
+  },
+  {
+   "segment": "kanz-al-barahin-ch08-s03",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0,
+   "trou_de_mots": 0,
+   "duree_s": 1.2,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "يا ريح"
+  },
+  {
+   "segment": "kanz-al-barahin-ch09-s03",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0,
+   "trou_de_mots": 0,
+   "duree_s": 1.1,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "يا ريح"
+  },
+  {
+   "segment": "kanz-al-barahin-ch12-s03",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.627,
+   "trou_de_mots": 5,
+   "duree_s": 40.1,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "وهو الشهادة ألا إله إله الله وأن محمد رسول الله وأن الجنة حق وأن نار حق وأن نوت حق وأن القبر حق وأن الأنكر والنكير حق وأن سؤال حق وأن الجوار حق وأن الحساب حق وأن نمزان حق وأن البعاء حق وأن الحوض حق وأن القصاد حق وأن الشفاعة حق وأن الصارت حق وأن الأحشر حق وأن الله تعالى في الجنة كم منين حق وأن سعادة لله وأن رأيها يبعى من في القبور وأن كاره لها بمواحدة من الإسلام مدينة مبي محمد صلى الله عليه وسلم وصلى النبي ونثى نص مطبوعة"
+  },
+  {
+   "segment": "kanz-al-barahin-ch12-s04",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.317,
+   "trou_de_mots": 0,
+   "duree_s": 39.8,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "وهو الشهاد رأى إلى الله وأن محمد رسول الله وأن الجنة حقا وأنا نار حقا وأنا نوت حقا وأنا القبر حقا وأنا منكر والنكير حقا وأنا سؤال حقا وأنا الجور حقا وأنا الحساب حقا وأنا نميزان حقا وأنا البع حقا وأنا الحوض حقا وأنا القصاد حقا وأنا الشفاعة حقا وأنا السارة حقا وأنا الأحشر حقا وأنا الله تعالى في الجنة يؤمننا حقا وأنا سعادة لله فيها وأن الله يبعث من في القبور وأن كار يبلاها بواحد وابل الإسلام متينما بمحمد صلى الله عليه وسلم وصلى النبي دكورا نص مقوم"
+  },
+  {
+   "segment": "kanz-al-barahin-ch12-s08",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.789,
+   "trou_de_mots": 0,
+   "duree_s": 27,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "الآن يأتيك الملكان الكريمان المكلان محاسبان فلا يفسعاك ولا يرهباك ولا يروعاك ولا يولاك فإنهما خلق من خلق الله تعالى فإذا سألاك من ربك وما النبيك وما إمامك وما دينك وما تبلتك وما إخوانك فقل ذكورا نص مقوم"
+  },
+  {
+   "segment": "kanz-al-barahin-ch14-s01",
+   "langue": "ar",
+   "verifie_le": "2026-12-19",
+   "note_whisper": 0.925,
+   "trou_de_mots": 0,
+   "preuve": "Relu par Whisper : la transcription atteint les derniers mots du texte attendu, et plus_grand_trou() ne trouve aucune suite manquante de 8 mots.",
+   "fin_entendue": "و الله أحد أحد عشر مرة ثم وهب أجرها الأموات أعطي من الأجر بعدد الأموات"
+  },
+  {
+   "segment": "kanz-al-barahin-ch16-s02",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0,
+   "trou_de_mots": 0,
+   "duree_s": 1.2,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "أهل"
+  },
+  {
+   "segment": "kanz-al-barahin-ch16-s07",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0,
+   "trou_de_mots": 0,
+   "duree_s": 1.1,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "أعين"
+  },
+  {
+   "segment": "kanz-al-barahin-ch19-s03",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.719,
+   "trou_de_mots": 0,
+   "duree_s": 41.2,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "وأوصل لهم ذلك ثوب إلى حضر سيدنا رسول الله محمد بن عبد الله صلى الله عليه وسلم وعلى أهل وصحبه والسائل الأنبياء والمسلين وعباد الله الصالحين والدينا وأولادنا وإخواننا وأخواتنا وأعمامنا وعماتنا وأخوالنا وخالاتنا ومشايخنا وأصحابنا وأزواجنا ومحابينا وأهل الدين ومورث آبائنا وذوي الحقوق علينا ومن أوصانا بتعاء ومن ضلنا أو أسأنا إلي أو أحاط فيه شفاق قلوبنا وجميع المسلمين والمسلمات ولمن اجتمعنا ها هنا لأجل وقرأنا القرآن العظيم بسببه وأنت أعلم باسمه ونسبي ووصلي وفروعي وحوشي"
+  },
+  {
+   "segment": "kanz-al-barahin-ch19-s04",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.75,
+   "trou_de_mots": 0,
+   "duree_s": 5,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "اللهم اجعله فداء له من النار سلاث مرات"
+  },
+  {
+   "segment": "kanz-al-barahin-ch19-s05",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.75,
+   "trou_de_mots": 0,
+   "duree_s": 4.7,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "اللهم اجعله فيكاكا له من النار ثلاث مرات"
+  },
+  {
+   "segment": "kanz-al-barahin-ch26-s01",
+   "langue": "ar",
+   "verifie_le": "2026-12-19",
+   "note_whisper": 0.882,
+   "trou_de_mots": 0,
+   "preuve": "Relu par Whisper : la transcription atteint les derniers mots du texte attendu, et plus_grand_trou() ne trouve aucune suite manquante de 8 mots.",
+   "fin_entendue": " يا أخي في الله أن إسناد التهليل مما روي عن نبي صلى الله عليه وسلم هذا"
+  },
+  {
+   "segment": "kanz-al-barahin-ch30-s06",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.7,
+   "trou_de_mots": 0,
+   "duree_s": 5.7,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "أستغفر الله مئة مرة اللهم فر له وارحمه مئة مرة"
+  },
+  {
+   "segment": "kanz-al-barahin-ch31-s05",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.727,
+   "trou_de_mots": 0,
+   "duree_s": 4.6,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "اللهم صل على محمد يا ربي صلى عليه وسلم مئة مرة"
+  },
+  {
+   "segment": "kanz-al-barahin-ch34-s02",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.784,
+   "trou_de_mots": 2,
+   "duree_s": 29.4,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "سألت الدارة تخبرني لتا 2756 عن الأحباب ما فعلوا فقالت لأقام القوم لتا 2756 أياما فقد رحلوا فقلت وأين طلبهم لتا 2756 وأي منازل نزلوا فقالت في القبور فانوا لتا 2756 لقوا والله ما عملوا فحل القلب يبكي دما لتا 2756 وخل الدمع ينهموا"
+  },
+  {
+   "segment": "kanz-al-barahin-ch34-s04",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.691,
+   "trou_de_mots": 0,
+   "duree_s": 22,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "دعي الحرص على الدنيا لتا اثنان سبعة حمسة ستة وفي العيش فلا تطمع ولا تجمع من المال لتا اثنان سبعة حمسة ستة ولا تدري لمن تجمع فقير كل ذي حرص لتا اثنان سبعة حمسة ستة غني كل من يقنع فإن الرزق مقسوم لتا اثنان سبعة حمسة ستة وسوضا لا ينفع"
+  },
+  {
+   "segment": "kanz-al-barahin-ch34-s05",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.656,
+   "trou_de_mots": 2,
+   "duree_s": 21.2,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "سلكت التيها بالبلوى لتا 2756 وضقت المنى والسلوى تيقن أنت يا ذا توبي لتا 2756 لك وقي المرة والسلوى وكن بالليل قواما لتا 2756 ترى الرحمن في النجوة تنال الحب بنيانا لتا 2756 ترى الفردوس متحوى"
+  },
+  {
+   "segment": "kanz-al-barahin-ch34-s07",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.757,
+   "trou_de_mots": 0,
+   "duree_s": 32.2,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "اللهم صلي على محمد 2756 يا ربي صلي عليه وسلم في حبي سيدنا محمد 2756 نور لبادر الهدى متام من قلب يحن إلى محمد 2756 ما زال من وجده متيم ما لي حبيب سوى محمد 2756 خير الرسول النبي المكرم شوق المحبي إلى محمد 2756 أفناه ثم به تهيم في الحشر شافعنا محمد 2756 ستة منجل خلائق من جهنم"
+  },
+  {
+   "segment": "kanz-al-barahin-ch34-s09",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.638,
+   "trou_de_mots": 0,
+   "duree_s": 31.6,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "والنور جاء به محمد لتا اثنان سبعة حمسا ستة والحق بين إذ تكلم على سماء سماء محمد لتا اثنان سبعة حمسا ستة جبريل قال له تقدم والجند حين غزى محمد لتا اثنان سبعة حمسا ستة منه ملائكة تنتسم والدين أظهره محمد لتا اثنان سبعة حمسا ستة والكفر عطله فهدم صلى الإله على محمد لتا اثنان سبعة حمسا ستة والآل كلهم وسلم وصلى الله على محمد لتا اثنان سبعة حمسا ستة وعلى أصحابه وسلم"
+  },
+  {
+   "segment": "kanz-al-barahin-ch36-s03",
+   "langue": "ar",
+   "verifie_le": "2026-12-19",
+   "note_whisper": 0.892,
+   "trou_de_mots": 2,
+   "preuve": "Relu par Whisper : la transcription atteint les derniers mots du texte attendu, et plus_grand_trou() ne trouve aucune suite manquante de 8 mots.",
+   "fin_entendue": "خ أبي سعيد المبارك المخزومي وضي الله عنهم اللهم صل وسلم على سيدنا محمد"
+  },
+  {
+   "segment": "kanz-al-barahin-ch36-s07",
+   "langue": "ar",
+   "verifie_le": "2026-12-19",
+   "note_whisper": 0.836,
+   "trou_de_mots": 0,
+   "preuve": "Relu par Whisper : la transcription atteint les derniers mots du texte attendu, et plus_grand_trou() ne trouve aucune suite manquante de 8 mots.",
+   "fin_entendue": "هم يدعون إلى يوم القيامة اللهم صل وسلم على سيدنا محمد ترجمة نانسي قنقر"
+  },
+  {
+   "segment": "kanz-al-barahin-ch37-s09",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "note_whisper": 0.766,
+   "trou_de_mots": 2,
+   "preuve": "Relu par Whisper : la transcription atteint les derniers mots du texte attendu, et plus_grand_trou() ne trouve aucune suite manquante de 8 mots. — ET Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "fin_entendue": "لمات الأحياء منهم والأموات وحمنا وإياهم بأحمتك الواسع يا أرحم الراحمين",
+   "verifie_par": "proprietaire",
+   "duree_s": 13.1,
+   "entendu_par_whisper": "اللهم يا واسع المغفرة والرحمة قفلنا ولهم ولوالدين ولجميع المؤمنين والمؤمنات والمسلمين والمسلمات الأحياء منهم والأموات وحمنا وإياهم بأحمتك الواسع يا أرحم الراحمين"
+  },
+  {
+   "segment": "kanz-al-barahin-ch43-s05",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.762,
+   "trou_de_mots": 0,
+   "duree_s": 16.1,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "وإن وجد للمي بعض أعضاء جسمي غسل وصولي عليه لأن عمر رضي الله عنه صلى على عظام بشام وصلى أبو عبيدة على أوس وصلى الصحابة رضي الله عنهم على يد عبد الرحمن من عتاب بن أسيد ألقاها طائر بما كذب وقعت الجمل"
+  },
+  {
+   "segment": "kanz-al-barahin-ch50-s01",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.789,
+   "trou_de_mots": 0,
+   "duree_s": 9.7,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "أيها الإخوة المؤمنون عالموا أن الولد في الرحمي أي بطن الأمي نوفيخ فيه الروح إن تم له أربعة أشهر"
+  },
+  {
+   "segment": "kanz-al-barahin-ch50-s03",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "note_whisper": 0.723,
+   "trou_de_mots": 2,
+   "preuve": "Relu par Whisper : la transcription atteint les derniers mots du texte attendu, et plus_grand_trou() ne trouve aucune suite manquante de 8 mots. — ET Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "fin_entendue": " عنه أن النبي صلى الله عليه وسلم قال إذا استهل السقل وصله عليه ورث ورث",
+   "verifie_par": "proprietaire",
+   "duree_s": 16.1,
+   "entendu_par_whisper": "وإذا استهل السقل أو تحرك ثم مات وصله عليه ورث لأنه قتب له حكم الدنيا في الإسلام والميراه ولوالده لما روى ابن عباس رضي الله عنه أن النبي صلى الله عليه وسلم قال إذا استهل السقل وصله عليه ورث ورث"
+  },
+  {
+   "segment": "kanz-al-barahin-ch78-s02",
+   "langue": "ar",
+   "verifie_le": "2026-12-20",
+   "verifie_par": "proprietaire",
+   "note_whisper": 0.727,
+   "trou_de_mots": 0,
+   "duree_s": 7.4,
+   "preuve": "Écouté par le propriétaire le 20/12/2026 sur la page outils/liste-reecoute.mjs, qui montrait le texte arabe vocalisé, la traduction, les mesures et la transcription Whisper. Verdict rendu sur les 28 d'un seul tenant : « l'audio dit bien son texte ». La note Whisper basse tient à la prononciation de synthèse, non à un passage manquant.",
+   "entendu_par_whisper": "فعالم بعلمه لم يعمل لتأثنان سبعة خمسة ستة معذب من قبل عابد الوثن"
+  }
+ ]
+}

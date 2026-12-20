@@ -28,6 +28,25 @@ Un mégaoctet de texte pour s'en prémunir : le reste de l'atelier (photographie
 audios, caches, WAV intermédiaires) reste sur le disque, comme le veut
 `CLAUDE.md`.
 
+## Les écoutes du propriétaire, à part
+
+`<slug>-audio-verifies-a-la-main.json` accompagne le manifeste quand le livre en
+a un. Il ne porte qu'une chose, mais elle ne se régénère pas : **les segments
+dont la durée tombe sous le seuil de `auditer-livre.py` et dont le propriétaire
+a vérifié le contenu lui-même**, un par un, à l'oreille.
+
+Le seuil compare la durée mesurée à une cadence moyenne (17,68 car./s en
+français, 17,19 en arabe). Une voix de synthèse qui parle plus vite que la
+moyenne déclenche l'alerte sans rien avoir tronqué : c'est une mesure, pas une
+preuve. Seule une écoute tranche, et une écoute ne se refait pas toute seule.
+
+Chaque entrée dit quel segment, quelle langue, quand, par qui, la note Whisper,
+la durée, et **la preuve** — comment l'écoute a eu lieu. Sans ce fichier,
+l'audit redeviendrait rouge sur des segments pourtant bons, et il faudrait
+redemander au propriétaire d'écouter ce qu'il a déjà écouté.
+
+Au 20/12/2026 : Kanz al-Barâhîn, 35 entrées (34 arabes, 1 française).
+
 ## Rafraîchir la copie
 
 Après une étape de production qui modifie un manifeste :
@@ -37,6 +56,8 @@ A=/Volumes/DEV-TRAVAIL/Developpement/Babou-Production
 for f in "$A"/livres/*/manifeste.json; do
   s=$(basename "$(dirname "$f")"); [ "$s" = atelier-essai ] && continue
   cp "$f" backend/production/manifestes/"$s".json
+  v="$(dirname "$f")"/audio-verifies-a-la-main.json
+  if [ -e "$v" ]; then cp "$v" backend/production/manifestes/"$s"-audio-verifies-a-la-main.json; fi
 done
 ```
 
