@@ -1,6 +1,6 @@
 import { useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { Alert, Linking, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Linking, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { ThemedText } from '@/components/themed-text';
@@ -16,6 +16,7 @@ import {
 import { useAccess } from '@/hooks/use-access';
 import { useAuth } from '@/hooks/use-auth';
 import { useTranslation } from '@/hooks/use-translation';
+import { notify } from '@/lib/dialogs';
 
 const CREAM = '#F5EEDA';
 const GREEN = '#0C5A44';
@@ -54,18 +55,18 @@ export default function PaywallScreen() {
       case 'annule':
         return;
       case 'aucun':
-        Alert.alert(t('paywall.restoreNone'));
+        notify(t('paywall.restoreNone'));
         return;
       case 'non_configure':
-        Alert.alert(t('paywall.title'), t('paywall.comingSoon'));
+        notify(t('paywall.comingSoon'), t('paywall.title'));
         return;
       case 'indisponible':
-        Alert.alert(t('paywall.unavailableTitle'), `${t('paywall.unavailableBody')}\n\n${resultat.detail}`);
+        notify(`${t('paywall.unavailableBody')}\n\n${resultat.detail}`, t('paywall.unavailableTitle'));
         return;
       case 'erreur':
-        Alert.alert(
-          t('paywall.errorTitle'),
+        notify(
           resultat.code ? `${resultat.message}\n\n(${resultat.code})` : resultat.message,
+          t('paywall.errorTitle'),
         );
     }
   };

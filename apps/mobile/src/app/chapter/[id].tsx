@@ -1,7 +1,6 @@
 import { useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
 import { useCallback, useEffect } from 'react';
 import {
-  Alert,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -23,6 +22,7 @@ import { usePreferences } from '@/hooks/use-preferences';
 import { useReadingProgress } from '@/hooks/use-reading-progress';
 import { useStudyGoal } from '@/hooks/use-study-goal';
 import { useTranslation } from '@/hooks/use-translation';
+import { confirmAction } from '@/lib/dialogs';
 
 // Lecture d'un chapitre : le lecteur pédagogique affiche le texte arabe et sa
 // traduction dans la langue choisie. L'audio et la vidéo karaoké (déjà prévus
@@ -66,10 +66,14 @@ export default function ChapterReadScreen() {
 
   const handleResetProgress = () => {
     if (!chapter) return;
-    Alert.alert(t('chapter.resetTitle'), t('chapter.resetMessage'), [
-      { text: t('common.cancel'), style: 'cancel' },
-      { text: t('chapter.resetConfirm'), style: 'destructive', onPress: () => resetProgress(chapter.id) },
-    ]);
+    confirmAction({
+      title: t('chapter.resetTitle'),
+      message: t('chapter.resetMessage'),
+      confirmLabel: t('chapter.resetConfirm'),
+      cancelLabel: t('common.cancel'),
+      destructive: true,
+      onConfirm: () => resetProgress(chapter.id),
+    });
   };
 
   const progress = chapter ? getProgress(chapter.id) : 0;

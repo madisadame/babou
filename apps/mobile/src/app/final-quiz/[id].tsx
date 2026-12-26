@@ -48,11 +48,18 @@ export default function FinalQuizScreen() {
     let active = true;
     (async () => {
       const chapters = await contentRepository.getChapters(id);
+      const quizzes = chapters.filter((chapter) => getResult(chapter.id));
+      // Par lots parallèles, et non un chapitre après l'autre : un livre peut
+      // en compter plus de cent, et autant d'allers-retours à la suite font
+      // attendre une demi-minute avant la première question.
+      const LOT = 8;
       const collected: Question[] = [];
-      for (const chapter of chapters) {
-        if (!getResult(chapter.id)) continue; // seulement les chapitres déjà quizzés
-        const questions = await contentRepository.getQuestions(chapter.id);
-        collected.push(...questions);
+      for (let i = 0; i < quizzes.length; i += LOT) {
+        if (!active) return;
+        const lot = await Promise.all(
+          quizzes.slice(i, i + LOT).map((chapter) => contentRepository.getQuestions(chapter.id)),
+        );
+        for (const questions of lot) collected.push(...questions);
       }
       if (!active) return;
       setPool(collected);

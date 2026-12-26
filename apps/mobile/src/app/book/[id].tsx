@@ -1,7 +1,7 @@
 import { Image } from 'expo-image';
 import { Link, useLocalSearchParams, useRouter } from 'expo-router';
 import { useState } from 'react';
-import { Alert, FlatList, Modal, Pressable, StyleSheet, View } from 'react-native';
+import { FlatList, Modal, Pressable, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { ChapterRow } from '@/components/chapter-row';
@@ -14,6 +14,7 @@ import { useBook, useChapters } from '@/hooks/use-content';
 import { useDownloads } from '@/hooks/use-downloads';
 import { useFinalQuiz } from '@/hooks/use-final-quiz';
 import { useTranslation } from '@/hooks/use-translation';
+import { confirmAction } from '@/lib/dialogs';
 
 // Fiche d'un livre : entête (couverture, catégorie, titre, description) puis
 // la liste de ses chapitres. Chaque chapitre mène à son écran de lecture.
@@ -51,10 +52,14 @@ export default function BookDetailScreen() {
   ) : null;
 
   const confirmRemove = () => {
-    Alert.alert(t('offline.removeTitle'), t('offline.removeMessage'), [
-      { text: t('common.cancel'), style: 'cancel' },
-      { text: t('offline.removeConfirm'), style: 'destructive', onPress: () => remove(id) },
-    ]);
+    confirmAction({
+      title: t('offline.removeTitle'),
+      message: t('offline.removeMessage'),
+      confirmLabel: t('offline.removeConfirm'),
+      cancelLabel: t('common.cancel'),
+      destructive: true,
+      onConfirm: () => remove(id),
+    });
   };
 
   const header = book ? (

@@ -1,6 +1,6 @@
 import { Link, useLocalSearchParams, useRouter } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
-import { Alert, FlatList, Pressable, StyleSheet, TextInput, View } from 'react-native';
+import { FlatList, Pressable, StyleSheet, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { BookCard } from '@/components/book-card';
@@ -19,6 +19,7 @@ import { useReview } from '@/hooks/use-review';
 import { useStudyGoal } from '@/hooks/use-study-goal';
 import { useTheme } from '@/hooks/use-theme';
 import { useTranslation } from '@/hooks/use-translation';
+import { confirmAction } from '@/lib/dialogs';
 
 // Normalise pour une recherche insensible à la casse ET aux accents :
 // « priere » retrouve « Prière ». La décomposition NFD sépare chaque
@@ -227,10 +228,14 @@ export default function LibraryScreen() {
   }, [books, query, sortAscending, selectedCategory]);
 
   const handleResetAll = () => {
-    Alert.alert(t('library.resetAllTitle'), t('library.resetAllMessage'), [
-      { text: t('common.cancel'), style: 'cancel' },
-      { text: t('library.resetAllConfirm'), style: 'destructive', onPress: resetAll },
-    ]);
+    confirmAction({
+      title: t('library.resetAllTitle'),
+      message: t('library.resetAllMessage'),
+      confirmLabel: t('library.resetAllConfirm'),
+      cancelLabel: t('common.cancel'),
+      destructive: true,
+      onConfirm: resetAll,
+    });
   };
 
   // En-tête défilant : titre, cartes, filtres et tri défilent avec les livres.
