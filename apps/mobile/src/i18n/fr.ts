@@ -145,6 +145,16 @@ export const fr = {
     "Voix arabe de synthèse produite avec Piper (GPL-3.0) à partir du corpus ClArTTS, sous licence CC BY 4.0. Ce n'est pas une récitation humaine.",
   'settings.creditsClartts': 'Corpus ClArTTS',
   'settings.creditsLicence': 'Licence CC BY 4.0',
+  // Attribution exigée par les conditions d'usage du corpus Tanzil : la source
+  // doit être clairement indiquée et un lien mener à tanzil.net, pour que le
+  // lecteur puisse suivre les corrections apportées au texte.
+  'settings.creditsQuranText':
+    'Texte coranique (Uthmani, version 1.1) — Copyright © 2007-2026 Tanzil Project, sous licence Creative Commons Attribution 3.0. Reproduit sans aucune modification. Les mises à jour du texte sont publiées par le Tanzil Project.',
+  'settings.creditsTanzil': 'Tanzil Project',
+  'settings.creditsTanzilUpdates': 'Mises à jour du texte',
+  'settings.creditsLicenceCC3': 'Licence CC BY 3.0',
+  'settings.creditsRecitation':
+    "Récitations coraniques par le cheikh Saad Al-Ghamdi, selon la lecture de Hafs d'après 'Âsim.",
 
   // Régularité (série + objectif)
   'study.daysOne': 'jour',

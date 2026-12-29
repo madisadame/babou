@@ -23,6 +23,15 @@ import { useTranslation } from '@/hooks/use-translation';
 const CLARTTS_URL = 'https://www.clartts.com/';
 const CC_BY_URL = 'https://creativecommons.org/licenses/by/4.0/deed.fr';
 
+// Attribution exigée par les conditions d'usage du corpus Tanzil, d'où vient le
+// texte coranique : « This Quran text can be used in any website or
+// application, provided that its source (Tanzil Project) is clearly indicated,
+// and a link is made to tanzil.net to enable users to keep track of changes. »
+// Le texte est reproduit verbatim : le modifier est interdit par la licence.
+const TANZIL_URL = 'https://tanzil.net/';
+const TANZIL_UPDATES_URL = 'https://tanzil.net/updates/';
+const CC_BY_3_URL = 'https://creativecommons.org/licenses/by/3.0/deed.fr';
+
 export default function SettingsScreen() {
   const router = useRouter();
   const theme = useTheme();
@@ -423,6 +432,43 @@ export default function SettingsScreen() {
               </ThemedText>
             </Pressable>
           </View>
+
+          <ThemedText type="small" themeColor="textSecondary" style={styles.creditsText}>
+            {t('settings.creditsQuranText')}
+          </ThemedText>
+          <View style={styles.creditsRow}>
+            <Pressable
+              onPress={() => Linking.openURL(TANZIL_URL).catch(() => {})}
+              hitSlop={Spacing.two}>
+              <ThemedText type="small" themeColor="textSecondary" style={styles.creditsLink}>
+                {t('settings.creditsTanzil')}
+              </ThemedText>
+            </Pressable>
+            <ThemedText type="small" themeColor="textSecondary">
+              ·
+            </ThemedText>
+            <Pressable
+              onPress={() => Linking.openURL(TANZIL_UPDATES_URL).catch(() => {})}
+              hitSlop={Spacing.two}>
+              <ThemedText type="small" themeColor="textSecondary" style={styles.creditsLink}>
+                {t('settings.creditsTanzilUpdates')}
+              </ThemedText>
+            </Pressable>
+            <ThemedText type="small" themeColor="textSecondary">
+              ·
+            </ThemedText>
+            <Pressable
+              onPress={() => Linking.openURL(CC_BY_3_URL).catch(() => {})}
+              hitSlop={Spacing.two}>
+              <ThemedText type="small" themeColor="textSecondary" style={styles.creditsLink}>
+                {t('settings.creditsLicenceCC3')}
+              </ThemedText>
+            </Pressable>
+          </View>
+
+          <ThemedText type="small" themeColor="textSecondary" style={styles.creditsText}>
+            {t('settings.creditsRecitation')}
+          </ThemedText>
         </ScrollView>
       </SafeAreaView>
     </ThemedView>
@@ -480,10 +526,15 @@ const styles = StyleSheet.create({
   creditsRow: {
     flexDirection: 'row',
     alignItems: 'center',
+    // Sans ce retour à la ligne, la rangée de liens de l'attribution Tanzil
+    // sort de l'écran sur un téléphone étroit : « Licence CC BY 3.0 » se
+    // retrouve coupé, alors que la licence exige que le lien soit atteignable.
+    flexWrap: 'wrap',
     gap: Spacing.two,
     marginTop: Spacing.one,
   },
   creditsLink: { textDecorationLine: 'underline' },
+  creditsText: { marginTop: Spacing.three },
   deleteAccount: { alignSelf: 'center', marginTop: Spacing.two },
   deleteAccountText: { color: '#e5484d' },
   profileRow: {
