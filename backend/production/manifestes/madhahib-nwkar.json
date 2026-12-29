@@ -26,63 +26,93 @@
     {
      "id": "le-coran-et-la-sunna-2b177-1pui6",
      "position": 1,
-     "arabe": "Coran — Sourate An-Nisâ' (4), verset 59\nيَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ ۖ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ...",
-     "traduction_fr": "Coran — Sourate An-Nisâ' (4), verset 59\n« Ô vous qui avez cru ! Obéissez à Allah, obéissez au Messager et à ceux d'entre vous qui détiennent l'autorité. Puis, si vous divergez en quoi que ce soit, renvoyez-le à Allah et au Messager... »",
-     "explication_fr": "Ce verset nous enseigne que le Coran et la Sunna sont les deux références de tous les musulmans. En cas de désaccord, nous devons toujours revenir aux enseignements d'Allah et de Son Messager ﷺ.",
+     "arabe": "يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ ۖ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ...",
+     "traduction_fr": "« Ô vous qui avez cru ! Obéissez à Allah, obéissez au Messager et à ceux d'entre vous qui détiennent l'autorité. Puis, si vous divergez en quoi que ce soit, renvoyez-le à Allah et au Messager... »",
+     "explication_fr": "Ce verset nous enseigne que le Coran et la Sunna sont les deux références de tous les musulmans. En cas de désaccord, nous devons toujours revenir aux enseignements d'Allah et de Son Messager ﷺ.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Nisâ' (4), verset 59 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "le-coran-et-la-sunna-2b177-1pui6-fr.mp3"
+     "audio_fr": "le-coran-et-la-sunna-2b177-1pui6-fr.mp3",
+     "coran_refs": [
+      [
+       4,
+       59
+      ]
+     ]
     },
     {
      "id": "le-coran-et-la-sunna-2b177-1jhd2",
      "position": 2,
-     "arabe": "Coran — Sourate Al-Aḥzâb (33), verset 21\nلَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ...",
-     "traduction_fr": "Coran — Sourate Al-Aḥzâb (33), verset 21\n« En effet, vous avez dans le Messager d'Allah un excellent modèle à suivre... »",
-     "explication_fr": "Le Prophète ﷺ est le meilleur exemple pour les musulmans. Sa manière d'adorer Allah, de parler et de se comporter nous montre comment appliquer le Coran dans notre vie.",
+     "arabe": "لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ...",
+     "traduction_fr": "« En effet, vous avez dans le Messager d'Allah un excellent modèle à suivre... »",
+     "explication_fr": "Le Prophète ﷺ est le meilleur exemple pour les musulmans. Sa manière d'adorer Allah, de parler et de se comporter nous montre comment appliquer le Coran dans notre vie.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Aḥzâb (33), verset 21 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
      "audio_fr": "le-coran-et-la-sunna-2b177-1jhd2-fr.mp3",
-     "traduction_fr_prononciation": "Coran — Sourate Al-Ahzâb (33), verset 21\n« En effet, vous avez dans le Messager d'Allah un excellent modèle à suivre... »"
+     "traduction_fr_prononciation": "Coran — Sourate Al-Ahzâb (33), verset 21\n« En effet, vous avez dans le Messager d'Allah un excellent modèle à suivre... »",
+     "coran_refs": [
+      [
+       33,
+       21
+      ]
+     ]
     },
     {
      "id": "le-coran-et-la-sunna-2b177-lgy0o",
      "position": 3,
-     "arabe": "Coran — Sourate Âl 'Imrân (3), verset 31\nقُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ...",
-     "traduction_fr": "Coran — Sourate Âl 'Imrân (3), verset 31\n« Dis : \"Si vous aimez vraiment Allah, alors suivez-moi ; Allah vous aimera...\" »",
-     "explication_fr": "Le véritable amour d'Allah se manifeste en suivant le Prophète ﷺ. Plus le croyant suit sa Sunna, plus il se rapproche d'Allah.",
+     "arabe": "قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ...",
+     "traduction_fr": "« Dis : \"Si vous aimez vraiment Allah, alors suivez-moi ; Allah vous aimera...\" »",
+     "explication_fr": "Le véritable amour d'Allah se manifeste en suivant le Prophète ﷺ. Plus le croyant suit sa Sunna, plus il se rapproche d'Allah.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Âl 'Imrân (3), verset 31 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "le-coran-et-la-sunna-2b177-lgy0o-fr.mp3"
+     "audio_fr": "le-coran-et-la-sunna-2b177-lgy0o-fr.mp3",
+     "coran_refs": [
+      [
+       3,
+       31
+      ]
+     ]
     },
     {
      "id": "le-coran-et-la-sunna-2b177-fz17a",
      "position": 4,
-     "arabe": "Coran — Sourate An-Nisâ' (4), verset 80\nمَّن يُطِعِ الرَّسُولَ فَقَدْ أَطَاعَ اللَّهَ",
-     "traduction_fr": "Coran — Sourate An-Nisâ' (4), verset 80\n« Quiconque obéit au Messager obéit certainement à Allah. »",
-     "explication_fr": "Obéir au Prophète ﷺ, c'est obéir à Allah, car il transmet fidèlement la révélation. C'est pourquoi la Sunna fait partie des fondements de l'islam.",
+     "arabe": "مَّن يُطِعِ الرَّسُولَ فَقَدْ أَطَاعَ اللَّهَ",
+     "traduction_fr": "« Quiconque obéit au Messager obéit certainement à Allah. »",
+     "explication_fr": "Obéir au Prophète ﷺ, c'est obéir à Allah, car il transmet fidèlement la révélation. C'est pourquoi la Sunna fait partie des fondements de l'islam.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Nisâ' (4), verset 80 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "le-coran-et-la-sunna-2b177-fz17a-fr.mp3"
+     "audio_fr": "le-coran-et-la-sunna-2b177-fz17a-fr.mp3",
+     "coran_refs": [
+      [
+       4,
+       80
+      ]
+     ]
     },
     {
      "id": "le-coran-et-la-sunna-2b177-9vyic",
      "position": 5,
-     "arabe": "Coran — Sourate Al-Hashr (59), verset 7\nوَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا",
-     "traduction_fr": "Coran — Sourate Al-Hashr (59), verset 7\n« Prenez ce que le Messager vous donne et abstenez-vous de ce qu'il vous interdit. »",
+     "arabe": "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا",
+     "traduction_fr": "« Prenez ce que le Messager vous donne et abstenez-vous de ce qu'il vous interdit. »",
      "explication_fr": "Allah demande aux croyants de suivre les enseignements du Prophète ﷺ et de s'éloigner de ce qu'il interdit. Le Coran et la Sunna sont inséparables pour comprendre et pratiquer l'islam.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Hashr (59), verset 7 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "le-coran-et-la-sunna-2b177-9vyic-fr.mp3"
+     "audio_fr": "le-coran-et-la-sunna-2b177-9vyic-fr.mp3",
+     "coran_refs": [
+      [
+       59,
+       7
+      ]
+     ]
     }
    ],
    "questions": [
@@ -203,51 +233,75 @@
     {
      "id": "les-madhahib-ecoles-juridiques-dfen7-ive6e",
      "position": 1,
-     "arabe": "Coran — Sourate An-Nisâ' (4), verset 59\nيَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ ۖ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ...",
-     "traduction_fr": "Coran — Sourate An-Nisâ' (4), verset 59\n« Ô vous qui avez cru ! Obéissez à Allah, obéissez au Messager et à ceux d'entre vous qui détiennent l'autorité. Puis, si vous divergez en quoi que ce soit, renvoyez-le à Allah et au Messager... »",
-     "explication_fr": "Le Coran et la Sunna sont les références de tous les musulmans. Pour comprendre correctement ces textes, les grands savants ont développé des méthodes d'étude. C'est ainsi que sont nées les écoles juridiques (madhâhib).",
+     "arabe": "يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ ۖ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ...",
+     "traduction_fr": "« Ô vous qui avez cru ! Obéissez à Allah, obéissez au Messager et à ceux d'entre vous qui détiennent l'autorité. Puis, si vous divergez en quoi que ce soit, renvoyez-le à Allah et au Messager... »",
+     "explication_fr": "Le Coran et la Sunna sont les références de tous les musulmans. Pour comprendre correctement ces textes, les grands savants ont développé des méthodes d'étude. C'est ainsi que sont nées les écoles juridiques (madhâhib).\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Nisâ' (4), verset 59 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "les-madhahib-ecoles-juridiques-dfen7-ive6e-fr.mp3"
+     "audio_fr": "les-madhahib-ecoles-juridiques-dfen7-ive6e-fr.mp3",
+     "coran_refs": [
+      [
+       4,
+       59
+      ]
+     ]
     },
     {
      "id": "les-madhahib-ecoles-juridiques-dfen7-kvur5",
      "position": 2,
-     "arabe": "Coran — Sourate Az-Zumar (39), verset 18\nالَّذِينَ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُ ۚ أُولَٰئِكَ الَّذِينَ هَدَاهُمُ اللَّهُ ۖ وَأُولَٰئِكَ هُمْ أُولُو الْأَلْبَابِ",
-     "traduction_fr": "Coran — Sourate Az-Zumar (39), verset 18\n« Ceux qui écoutent la parole et suivent ce qu'elle contient de meilleur. Voilà ceux qu'Allah a guidés, et voilà les doués d'intelligence. »",
+     "arabe": "الَّذِينَ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُ ۚ أُولَٰئِكَ الَّذِينَ هَدَاهُمُ اللَّهُ ۖ وَأُولَٰئِكَ هُمْ أُولُو الْأَلْبَابِ",
+     "traduction_fr": "« Ceux qui écoutent la parole et suivent ce qu'elle contient de meilleur. Voilà ceux qu'Allah a guidés, et voilà les doués d'intelligence. »",
      "explication_fr": "Les grands imams ont consacré leur vie à étudier les preuves du Coran et de la Sunna. Les suivre permet de bénéficier de leur science et de leur méthode de compréhension.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Az-Zumar (39), verset 18 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "les-madhahib-ecoles-juridiques-dfen7-kvur5-fr.mp3"
+     "audio_fr": "les-madhahib-ecoles-juridiques-dfen7-kvur5-fr.mp3",
+     "coran_refs": [
+      [
+       39,
+       18
+      ]
+     ]
     },
     {
      "id": "les-madhahib-ecoles-juridiques-dfen7-sqfok",
      "position": 3,
-     "arabe": "Coran — Sourate An-Naḥl (16), verset 43\nفَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
-     "traduction_fr": "Coran — Sourate An-Naḥl (16), verset 43\n« Interrogez donc les gens du rappel si vous ne savez pas. »",
-     "explication_fr": "Lorsqu'un musulman ne connaît pas une règle religieuse, Allah lui demande de s'adresser aux personnes compétentes. Les grands imams faisaient partie des plus grands savants de leur époque.",
+     "arabe": "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+     "traduction_fr": "« Interrogez donc les gens du rappel si vous ne savez pas. »",
+     "explication_fr": "Lorsqu'un musulman ne connaît pas une règle religieuse, Allah lui demande de s'adresser aux personnes compétentes. Les grands imams faisaient partie des plus grands savants de leur époque.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Naḥl (16), verset 43 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
      "audio_fr": "les-madhahib-ecoles-juridiques-dfen7-sqfok-fr.mp3",
-     "traduction_fr_prononciation": "Coran — Sourate An-Nahl (16), verset 43\n« Interrogez donc les gens du rappel si vous ne savez pas. »"
+     "traduction_fr_prononciation": "Coran — Sourate An-Nahl (16), verset 43\n« Interrogez donc les gens du rappel si vous ne savez pas. »",
+     "coran_refs": [
+      [
+       16,
+       43
+      ]
+     ]
     },
     {
      "id": "les-madhahib-ecoles-juridiques-dfen7-fmhep",
      "position": 4,
-     "arabe": "Coran — Sourate At-Tawbah (9), verset 122\nفَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ...",
-     "traduction_fr": "Coran — Sourate At-Tawbah (9), verset 122\n« Pourquoi, de chaque groupe, quelques-uns ne partiraient-ils pas pour acquérir une connaissance approfondie de la religion afin d'instruire leur peuple lorsqu'ils reviendront vers eux ? »",
-     "explication_fr": "Tous les musulmans n'ont pas le même niveau de connaissance. Allah montre qu'une partie des croyants doit approfondir la religion afin d'enseigner les autres. Les écoles juridiques sont le fruit de ce travail de transmission.",
+     "arabe": "فَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ...",
+     "traduction_fr": "« Pourquoi, de chaque groupe, quelques-uns ne partiraient-ils pas pour acquérir une connaissance approfondie de la religion afin d'instruire leur peuple lorsqu'ils reviendront vers eux ? »",
+     "explication_fr": "Tous les musulmans n'ont pas le même niveau de connaissance. Allah montre qu'une partie des croyants doit approfondir la religion afin d'enseigner les autres. Les écoles juridiques sont le fruit de ce travail de transmission.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate At-Tawbah (9), verset 122 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "les-madhahib-ecoles-juridiques-dfen7-fmhep-fr.mp3"
+     "audio_fr": "les-madhahib-ecoles-juridiques-dfen7-fmhep-fr.mp3",
+     "coran_refs": [
+      [
+       9,
+       122
+      ]
+     ]
     }
    ],
    "questions": [
@@ -368,51 +422,87 @@
     {
      "id": "le-fiqh-mgi9s-7pi3g",
      "position": 1,
-     "arabe": "Coran — Sourate At-Tawbah (9), verset 122\nفَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ...",
-     "traduction_fr": "Coran — Sourate At-Tawbah (9), verset 122\n« Pourquoi, de chaque groupe, quelques-uns ne partiraient-ils pas pour acquérir une connaissance approfondie de la religion afin d'instruire leur peuple lorsqu'ils reviendront vers eux ? »",
-     "explication_fr": "Le mot fiqh signifie la compréhension de la religion. Il permet au musulman de savoir comment adorer Allah et vivre selon les enseignements de l'islam.",
+     "arabe": "فَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ...",
+     "traduction_fr": "« Pourquoi, de chaque groupe, quelques-uns ne partiraient-ils pas pour acquérir une connaissance approfondie de la religion afin d'instruire leur peuple lorsqu'ils reviendront vers eux ? »",
+     "explication_fr": "Le mot fiqh signifie la compréhension de la religion. Il permet au musulman de savoir comment adorer Allah et vivre selon les enseignements de l'islam.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate At-Tawbah (9), verset 122 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "le-fiqh-mgi9s-7pi3g-fr.mp3"
+     "audio_fr": "le-fiqh-mgi9s-7pi3g-fr.mp3",
+     "coran_refs": [
+      [
+       9,
+       122
+      ]
+     ]
     },
     {
      "id": "le-fiqh-mgi9s-x4m6e",
      "position": 2,
-     "arabe": "Coran — Sourate Ṭâ-Hâ (20), versets 25 à 28\nرَبِّ اشْرَحْ لِي صَدْرِي • وَيَسِّرْ لِي أَمْرِي • وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي • يَفْقَهُوا قَوْلِي",
-     "traduction_fr": "Coran — Sourate Ṭâ-Hâ (20), versets 25 à 28\n« Seigneur ! Ouvre ma poitrine, facilite ma mission, dénoue un nœud de ma langue afin qu'ils comprennent mes paroles. »",
+     "arabe": "رَبِّ اشْرَحْ لِي صَدْرِي • وَيَسِّرْ لِي أَمْرِي • وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي • يَفْقَهُوا قَوْلِي",
+     "traduction_fr": "« Seigneur ! Ouvre ma poitrine, facilite ma mission, dénoue un nœud de ma langue afin qu'ils comprennent mes paroles. »",
      "explication_fr": "Le verbe employé dans ce verset signifie « comprendre ». Le fiqh consiste justement à comprendre correctement la religion pour mieux la mettre en pratique.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Ṭâ-Hâ (20), versets 25 à 28 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
      "audio_fr": "le-fiqh-mgi9s-x4m6e-fr.mp3",
-     "traduction_fr_prononciation": "Coran — Sourate Tâ-Hâ (20), versets 25 à 28\n« Seigneur ! Ouvre ma poitrine, facilite ma mission, dénoue un nœud de ma langue afin qu'ils comprennent mes paroles. »"
+     "traduction_fr_prononciation": "Coran — Sourate Tâ-Hâ (20), versets 25 à 28\n« Seigneur ! Ouvre ma poitrine, facilite ma mission, dénoue un nœud de ma langue afin qu'ils comprennent mes paroles. »",
+     "coran_refs": [
+      [
+       20,
+       25
+      ],
+      [
+       20,
+       26
+      ],
+      [
+       20,
+       27
+      ],
+      [
+       20,
+       28
+      ]
+     ]
     },
     {
      "id": "le-fiqh-mgi9s-nxcuo",
      "position": 3,
-     "arabe": "Coran — Sourate Az-Zumar (39), verset 9\nقُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ",
-     "traduction_fr": "Coran — Sourate Az-Zumar (39), verset 9\n« Dis : Ceux qui savent sont-ils égaux à ceux qui ne savent pas ? »",
-     "explication_fr": "Allah montre la valeur de la science. Étudier le fiqh permet au musulman d'adorer Allah avec une meilleure connaissance de Sa religion.",
+     "arabe": "قُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ",
+     "traduction_fr": "« Dis : Ceux qui savent sont-ils égaux à ceux qui ne savent pas ? »",
+     "explication_fr": "Allah montre la valeur de la science. Étudier le fiqh permet au musulman d'adorer Allah avec une meilleure connaissance de Sa religion.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Az-Zumar (39), verset 9 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "le-fiqh-mgi9s-nxcuo-fr.mp3"
+     "audio_fr": "le-fiqh-mgi9s-nxcuo-fr.mp3",
+     "coran_refs": [
+      [
+       39,
+       9
+      ]
+     ]
     },
     {
      "id": "le-fiqh-mgi9s-349qx",
      "position": 4,
-     "arabe": "Coran — Sourate Al-Mujâdilah (58), verset 11\nيَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ",
-     "traduction_fr": "Coran — Sourate Al-Mujâdilah (58), verset 11\n« Allah élèvera en degrés ceux d'entre vous qui ont cru et ceux qui ont reçu le savoir. »",
-     "explication_fr": "L'étude du fiqh fait partie de la recherche de la science religieuse. Allah promet une grande récompense à ceux qui apprennent et mettent en pratique leur savoir.",
+     "arabe": "يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ",
+     "traduction_fr": "« Allah élèvera en degrés ceux d'entre vous qui ont cru et ceux qui ont reçu le savoir. »",
+     "explication_fr": "L'étude du fiqh fait partie de la recherche de la science religieuse. Allah promet une grande récompense à ceux qui apprennent et mettent en pratique leur savoir.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Mujâdilah (58), verset 11 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "le-fiqh-mgi9s-349qx-fr.mp3"
+     "audio_fr": "le-fiqh-mgi9s-349qx-fr.mp3",
+     "coran_refs": [
+      [
+       58,
+       11
+      ]
+     ]
     }
    ],
    "questions": [
@@ -547,63 +637,93 @@
     {
      "id": "qu-est-ce-q-un-madhab-vrl9p-rjz3o",
      "position": 2,
-     "arabe": "Coran — Sourate Al-Aḥzâb (33), verset 21\nلَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ لِّمَن كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيرًا",
-     "traduction_fr": "Coran — Sourate Al-Aḥzâb (33), verset 21\nEn effet, vous avez dans le Messager d'Allah un excellent modèle à suivre, pour quiconque espère en Allah et au Jour dernier et invoque Allah fréquemment.",
+     "arabe": "لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ لِّمَن كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيرًا",
+     "traduction_fr": "En effet, vous avez dans le Messager d'Allah un excellent modèle à suivre, pour quiconque espère en Allah et au Jour dernier et invoque Allah fréquemment.",
      "explication_fr": "Allah nous enseigne que le Prophète Muhammad ﷺ est le meilleur exemple à suivre. Ses paroles, ses actes et son comportement montrent comment appliquer les enseignements du Coran dans la vie de tous les jours. C'est pourquoi la Sunna est une source essentielle de l'islam.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Aḥzâb (33), verset 21 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
      "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-rjz3o-fr.mp3",
-     "traduction_fr_prononciation": "Coran — Sourate Al-Ahzâb (33), verset 21\nEn effet, vous avez dans le Messager d'Allah un excellent modèle à suivre, pour quiconque espère en Allah et au Jour dernier et invoque Allah fréquemment."
+     "traduction_fr_prononciation": "Coran — Sourate Al-Ahzâb (33), verset 21\nEn effet, vous avez dans le Messager d'Allah un excellent modèle à suivre, pour quiconque espère en Allah et au Jour dernier et invoque Allah fréquemment.",
+     "coran_refs": [
+      [
+       33,
+       21
+      ]
+     ]
     },
     {
      "id": "qu-est-ce-q-un-madhab-vrl9p-xg7wd",
      "position": 3,
-     "arabe": "Coran — Sourate Az-Zumar (39), verset 18\n﴿ الَّذِينَ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُ ۚ أُولَٰئِكَ الَّذِينَ هَدَاهُمُ اللَّهُ وَأُولَٰئِكَ هُمْ أُولُو الْأَلْبَابِ ﴾",
-     "traduction_fr": "Coran — Sourate Az-Zumar (39), verset 18\n« Ceux qui écoutent la parole et suivent ce qu'elle contient de meilleur. Voilà ceux qu'Allah a guidés, et voilà les doués d'intelligence. »",
+     "arabe": "﴿ الَّذِينَ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُ ۚ أُولَٰئِكَ الَّذِينَ هَدَاهُمُ اللَّهُ وَأُولَٰئِكَ هُمْ أُولُو الْأَلْبَابِ ﴾",
+     "traduction_fr": "« Ceux qui écoutent la parole et suivent ce qu'elle contient de meilleur. Voilà ceux qu'Allah a guidés, et voilà les doués d'intelligence. »",
      "explication_fr": "Ce verset encourage le croyant à apprendre, à réfléchir et à suivre ce qui est le plus juste. Les grands imams ont consacré leur vie à étudier le Coran et la Sunna afin de guider les musulmans. Suivre une école juridique reconnue permet de bénéficier de ce travail de science transmis de génération en génération.\nCependant, il n'est pas obligatoire de suivre une école juridique (Madhab).",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Az-Zumar (39), verset 18 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-xg7wd-fr.mp3"
+     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-xg7wd-fr.mp3",
+     "coran_refs": [
+      [
+       39,
+       18
+      ]
+     ]
     },
     {
      "id": "qu-est-ce-q-un-madhab-vrl9p-zvtzn",
      "position": 4,
-     "arabe": "Coran — Sourate An-Nisâ' (4), verset 59\n﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ... فَإِنْ تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ ﴾",
-     "traduction_fr": "Coran — Sourate An-Nisâ' (4), verset 59\n« Ô vous qui avez cru ! Obéissez à Allah, obéissez au Messager... Puis, si vous divergez en quoi que ce soit, renvoyez-le à Allah et au Messager. »",
+     "arabe": "﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ... فَإِنْ تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ ﴾",
+     "traduction_fr": "« Ô vous qui avez cru ! Obéissez à Allah, obéissez au Messager... Puis, si vous divergez en quoi que ce soit, renvoyez-le à Allah et au Messager. »",
      "explication_fr": "Ce verset nous rappelle que le Coran et la Sunna sont les deux références de tous les musulmans. Mais comprendre correctement ces textes demande de la science et une méthode.\nLes grands imams ont étudié le Coran et la Sunna avec rigueur afin d'en déduire les règles de l'islam. Leurs méthodes de compréhension ont donné naissance aux écoles juridiques (madhâhib).\nToutes les écoles reconnues suivent le Coran et la Sunna. Leurs différences portent sur la manière de comprendre certains textes, et non sur leurs sources.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Nisâ' (4), verset 59 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-zvtzn-fr.mp3"
+     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-zvtzn-fr.mp3",
+     "coran_refs": [
+      [
+       4,
+       59
+      ]
+     ]
     },
     {
      "id": "qu-est-ce-q-un-madhab-vrl9p-rf1kt",
      "position": 5,
-     "arabe": "Coran — Sourate An-Nisâ' (4), verset 80\nمَّن يُطِعِ الرَّسُولَ فَقَدْ أَطَاعَ اللَّهَ ۖ وَمَن تَوَلَّىٰ فَمَا أَرْسَلْنَاكَ عَلَيْهِمْ حَفِيظًا",
-     "traduction_fr": "Coran — Sourate An-Nisâ' (4), verset 80\n\"Quiconque obéit au Messager obéit certainement à Allah. Quant à celui qui se détourne, Nous ne t'avons pas envoyé pour être leur gardien.\"",
+     "arabe": "مَّن يُطِعِ الرَّسُولَ فَقَدْ أَطَاعَ اللَّهَ ۖ وَمَن تَوَلَّىٰ فَمَا أَرْسَلْنَاكَ عَلَيْهِمْ حَفِيظًا",
+     "traduction_fr": "\"Quiconque obéit au Messager obéit certainement à Allah. Quant à celui qui se détourne, Nous ne t'avons pas envoyé pour être leur gardien.\"",
      "explication_fr": "Le Prophète ﷺ transmet le message d'Allah. Lui obéir, c'est donc obéir à Allah. Ce verset montre que les enseignements authentiques du Prophète ﷺ font partie de la religion et doivent être respectés.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Nisâ' (4), verset 80 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-rf1kt-fr.mp3"
+     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-rf1kt-fr.mp3",
+     "coran_refs": [
+      [
+       4,
+       80
+      ]
+     ]
     },
     {
      "id": "qu-est-ce-q-un-madhab-vrl9p-dxueo",
      "position": 6,
-     "arabe": "Coran — Sourate Al-Hashr (59), verset 7\nوَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا ۚ وَاتَّقُوا اللَّهَ ۖ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ",
-     "traduction_fr": "Coran — Sourate Al-Hashr (59), verset 7\n« Prenez ce que le Messager vous donne, abstenez-vous de ce qu'il vous interdit, et craignez Allah. Certes, Allah est dur en châtiment. »",
+     "arabe": "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا ۚ وَاتَّقُوا اللَّهَ ۖ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ",
+     "traduction_fr": "« Prenez ce que le Messager vous donne, abstenez-vous de ce qu'il vous interdit, et craignez Allah. Certes, Allah est dur en châtiment. »",
      "explication_fr": "Allah ordonne aux croyants de suivre les ordres du Prophète ﷺ et d'éviter ce qu'il interdit. Ce verset rappelle que la Sunna complète le Coran et aide les musulmans à appliquer correctement les enseignements de l'islam.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Hashr (59), verset 7 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-dxueo-fr.mp3"
+     "audio_fr": "qu-est-ce-q-un-madhab-vrl9p-dxueo-fr.mp3",
+     "coran_refs": [
+      [
+       59,
+       7
+      ]
+     ]
     }
    ],
    "questions": [

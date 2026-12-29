@@ -1401,7 +1401,17 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate ash-Shûrâ (42), versets 52 et 53. Le préfacier enchâsse le verset dans sa propre phrase, sans guillemets : il est isolé ici pour qu'on sache où commence et où finit la parole de Dieu.",
-     "audio_fr": "kanz-al-barahin-ch01-s04-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch01-s04-fr.mp3",
+     "coran_refs": [
+      [
+       42,
+       52
+      ],
+      [
+       42,
+       53
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch01-s05",
@@ -1428,8 +1438,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate al-Fâtiha (1), verset 7.",
-     "audio_fr": "kanz-al-barahin-ch01-s06-fr.mp3"
+     "explication_fr": "Sourate al-Fâtiha (1), verset 7.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch01-s06-fr.mp3",
+     "coran_refs": [
+      [
+       1,
+       7
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch01-s07",
@@ -1455,8 +1471,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate an-Nisâʾ (4), verset 69.",
-     "audio_fr": "kanz-al-barahin-ch01-s08-fr.mp3"
+     "explication_fr": "Sourate an-Nisâʾ (4), verset 69.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch01-s08-fr.mp3",
+     "coran_refs": [
+      [
+       4,
+       69
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch01-s09",
@@ -1513,8 +1535,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate at-Tawba (9), verset 128.",
-     "audio_fr": "kanz-al-barahin-ch01-s12-fr.mp3"
+     "explication_fr": "Sourate at-Tawba (9), verset 128.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch01-s12-fr.mp3",
+     "coran_refs": [
+      [
+       9,
+       128
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch01-s13",
@@ -1525,8 +1553,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate Âl ʿImrân (3), verset 159.",
-     "audio_fr": "kanz-al-barahin-ch01-s13-fr.mp3"
+     "explication_fr": "Sourate Âl ʿImrân (3), verset 159.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch01-s13-fr.mp3",
+     "coran_refs": [
+      [
+       3,
+       159
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch01-s14",
@@ -1602,7 +1636,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate az-Zumar (39), verset 18.",
-     "audio_fr": "kanz-al-barahin-ch01-s18-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch01-s18-fr.mp3",
+     "coran_refs": [
+      [
+       39,
+       18
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch01-s19",
@@ -1629,8 +1669,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate al-Baqara (2), verset 170.",
-     "audio_fr": "kanz-al-barahin-ch01-s20-fr.mp3"
+     "explication_fr": "Sourate al-Baqara (2), verset 170.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch01-s20-fr.mp3",
+     "coran_refs": [
+      [
+       2,
+       170
+      ]
+     ]
     }
    ],
    "questions": [
@@ -1905,8 +1951,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate al-Baqara (2), verset 282.",
-     "audio_fr": "kanz-al-barahin-ch02-s07-fr.mp3"
+     "explication_fr": "Sourate al-Baqara (2), verset 282.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch02-s07-fr.mp3",
+     "coran_refs": [
+      [
+       2,
+       282
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch02-s08",
@@ -1930,7 +1982,25 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate ar-Rahmân (55), versets 1 à 4.",
-     "audio_fr": "kanz-al-barahin-ch02-s09-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch02-s09-fr.mp3",
+     "coran_refs": [
+      [
+       55,
+       1
+      ],
+      [
+       55,
+       2
+      ],
+      [
+       55,
+       3
+      ],
+      [
+       55,
+       4
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch02-s10",
@@ -1957,7 +2027,17 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate an-Nahl (16), versets 43 et 44. Le livre fond deux fragments de deux versets consécutifs en une seule citation.",
-     "audio_fr": "kanz-al-barahin-ch02-s11-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch02-s11-fr.mp3",
+     "coran_refs": [
+      [
+       16,
+       43
+      ],
+      [
+       16,
+       44
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch02-s12",
@@ -2002,8 +2082,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate Fâtir (35), verset 28.",
-     "audio_fr": "kanz-al-barahin-ch02-s14-fr.mp3"
+     "explication_fr": "Sourate Fâtir (35), verset 28.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch02-s14-fr.mp3",
+     "coran_refs": [
+      [
+       35,
+       28
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch02-s15",
@@ -2619,8 +2705,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate Fâtir (35), verset 29.",
-     "audio_fr": "kanz-al-barahin-ch04-s03-fr.mp3"
+     "explication_fr": "Sourate Fâtir (35), verset 29.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch04-s03-fr.mp3",
+     "coran_refs": [
+      [
+       35,
+       29
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch04-s04",
@@ -2632,7 +2724,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Ahzâb (33), verset 41.",
-     "audio_fr": "kanz-al-barahin-ch04-s04-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch04-s04-fr.mp3",
+     "coran_refs": [
+      [
+       33,
+       41
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch04-s05",
@@ -2643,8 +2741,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate Âl ʿImrân (3), verset 191.",
-     "audio_fr": "kanz-al-barahin-ch04-s05-fr.mp3"
+     "explication_fr": "Sourate Âl ʿImrân (3), verset 191.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch04-s05-fr.mp3",
+     "coran_refs": [
+      [
+       3,
+       191
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch04-s06",
@@ -2656,7 +2760,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Ahzâb (33), verset 56. Le livre abrège par « et la suite du verset » : la citation est partielle.",
-     "audio_fr": "kanz-al-barahin-ch04-s06-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch04-s06-fr.mp3",
+     "coran_refs": [
+      [
+       33,
+       56
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch04-s07",
@@ -2683,8 +2793,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate al-Mâʾida (5), verset 35.",
-     "audio_fr": "kanz-al-barahin-ch04-s08-fr.mp3"
+     "explication_fr": "Sourate al-Mâʾida (5), verset 35.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch04-s08-fr.mp3",
+     "coran_refs": [
+      [
+       5,
+       35
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch04-s09",
@@ -2711,8 +2827,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate Ghâfir (40), verset 60.",
-     "audio_fr": "kanz-al-barahin-ch04-s10-fr.mp3"
+     "explication_fr": "Sourate Ghâfir (40), verset 60.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch04-s10-fr.mp3",
+     "coran_refs": [
+      [
+       40,
+       60
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch04-s11",
@@ -2723,8 +2845,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate al-Baqara (2), verset 186.",
-     "audio_fr": "kanz-al-barahin-ch04-s11-fr.mp3"
+     "explication_fr": "Sourate al-Baqara (2), verset 186.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch04-s11-fr.mp3",
+     "coran_refs": [
+      [
+       2,
+       186
+      ]
+     ]
     }
    ],
    "questions": [
@@ -2876,7 +3004,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate an-Najm (53), verset 39. C'est le verset que les contradicteurs du livre invoquent, et auquel le dernier chapitre répondra.",
-     "audio_fr": "kanz-al-barahin-ch05-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch05-s02-fr.mp3",
+     "coran_refs": [
+      [
+       53,
+       39
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch05-s03",
@@ -2967,7 +3101,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate an-Nûr (24), verset 35, le verset de la Lumière. Le préfacier le fond dans sa phrase sans l'annoncer ; il est isolé ici.",
-     "audio_fr": "kanz-al-barahin-ch05-s08-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch05-s08-fr.mp3",
+     "coran_refs": [
+      [
+       24,
+       35
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch05-s09",
@@ -3042,8 +3182,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate al-Hashr (59), verset 10. Le préfacier ferme sur le verset où les croyants demandent pardon pour ceux qui les ont précédés — donc pour les morts : c'est le verset qui fonde le livre, et l'auteur le reprendra à la page 167.",
-     "audio_fr": "kanz-al-barahin-ch05-s13-fr.mp3"
+     "explication_fr": "Sourate al-Hashr (59), verset 10. Le préfacier ferme sur le verset où les croyants demandent pardon pour ceux qui les ont précédés — donc pour les morts : c'est le verset qui fonde le livre, et l'auteur le reprendra à la page 167.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch05-s13-fr.mp3",
+     "coran_refs": [
+      [
+       59,
+       10
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch05-s14",
@@ -3240,7 +3386,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate Muhammad (47), verset 19. Le livre l'imprime en exergue, tout en haut de sa première page, et l'étiquette lui-même « Coran ». C'est le début du verset dont la préface citait la suite : vous le retrouverez entier à la page 167.",
-     "audio_fr": "kanz-al-barahin-ch06-s01-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch06-s01-fr.mp3",
+     "coran_refs": [
+      [
+       47,
+       19
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch06-s02",
@@ -3334,7 +3486,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate az-Zumar (39), verset 30.",
-     "audio_fr": "kanz-al-barahin-ch06-s07-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch06-s07-fr.mp3",
+     "coran_refs": [
+      [
+       39,
+       30
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch06-s08",
@@ -4039,7 +4197,37 @@
      "coran": true,
      "explication_fr": "Sourate al-Fâtiha (1), les sept versets. Le champ arabe donne le texte du mushaf, comme la règle B-α l'impose pour tout passage coranique. LE LIVRE, LUI, IMPRIME مَلِكِ يَوْمِ الدِّينِ et non مَالِكِ : « Roi du Jour du Jugement » au lieu de « Maître du Jour du Jugement ». Les deux sont des lectures canoniques du Coran — مَلِكِ est la lecture de Nâfiʿ et d'Ibn Kathîr, مَالِكِ celle de Hafs ʿan ʿÂsim, qui est le mushaf imprimé partout. La graphie du livre n'est donc pas une faute ; elle est signalée, et le mushaf est affiché. Notez aussi que la basmala est ici DANS la sourate : l'école shâfiʿite la compte comme son premier verset et la récite à voix haute, à la différence de la tasmiya qui ouvre un livre.",
      "_texte_du_livre": "Le livre imprime مَلِكِ يَوْمِ الدِّينِ.",
-     "audio_fr": "kanz-al-barahin-ch08-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch08-s02-fr.mp3",
+     "coran_refs": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       7
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch08-s03",
@@ -4343,7 +4531,37 @@
      "explication_fr": "Sourate al-Fâtiha (1), les sept versets. Le champ arabe donne le texte du mushaf, comme la règle B-α l'impose pour tout passage coranique. LE LIVRE, LUI, IMPRIME مَلِكِ يَوْمِ الدِّينِ et non مَالِكِ : « Roi du Jour du Jugement » au lieu de « Maître du Jour du Jugement ». Les deux sont des lectures canoniques du Coran — مَلِكِ est la lecture de Nâfiʿ et d'Ibn Kathîr, مَالِكِ celle de Hafs ʿan ʿÂsim, qui est le mushaf imprimé partout. La graphie du livre n'est donc pas une faute ; elle est signalée, et le mushaf est affiché. Notez aussi que la basmala est ici DANS la sourate : l'école shâfiʿite la compte comme son premier verset et la récite à voix haute, à la différence de la tasmiya qui ouvre un livre.",
      "_texte_du_livre": "Le livre imprime مَلِكِ يَوْمِ الدِّينِ une seconde fois, à cette page : la graphie est donc constante, et non une coquille de composition.",
      "_doublon_liturgique": "Même texte qu'à la forme brève. Dans une liturgie, une formule revient parce que le rite la redemande : elle est reproduite, et non supprimée, sinon la grande forme serait inutilisable. Aucun audio n'est à produire deux fois — ce segment est coranique, donc silencieux.",
-     "audio_fr": "kanz-al-barahin-ch09-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch09-s02-fr.mp3",
+     "coran_refs": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       7
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch09-s03",
@@ -4717,8 +4935,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate al-Hujurât (49), verset 10. L'auteur le fond dans sa propre phrase, sans l'annoncer ; il est isolé ici pour qu'on sache où est la parole de Dieu.",
-     "audio_fr": "kanz-al-barahin-ch10-s06-fr.mp3"
+     "explication_fr": "Sourate al-Hujurât (49), verset 10. L'auteur le fond dans sa propre phrase, sans l'annoncer ; il est isolé ici pour qu'on sache où est la parole de Dieu.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch10-s06-fr.mp3",
+     "coran_refs": [
+      [
+       49,
+       10
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch10-s07",
@@ -5046,7 +5270,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate Âl ʿImrân (3), verset 185. C'est le premier des cinq versets que le rite enchaîne. Tous disent la même chose sous cinq formes : rien ne demeure que Dieu.",
-     "audio_fr": "kanz-al-barahin-ch11-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch11-s02-fr.mp3",
+     "coran_refs": [
+      [
+       3,
+       185
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch11-s03",
@@ -5057,8 +5287,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate an-Nahl (16), verset 96.",
-     "audio_fr": "kanz-al-barahin-ch11-s03-fr.mp3"
+     "explication_fr": "Sourate an-Nahl (16), verset 96.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch11-s03-fr.mp3",
+     "coran_refs": [
+      [
+       16,
+       96
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch11-s04",
@@ -5070,7 +5306,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Qasas (28), verset 88.",
-     "audio_fr": "kanz-al-barahin-ch11-s04-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch11-s04-fr.mp3",
+     "coran_refs": [
+      [
+       28,
+       88
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch11-s05",
@@ -5082,7 +5324,17 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate ar-Rahmân (55), versets 26 et 27. « Sur elle » : sur la terre.",
-     "audio_fr": "kanz-al-barahin-ch11-s05-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch11-s05-fr.mp3",
+     "coran_refs": [
+      [
+       55,
+       26
+      ],
+      [
+       55,
+       27
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch11-s06",
@@ -5094,7 +5346,17 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate az-Zumar (39), versets 30 et 31. Le livre avait déjà cité la première moitié de ce verset au préambule de l'auteur ; ici il le donne avec le verset suivant.",
-     "audio_fr": "kanz-al-barahin-ch11-s06-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch11-s06-fr.mp3",
+     "coran_refs": [
+      [
+       39,
+       30
+      ],
+      [
+       39,
+       31
+      ]
+     ]
     }
    ],
    "questions": [
@@ -5321,7 +5583,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate Tâ-Hâ (20), verset 55. « Elle » est la terre. Le verset dit les trois temps en une phrase, et c'est pourquoi on le récite là, les mains encore sales de terre.",
-     "audio_fr": "kanz-al-barahin-ch12-s06-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch12-s06-fr.mp3",
+     "coran_refs": [
+      [
+       20,
+       55
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch12-s07",
@@ -5407,7 +5675,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate Ibrâhîm (14), verset 27. C'est le verset d'où vient toute l'expression « la parole ferme », et les savants y ont lu de longue date l'interrogatoire de la tombe. Le rite ne fait que le citer là où il s'applique.",
-     "audio_fr": "kanz-al-barahin-ch12-s11-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch12-s11-fr.mp3",
+     "coran_refs": [
+      [
+       14,
+       27
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch12-s12",
@@ -5419,7 +5693,25 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Fajr (89), versets 27 à 30. Le verset s'adresse à l'âme au féminin — c'est le genre du mot nafs en arabe, et non le genre du défunt. C'est le dernier mot dit au mort, et c'est une invitation.",
-     "audio_fr": "kanz-al-barahin-ch12-s12-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch12-s12-fr.mp3",
+     "coran_refs": [
+      [
+       89,
+       27
+      ],
+      [
+       89,
+       28
+      ],
+      [
+       89,
+       29
+      ],
+      [
+       89,
+       30
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch12-s13",
@@ -5447,7 +5739,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate Yûnus (10), verset 10. Le rite se referme sur le verset qui dit ce que les bienheureux diront au Paradis — on finit en faisant dire au mort ce qu'on espère qu'il dira.",
-     "audio_fr": "kanz-al-barahin-ch12-s14-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch12-s14-fr.mp3",
+     "coran_refs": [
+      [
+       10,
+       10
+      ]
+     ]
     }
    ],
    "questions": [
@@ -5821,7 +6119,13 @@
      "coran": true,
      "explication_fr": "Sourate Yûnus (10), verset 10. Le même verset ferme les deux talqîns, celui de l'adulte et celui de l'enfant. C'est la fin du deuxième chapitre du livre.",
      "_doublon_interne": "Identique au dernier segment du talqîn de l'adulte. Segment coranique : silencieux, aucun audio à produire.",
-     "audio_fr": "kanz-al-barahin-ch13-s06-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch13-s06-fr.mp3",
+     "coran_refs": [
+      [
+       10,
+       10
+      ]
+     ]
     }
    ],
    "questions": [
@@ -6546,7 +6850,33 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Falaq (113). « Celles qui soufflent sur les nœuds » désigne la sorcellerie. Le livre imprime la basmala sur une ligne de rubrique avant chaque sourate. Elle est rendue ici dans le passage coranique, car l'école shâfiʿite la compte comme le premier verset de chaque sourate et la récite.",
-     "audio_fr": "kanz-al-barahin-ch15-s05-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch15-s05-fr.mp3",
+     "coran_refs": [
+      [
+       1,
+       1
+      ],
+      [
+       113,
+       1
+      ],
+      [
+       113,
+       2
+      ],
+      [
+       113,
+       3
+      ],
+      [
+       113,
+       4
+      ],
+      [
+       113,
+       5
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch15-s06",
@@ -6575,7 +6905,37 @@
      "coran": true,
      "explication_fr": "Sourate an-Nâs (114), la dernière du Coran. Le livre imprime la basmala sur une ligne de rubrique avant chaque sourate. Elle est rendue ici dans le passage coranique, car l'école shâfiʿite la compte comme le premier verset de chaque sourate et la récite.",
      "_note_segmentation": "Récitation à cheval sur les pages 29 et 30.",
-     "audio_fr": "kanz-al-barahin-ch15-s07-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch15-s07-fr.mp3",
+     "coran_refs": [
+      [
+       1,
+       1
+      ],
+      [
+       114,
+       1
+      ],
+      [
+       114,
+       2
+      ],
+      [
+       114,
+       3
+      ],
+      [
+       114,
+       4
+      ],
+      [
+       114,
+       5
+      ],
+      [
+       114,
+       6
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch15-s08",
@@ -6766,7 +7126,37 @@
      "coran": true,
      "explication_fr": "Sourate al-Fâtiha (1). Le livre imprime ici encore مَلِكِ يَوْمِ الدِّينِ — c'est la troisième fois, aux pages 15, 16 et 30 : la graphie est donc délibérée et constante, non une coquille. Les deux formes sont des lectures canoniques ; le champ arabe donne celle du mushaf imprimé partout, comme la règle B-α l'impose.",
      "_texte_du_livre": "Le livre imprime مَلِكِ et place la basmala sur une ligne de rubrique, hors du corps de la sourate.",
-     "audio_fr": "kanz-al-barahin-ch16-s01-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch16-s01-fr.mp3",
+     "coran_refs": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       7
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch16-s02",
@@ -6797,7 +7187,29 @@
      "coran": true,
      "explication_fr": "Sourate al-Baqara (2), versets 1 à 5. La séance passe des trois dernières sourates au début de la plus longue : c'est l'ordre d'une khatma, qui va de la fin du Livre à son commencement, pour que la lecture ne s'arrête jamais.",
      "_note_segmentation": "Récitation à cheval sur les pages 30 et 31.",
-     "audio_fr": "kanz-al-barahin-ch16-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch16-s03-fr.mp3",
+     "coran_refs": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       2,
+       5
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch16-s04",
@@ -6809,7 +7221,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Baqara (2), verset 163. La séance saute du cinquième verset au cent soixante-troisième : elle ne lit pas la sourate en continu, elle en prend les sommets.",
-     "audio_fr": "kanz-al-barahin-ch16-s04-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch16-s04-fr.mp3",
+     "coran_refs": [
+      [
+       2,
+       163
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch16-s05",
@@ -6821,7 +7239,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Baqara (2), verset 255 : le verset du Trône, que le hadith de la page 26 recommandait précisément d'offrir aux morts. Notez la phrase qui le traverse : « Qui donc intercéderait auprès de Lui sans Sa permission ? » — l'intercession existe, et elle a une condition. C'est là tout ce que le livre défend : non que l'homme obtienne de Dieu, mais que Dieu permette.",
-     "audio_fr": "kanz-al-barahin-ch16-s05-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch16-s05-fr.mp3",
+     "coran_refs": [
+      [
+       2,
+       255
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch16-s06",
@@ -6834,7 +7258,21 @@
      "coran": true,
      "explication_fr": "Sourate al-Baqara (2), versets 284 à 286 — les trois derniers de la sourate, et la séance s'achève sur eux. « À elle ce qu'elle a acquis de bien, contre elle ce qu'elle a acquis de mal » : c'est la même idée que le verset que les contradicteurs du livre invoquent, et le livre le récite sans crainte. Pour l'auteur, cela ne dit rien contre le don de la récompense, parce que ce que les vivants offrent n'est pas l'acquis du mort.",
      "_note_segmentation": "Récitation à cheval sur les pages 31 et 32.",
-     "audio_fr": "kanz-al-barahin-ch16-s06-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch16-s06-fr.mp3",
+     "coran_refs": [
+      [
+       2,
+       284
+      ],
+      [
+       2,
+       285
+      ],
+      [
+       2,
+       286
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch16-s07",
@@ -7009,7 +7447,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate Muhammad (47), verset 19. Le livre ouvre son premier bloc de tahlîl par ce verset — c'est aussi le tout premier texte du livre, mis en exergue à la page 11, où l'auteur l'étiquetait lui-même « Coran ». Il est donc traité comme coranique ici aussi, et reste silencieux.",
-     "audio_fr": "kanz-al-barahin-ch17-s01-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch17-s01-fr.mp3",
+     "coran_refs": [
+      [
+       47,
+       19
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch17-s02",
@@ -7055,7 +7499,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Ahzâb (33), verset 56. C'est le verset qui ordonne la prière sur le Prophète, et le livre le cite avant de la faire — l'ordre est donné, puis exécuté. La préface l'avait déjà cité à la page 7, mais abrégé ; ici il est entier.",
-     "audio_fr": "kanz-al-barahin-ch17-s04-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch17-s04-fr.mp3",
+     "coran_refs": [
+      [
+       33,
+       56
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch17-s05",
@@ -8036,9 +8486,15 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate al-Hashr (59), verset 10. C'est le verset qui fonde tout le livre : des croyants y demandent pardon pour les morts, et c'est le Coran lui-même qui le leur fait dire. Le préfacier avait fermé sa préface sur lui (page 10) ; l'auteur le reprendra à la page 167 pour achever sa démonstration. Il revient donc trois fois, aux trois moments décisifs du livre.",
+     "explication_fr": "Sourate al-Hashr (59), verset 10. C'est le verset qui fonde tout le livre : des croyants y demandent pardon pour les morts, et c'est le Coran lui-même qui le leur fait dire. Le préfacier avait fermé sa préface sur lui (page 10) ; l'auteur le reprendra à la page 167 pour achever sa démonstration. Il revient donc trois fois, aux trois moments décisifs du livre.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "_doublon_interne": "Même verset qu'à la fin de la préface (page 10). Segment coranique : silencieux, aucun audio.",
-     "audio_fr": "kanz-al-barahin-ch20-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch20-s03-fr.mp3",
+     "coran_refs": [
+      [
+       59,
+       10
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch20-s04",
@@ -8422,7 +8878,13 @@
      "coran": true,
      "explication_fr": "Sourate al-Baqara (2), verset 261. Le livre nomme lui-même la sourate, en gras, sous le verset : c'est la sixième forme de référence qu'il emploie, et la plus précise pour le Coran.",
      "_note_segmentation": "Verset à cheval sur les pages 39 et 40.",
-     "audio_fr": "kanz-al-barahin-ch22-s01-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch22-s01-fr.mp3",
+     "coran_refs": [
+      [
+       2,
+       261
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch22-s02",
@@ -8433,8 +8895,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate al-Muzzammil (73), verset 20, dont le livre donne aussi le nom. « Tout bien que vous avancez » : le verbe est celui qu'on emploie pour un paiement fait d'avance — on envoie devant soi ce qu'on retrouvera.",
-     "audio_fr": "kanz-al-barahin-ch22-s02-fr.mp3"
+     "explication_fr": "Sourate al-Muzzammil (73), verset 20, dont le livre donne aussi le nom. « Tout bien que vous avancez » : le verbe est celui qu'on emploie pour un paiement fait d'avance — on envoie devant soi ce qu'on retrouvera.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch22-s02-fr.mp3",
+     "coran_refs": [
+      [
+       73,
+       20
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch22-s03",
@@ -9208,9 +9676,15 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate Ghâfir (40), verset 60. La préface l'avait déjà cité à la page 7. Le livre l'imprime أُدْعُونِي ; le champ arabe donne la graphie du mushaf.",
+     "explication_fr": "Sourate Ghâfir (40), verset 60. La préface l'avait déjà cité à la page 7. Le livre l'imprime أُدْعُونِي ; le champ arabe donne la graphie du mushaf.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "_doublon_interne": "Même verset qu'à la page 7. Segment coranique : silencieux.",
-     "audio_fr": "kanz-al-barahin-ch24-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch24-s02-fr.mp3",
+     "coran_refs": [
+      [
+       40,
+       60
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch24-s03",
@@ -9683,7 +10157,13 @@
      "coran": true,
      "explication_fr": "Sourate al-Ahzâb (33), verset 56. Le livre le présente en disant que Dieu y parle « en informant et en ordonnant » : la première moitié du verset informe de ce que Dieu fait, la seconde ordonne de le faire aussi. C'est la troisième fois que ce verset paraît (pages 7, 32, 50), mais la première fois qu'il est commenté.",
      "_doublon_interne": "Même verset qu'aux pages 7 et 32. Segment coranique : silencieux.",
-     "audio_fr": "kanz-al-barahin-ch25-s06-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch25-s06-fr.mp3",
+     "coran_refs": [
+      [
+       33,
+       56
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch25-s07",
@@ -10583,7 +11063,21 @@
      "coran": true,
      "explication_fr": "Sourate Ghâfir (40), versets 7 à 9. C'EST L'ARGUMENT CORANIQUE LE PLUS FORT DE TOUT LE LIVRE, et il ne dépend d'aucune tradition. Le Coran y rapporte, sans la blâmer, l'intercession des anges pour les croyants — et pas seulement pour les croyants vivants : « eux et ceux de leurs pères, de leurs épouses et de leurs descendants ». Des êtres demandent à Dieu pour d'autres êtres, et le Coran le rapporte comme un bien. Si cela est vrai des anges, la question de savoir si un vivant peut demander pour un mort n'est plus une question de principe.",
      "_note_segmentation": "Versets à cheval sur les pages 57 et 58.",
-     "audio_fr": "kanz-al-barahin-ch28-s09-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch28-s09-fr.mp3",
+     "coran_refs": [
+      [
+       40,
+       7
+      ],
+      [
+       40,
+       8
+      ],
+      [
+       40,
+       9
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch28-s10",
@@ -10853,8 +11347,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Fragment coranique qui paraît en plusieurs endroits du Coran, notamment al-Aʿrâf (7), verset 29, et Ghâfir (40), verset 14. Le livre ne précise pas la sourate.",
-     "audio_fr": "kanz-al-barahin-ch29-s04-fr.mp3"
+     "explication_fr": "Fragment coranique qui paraît en plusieurs endroits du Coran, notamment al-Aʿrâf (7), verset 29, et Ghâfir (40), verset 14. Le livre ne précise pas la sourate.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch29-s04-fr.mp3",
+     "coran_refs": [
+      [
+       7,
+       29
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch29-s05",
@@ -10884,7 +11384,13 @@
      "coran": true,
      "explication_fr": "Sourate al-Ahzâb (33), verset 41 — le verset dont le livre a emprunté le début. Le voici dans sa forme réelle.",
      "_doublon_interne": "Même verset qu'à la page 7.",
-     "audio_fr": "kanz-al-barahin-ch29-s06-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch29-s06-fr.mp3",
+     "coran_refs": [
+      [
+       33,
+       41
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch29-s07",
@@ -10895,9 +11401,15 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate Âl ʿImrân (3), verset 191 — le verset dont le livre a emprunté le corps. C'est bien lui qui fonde la règle des trois positions.",
+     "explication_fr": "Sourate Âl ʿImrân (3), verset 191 — le verset dont le livre a emprunté le corps. C'est bien lui qui fonde la règle des trois positions.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "_doublon_interne": "Même verset qu'à la page 7.",
-     "audio_fr": "kanz-al-barahin-ch29-s07-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch29-s07-fr.mp3",
+     "coran_refs": [
+      [
+       3,
+       191
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch29-s08",
@@ -10909,7 +11421,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Aʿrâf (7), verset 205. Celui-ci, en revanche, est cité exactement. Il recommande la voix basse — et c'est pour cela que l'auteur en avait besoin.",
-     "audio_fr": "kanz-al-barahin-ch29-s08-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch29-s08-fr.mp3",
+     "coran_refs": [
+      [
+       7,
+       205
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch29-s09",
@@ -11180,7 +11698,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate an-Nahl (16), verset 98. Le livre cite l'ordre, puis le segment suivant l'exécute : c'est sa manière de faire, déjà vue à la page 32.",
-     "audio_fr": "kanz-al-barahin-ch30-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch30-s03-fr.mp3",
+     "coran_refs": [
+      [
+       16,
+       98
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch30-s04",
@@ -11206,9 +11730,15 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate al-Muzzammil (73), verset 20. Il ouvre la séance parce qu'il se termine par « demandez pardon à Dieu » — et c'est précisément ce que la séance va faire cent fois.",
+     "explication_fr": "Sourate al-Muzzammil (73), verset 20. Il ouvre la séance parce qu'il se termine par « demandez pardon à Dieu » — et c'est précisément ce que la séance va faire cent fois.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "_doublon_interne": "Même verset qu'à la page 40. Segment coranique : silencieux.",
-     "audio_fr": "kanz-al-barahin-ch30-s05-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch30-s05-fr.mp3",
+     "coran_refs": [
+      [
+       73,
+       20
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch30-s06",
@@ -11378,7 +11908,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Aʿrâf (7), verset 43. C'est ce que disent les gens du Paradis en y entrant : le rite met donc dans la bouche de l'assemblée les mots des bienheureux.",
-     "audio_fr": "kanz-al-barahin-ch31-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch31-s02-fr.mp3",
+     "coran_refs": [
+      [
+       7,
+       43
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch31-s03",
@@ -11407,7 +11943,13 @@
      "coran": true,
      "explication_fr": "Sourate al-Ahzâb (33), verset 56 — quatrième apparition dans le livre, et toujours au même office : donner l'ordre avant de l'exécuter.",
      "_doublon_interne": "Même verset qu'aux pages 7, 32 et 50. Segment coranique : silencieux.",
-     "audio_fr": "kanz-al-barahin-ch31-s04-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch31-s04-fr.mp3",
+     "coran_refs": [
+      [
+       33,
+       56
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch31-s05",
@@ -11453,7 +11995,13 @@
      "coran": true,
      "explication_fr": "Sourate Muhammad (47), verset 19 — le verset même qui ouvre le livre en exergue. Le rite le prononce une fois pour lancer la grande série, et le livre l'imprime en gras.",
      "_doublon_interne": "Même verset qu'aux pages 11 et 32. Segment coranique : silencieux.",
-     "audio_fr": "kanz-al-barahin-ch31-s07-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch31-s07-fr.mp3",
+     "coran_refs": [
+      [
+       47,
+       19
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch31-s08",
@@ -11946,7 +12494,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate at-Tawba (9), verset 51. C'est le premier mot de consolation : ce qui est arrivé était écrit.",
-     "audio_fr": "kanz-al-barahin-ch33-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch33-s02-fr.mp3",
+     "coran_refs": [
+      [
+       9,
+       51
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch33-s03",
@@ -11958,7 +12512,17 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Baqara (2), versets 155 et 156. « Une perte de personnes » : le Coran nomme la chose dont il s'agit. Et la phrase que les endeuillés prononcent partout dans le monde musulman est ici, dans son verset d'origine.",
-     "audio_fr": "kanz-al-barahin-ch33-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch33-s03-fr.mp3",
+     "coran_refs": [
+      [
+       2,
+       155
+      ],
+      [
+       2,
+       156
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch33-s04",
@@ -11970,7 +12534,17 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate ar-Rahmân (55), versets 26 et 27.",
-     "audio_fr": "kanz-al-barahin-ch33-s04-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch33-s04-fr.mp3",
+     "coran_refs": [
+      [
+       55,
+       26
+      ],
+      [
+       55,
+       27
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch33-s05",
@@ -11982,7 +12556,17 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate az-Zumar (39), versets 30 et 31.",
-     "audio_fr": "kanz-al-barahin-ch33-s05-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch33-s05-fr.mp3",
+     "coran_refs": [
+      [
+       39,
+       30
+      ],
+      [
+       39,
+       31
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch33-s06",
@@ -12006,7 +12590,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Anbiyâʾ (21), verset 35. « Par le mal et par le bien » : l'épreuve n'est pas seulement le malheur.",
-     "audio_fr": "kanz-al-barahin-ch33-s07-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch33-s07-fr.mp3",
+     "coran_refs": [
+      [
+       21,
+       35
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch33-s08",
@@ -12018,7 +12608,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate Âl ʿImrân (3), verset 185.",
-     "audio_fr": "kanz-al-barahin-ch33-s08-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch33-s08-fr.mp3",
+     "coran_refs": [
+      [
+       3,
+       185
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch33-s09",
@@ -12030,7 +12626,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate Âl ʿImrân (3), verset 193. « Fais-nous mourir avec les hommes de bien » : la série de versets s'achève sur une demande qui porte sur sa propre mort. L'assemblée, qui priait pour un autre, prie maintenant pour elle-même.",
-     "audio_fr": "kanz-al-barahin-ch33-s09-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch33-s09-fr.mp3",
+     "coran_refs": [
+      [
+       3,
+       193
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch33-s10",
@@ -12057,9 +12659,15 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate al-Hashr (59), verset 10 — quatrième apparition du verset qui fonde le livre, après les pages 10, 38 et avant la page 167. Le livre ne le marque pas comme citation ici, mais il est cité mot pour mot : il est donc traité comme coranique, et reste silencieux.",
+     "explication_fr": "Sourate al-Hashr (59), verset 10 — quatrième apparition du verset qui fonde le livre, après les pages 10, 38 et avant la page 167. Le livre ne le marque pas comme citation ici, mais il est cité mot pour mot : il est donc traité comme coranique, et reste silencieux.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "_doublon_interne": "Même verset qu'aux pages 10 et 38.",
-     "audio_fr": "kanz-al-barahin-ch33-s11-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch33-s11-fr.mp3",
+     "coran_refs": [
+      [
+       59,
+       10
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch33-s12",
@@ -13411,7 +14019,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Mulk (67), verset 2. Le verset met la mort AVANT la vie, et c'est le sujet du chapitre : ce qu'on fait d'un corps.",
-     "audio_fr": "kanz-al-barahin-ch38-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch38-s02-fr.mp3",
+     "coran_refs": [
+      [
+       67,
+       2
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch38-s03",
@@ -15208,7 +15822,37 @@
      "explication_fr": "Sourate al-Fâtiha (1).",
      "_texte_du_livre": "⚠️ LE LIVRE NE L'IMPRIME PAS ICI : il écrit seulement la consigne « لِبِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ — يَقْرَأُ سُورَةَ الْفَاتِحَةِ إِلَى آخِرِهَا », c'est-à-dire « il récite la sourate al-Fâtiha jusqu'à sa fin ». Le texte est donc FOURNI ici, parce que le rite le prescrit et que le lecteur doit l'avoir sous les yeux — conformément à la règle B-γ tranchée par le propriétaire le 11/12/2026. Le livre imprime par ailleurs لِبِسْمِ, avec un lâm de trop devant la basmala.",
      "_doublon_liturgique": "Même texte qu'aux pages 15, 16 et 30. Segment coranique : silencieux.",
-     "audio_fr": "kanz-al-barahin-ch45-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch45-s03-fr.mp3",
+     "coran_refs": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       7
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch45-s04",
@@ -16096,7 +16740,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Ahzâb (33), verset 22. LE LIVRE NE LE SIGNALE PAS COMME UN VERSET : il l'enchaîne à la formule précédente sans le marquer, alors que c'est du Coran mot pour mot. Il est isolé ici, pour qu'on sache où est la parole de Dieu. Dans le verset, ce sont les croyants qui disent cela en voyant arriver l'épreuve qu'on leur avait annoncée ; au bord d'une tombe, la phrase prend tout son sens.",
-     "audio_fr": "kanz-al-barahin-ch47-s08-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch47-s08-fr.mp3",
+     "coran_refs": [
+      [
+       33,
+       22
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch47-s09",
@@ -16382,7 +17032,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate adh-Dhâriyât (51), verset 55. Le verset est bien annoncé et bien imprimé. L'auteur en tire ceci : si le rappel profite aux croyants, et que le mort est croyant, alors le rappel lui profite encore.",
-     "audio_fr": "kanz-al-barahin-ch48-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch48-s03-fr.mp3",
+     "coran_refs": [
+      [
+       51,
+       55
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch48-s04",
@@ -16695,7 +17351,13 @@
      "coran": true,
      "explication_fr": "Sourate Ibrâhîm (14), verset 27. C'est le verset du talqîn, déjà cité à la page 23. Le livre ferme par « et la suite du verset ».",
      "_doublon_interne": "Même verset qu'à la page 23. Segment coranique : silencieux.",
-     "audio_fr": "kanz-al-barahin-ch49-s05-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch49-s05-fr.mp3",
+     "coran_refs": [
+      [
+       14,
+       27
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch49-s06",
@@ -17695,7 +18357,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Qalam (68), verset 4. C'est le seul éloge que Dieu adresse directement au Prophète sur ce point, et il porte sur le CARACTÈRE — non sur la science ni sur la puissance.",
-     "audio_fr": "kanz-al-barahin-ch54-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch54-s02-fr.mp3",
+     "coran_refs": [
+      [
+       68,
+       4
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch54-s03",
@@ -17707,7 +18375,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate ash-Sharh (94), verset 4. Les commentateurs y lisent que le nom du Prophète est prononcé à côté de celui de Dieu dans l'appel à la prière et la profession de foi.",
-     "audio_fr": "kanz-al-barahin-ch54-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch54-s03-fr.mp3",
+     "coran_refs": [
+      [
+       94,
+       4
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch54-s04",
@@ -18030,8 +18704,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate an-Nisâʾ (4), verset 64. C'est le verset sur lequel repose, dans le Coran, l'idée que la demande du Prophète en faveur de quelqu'un est entendue. Il faut lire exactement ce qu'il dit : il parle de gens qui VIENNENT À LUI et de lui qui demande pardon POUR EUX. L'auteur s'en sert pour rendre non étonnant le récit précédent, où Adam demande par son droit avant qu'il n'existe ; le verset ne dit pas cela, et c'est l'auteur qui fait le rapprochement. Le lecteur a ainsi les deux pièces sous les yeux.",
-     "audio_fr": "kanz-al-barahin-ch55-s05-fr.mp3"
+     "explication_fr": "Sourate an-Nisâʾ (4), verset 64. C'est le verset sur lequel repose, dans le Coran, l'idée que la demande du Prophète en faveur de quelqu'un est entendue. Il faut lire exactement ce qu'il dit : il parle de gens qui VIENNENT À LUI et de lui qui demande pardon POUR EUX. L'auteur s'en sert pour rendre non étonnant le récit précédent, où Adam demande par son droit avant qu'il n'existe ; le verset ne dit pas cela, et c'est l'auteur qui fait le rapprochement. Le lecteur a ainsi les deux pièces sous les yeux.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch55-s05-fr.mp3",
+     "coran_refs": [
+      [
+       4,
+       64
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch55-s06",
@@ -18245,7 +18925,13 @@
      "coran": true,
      "explication_fr": "Sourate as-Saff (61), verset 6. Le verset est annoncé et entre parenthèses, mais LE LIVRE L'ARRÊTE NET : la suite du verset — « et lorsqu'il leur eut apporté les preuves évidentes, ils dirent : c'est là une magie manifeste » — n'est pas donnée, et le livre ne le signale pas. Le champ arabe reproduit exactement ce qu'il cite.",
      "_note_audio": "⚠️ Passage coranique TRONQUÉ par le livre, sans mention de troncature. La récitation devra être découpée exactement à cette borne.",
-     "audio_fr": "kanz-al-barahin-ch56-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch56-s02-fr.mp3",
+     "coran_refs": [
+      [
+       61,
+       6
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch56-s03",
@@ -18258,7 +18944,13 @@
      "coran": true,
      "explication_fr": "Sourate al-Aʿrâf (7), verset 157. Le livre l'introduit par « et dans un autre verset », sans nommer la sourate — c'est son usage. Ici encore il coupe au début comme à la fin, sans le signaler. Le champ arabe donne la graphie du mushaf (الَّذِينَ) là où le livre imprime أَلَّذِينَ.",
      "_note_audio": "⚠️ Passage coranique TRONQUÉ aux deux bouts par le livre, sans mention. Découper la récitation exactement à ces bornes.",
-     "audio_fr": "kanz-al-barahin-ch56-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch56-s03-fr.mp3",
+     "coran_refs": [
+      [
+       7,
+       157
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch56-s04",
@@ -18286,7 +18978,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Baqara (2), verset 129. Celui-ci est cité complet. C'est l'invocation d'Abraham au moment où il bâtit la Kaʿba.",
-     "audio_fr": "kanz-al-barahin-ch56-s05-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch56-s05-fr.mp3",
+     "coran_refs": [
+      [
+       2,
+       129
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch56-s06",
@@ -18807,10 +19505,16 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate Ghâfir (40), verset 7 — le verset même que l'auteur donnait à la page 57 comme son meilleur argument. Il revient ici pour appuyer le dialogue.\n\n⚠️ LE LIVRE MODIFIE LA FORME DU VERSET. Il imprime وَسِعَتْ كُلَّ شَيْءٍ رَحْمَةً وَعِلْمًا, où le verbe est à la troisième personne — « elle a embrassé toute chose » — là où le Coran porte وَسِعْتَ, « Tu embrasses », car ce sont les anges qui s'adressent à Dieu. La modification fait entrer le verset dans la phrase de l'auteur. Le champ arabe donne la forme du mushaf, comme la règle l'impose, et le fait est consigné.",
+     "explication_fr": "Sourate Ghâfir (40), verset 7 — le verset même que l'auteur donnait à la page 57 comme son meilleur argument. Il revient ici pour appuyer le dialogue.\n\n⚠️ LE LIVRE MODIFIE LA FORME DU VERSET. Il imprime وَسِعَتْ كُلَّ شَيْءٍ رَحْمَةً وَعِلْمًا, où le verbe est à la troisième personne — « elle a embrassé toute chose » — là où le Coran porte وَسِعْتَ, « Tu embrasses », car ce sont les anges qui s'adressent à Dieu. La modification fait entrer le verset dans la phrase de l'auteur. Le champ arabe donne la forme du mushaf, comme la règle l'impose, et le fait est consigné.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "_texte_du_livre": "Le livre imprime وَسِعَتْ (troisième personne) et ne délimite pas la citation.",
      "_doublon_interne": "Même verset qu'à la page 57.",
-     "audio_fr": "kanz-al-barahin-ch58-s08-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch58-s08-fr.mp3",
+     "coran_refs": [
+      [
+       40,
+       7
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch58-s09",
@@ -19199,7 +19903,13 @@
      "coran": true,
      "explication_fr": "Sourate al-Ahzâb (33), verset 56 — cinquième apparition dans le livre, après les pages 7, 32, 50 et 61. C'est le verset le plus cité de l'ouvrage.",
      "_doublon_interne": "Pages 7, 32, 50, 61, 117. Segment coranique : silencieux.",
-     "audio_fr": "kanz-al-barahin-ch60-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch60-s02-fr.mp3",
+     "coran_refs": [
+      [
+       33,
+       56
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch60-s03",
@@ -20118,7 +20828,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Hashr (59), verset 7.",
-     "audio_fr": "kanz-al-barahin-ch63-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch63-s02-fr.mp3",
+     "coran_refs": [
+      [
+       59,
+       7
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch63-s03",
@@ -20132,7 +20848,13 @@
      "explication_fr": "Sourate Hûd (11), verset 120, et le livre nomme la sourate. C'EST L'ARGUMENT LE PLUS FIN DE CES PAGES : le Coran dit raconter les histoires des prophètes pour affermir le cœur, et il appelle cela « une exhortation et un rappel pour les croyants ». Si Dieu raconte des récits de prophètes pour cette raison, alors raconter la naissance du Sien n'est pas une nouveauté.",
      "_texte_du_livre": "Le livre imprime وَجَعَلْ à la fin de la page 127, là où le verset porte وَكُلًّا ; la forme du mushaf est donnée au champ arabe.",
      "_note_segmentation": "Verset à cheval sur les pages 127 et 128.",
-     "audio_fr": "kanz-al-barahin-ch63-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch63-s03-fr.mp3",
+     "coran_refs": [
+      [
+       11,
+       120
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch63-s04",
@@ -20143,8 +20865,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate al-Ahzâb (33), verset 21. Pour suivre un modèle, il faut le connaître : c'est ainsi que l'auteur s'en sert.",
-     "audio_fr": "kanz-al-barahin-ch63-s04-fr.mp3"
+     "explication_fr": "Sourate al-Ahzâb (33), verset 21. Pour suivre un modèle, il faut le connaître : c'est ainsi que l'auteur s'en sert.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch63-s04-fr.mp3",
+     "coran_refs": [
+      [
+       33,
+       21
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch63-s05",
@@ -20418,7 +21146,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate ad-Duhâ (93), verset 11. L'argument est exact : si le Coran ordonne de parler du bienfait reçu, et que le Prophète est le plus grand des bienfaits, alors en parler est un ordre.",
-     "audio_fr": "kanz-al-barahin-ch64-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch64-s02-fr.mp3",
+     "coran_refs": [
+      [
+       93,
+       11
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch64-s03",
@@ -20446,7 +21180,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Anbiyâʾ (21), verset 107. Le livre l'emploie depuis sa page 105 comme une appellation ; ici il le cite enfin comme verset, et c'est lui qui appuie la phrase précédente.",
-     "audio_fr": "kanz-al-barahin-ch64-s04-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch64-s04-fr.mp3",
+     "coran_refs": [
+      [
+       21,
+       107
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch64-s05",
@@ -20475,7 +21215,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate at-Tawba (9), verset 128. C'est le verset qui décrit le Prophète par ce qu'il éprouve POUR LES AUTRES : ce qui nous accable lui est pénible. La préface du livre en citait déjà la fin, à sa page 2.",
-     "audio_fr": "kanz-al-barahin-ch64-s06-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch64-s06-fr.mp3",
+     "coran_refs": [
+      [
+       9,
+       128
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch64-s07",
@@ -20506,7 +21252,17 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate Fussilat (41), verset 42. LE LIVRE NE LE SIGNALE PAS COMME UN VERSET : il l'imprime en gras, dans sa propre phrase, pour qualifier le Coran. C'est pourtant du Coran mot pour mot, et il est isolé ici.",
-     "audio_fr": "kanz-al-barahin-ch64-s08-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch64-s08-fr.mp3",
+     "coran_refs": [
+      [
+       41,
+       41
+      ],
+      [
+       41,
+       42
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch64-s09",
@@ -20519,7 +21275,13 @@
      "coran": true,
      "explication_fr": "Sourate al-Qalam (68), verset 4 — déjà cité à la page 105. C'est le verset que l'auteur met au centre des qualités du Prophète.",
      "_doublon_interne": "Page 105.",
-     "audio_fr": "kanz-al-barahin-ch64-s09-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch64-s09-fr.mp3",
+     "coran_refs": [
+      [
+       68,
+       4
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch64-s10",
@@ -20841,8 +21603,14 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate al-Hajj (22), verset 32. Le verset parle, dans son contexte, des animaux offerts au pèlerinage. L'auteur l'applique plus largement : honorer ce que Dieu a rendu digne d'honneur est un acte de piété. C'est sur ce verset qu'il fondera, à la page 136, l'affirmation que le mawlid ne peut pas être une innovation blâmable.",
-     "audio_fr": "kanz-al-barahin-ch65-s08-fr.mp3"
+     "explication_fr": "Sourate al-Hajj (22), verset 32. Le verset parle, dans son contexte, des animaux offerts au pèlerinage. L'auteur l'applique plus largement : honorer ce que Dieu a rendu digne d'honneur est un acte de piété. C'est sur ce verset qu'il fondera, à la page 136, l'affirmation que le mawlid ne peut pas être une innovation blâmable.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "kanz-al-barahin-ch65-s08-fr.mp3",
+     "coran_refs": [
+      [
+       22,
+       32
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch65-s09",
@@ -23454,7 +24222,13 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate al-Kahf (18), verset 49, et le livre donne la référence exacte. L'auteur le cite pour établir que les actes sont comptés un par un — donc qu'une bonne pratique compte, elle aussi.",
-     "audio_fr": "kanz-al-barahin-ch73-s06-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch73-s06-fr.mp3",
+     "coran_refs": [
+      [
+       18,
+       49
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch73-s07",
@@ -23466,7 +24240,17 @@
      "source": "lot-01-20261211",
      "coran": true,
      "explication_fr": "Sourate az-Zalzala (99), versets 7 et 8, et le livre nomme la sourate. Le verset est la contrepartie du précédent, et il achève l'argument : rien n'est perdu, dans un sens comme dans l'autre.",
-     "audio_fr": "kanz-al-barahin-ch73-s07-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch73-s07-fr.mp3",
+     "coran_refs": [
+      [
+       99,
+       7
+      ],
+      [
+       99,
+       8
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch73-s08",
@@ -24137,7 +24921,21 @@
      "coran": true,
      "explication_fr": "Sourate an-Najm (53), versets 39 à 41. C'est LE verset de l'objection, et le livre l'a cité une première fois à sa page 8, dans la préface. Il revient ici, avec les deux versets qui le suivent, parce que c'est à lui qu'il faut répondre.",
      "_doublon_interne": "Page 8, puis ici, puis page 170.",
-     "audio_fr": "kanz-al-barahin-ch75-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch75-s02-fr.mp3",
+     "coran_refs": [
+      [
+       53,
+       39
+      ],
+      [
+       53,
+       40
+      ],
+      [
+       53,
+       41
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch75-s03",
@@ -24183,9 +24981,15 @@
      "statut": "valide",
      "source": "lot-01-20261211",
      "coran": true,
-     "explication_fr": "Sourate at-Tûr (52), verset 21, et le livre nomme la sourate. L'argument est réel : Dieu y élève une descendance au rang de ses pères, c'est-à-dire qu'Il donne à l'un en considération de l'autre.",
+     "explication_fr": "Sourate at-Tûr (52), verset 21, et le livre nomme la sourate. L'argument est réel : Dieu y élève une descendance au rang de ses pères, c'est-à-dire qu'Il donne à l'un en considération de l'autre.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "_note_typographie": "Le livre abrège par الْآيَةَ et nomme la sourate : (الطُّور).",
-     "audio_fr": "kanz-al-barahin-ch75-s05-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch75-s05-fr.mp3",
+     "coran_refs": [
+      [
+       52,
+       21
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch75-s06",

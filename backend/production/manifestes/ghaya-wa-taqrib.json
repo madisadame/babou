@@ -195,7 +195,13 @@
      "statut": "valide",
      "coran": true,
      "explication_fr": "C'est la formule d'ouverture, qui est aussi le premier verset de la première sourate du Coran : elle n'est donc pas vocalisée par la synthèse.",
-     "audio_fr": "ghaya-wa-taqrib-ch01-s01-fr.mp3"
+     "audio_fr": "ghaya-wa-taqrib-ch01-s01-fr.mp3",
+     "coran_refs": [
+      [
+       1,
+       1
+      ]
+     ]
     },
     {
      "id": "ghaya-wa-taqrib-ch01-s02",
@@ -2051,7 +2057,7 @@
      "arabe": "وَبِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ آيَةٌ مِنْهَا ،",
      "traduction_fr": "— et « Au nom de Dieu, le Tout-Miséricordieux, le Très-Miséricordieux » est un verset de cette sourate —",
      "statut": "valide",
-     "coran": true,
+     "coran": false,
      "explication_fr": "L'auteur glisse ici une précision d'école : chez les chaféites, la basmala est comptée comme le premier verset de la Fātiḥa, et sa récitation fait donc partie du pilier. D'autres écoles ne la comptent pas ainsi et ne la récitent pas à voix haute. Ce segment porte une citation du Coran : il n'est pas synthétisé en arabe, seule sa traduction française est lue.",
      "audio_fr": "ghaya-wa-taqrib-ch17-s02-fr.mp3"
     },
@@ -4556,8 +4562,14 @@
      "traduction_fr": "« Les aumônes ne sont que pour les pauvres, les nécessiteux, ceux qui les recueillent, ceux dont les cœurs sont à gagner, l'affranchissement des captifs, ceux qui sont endettés, la voie de Dieu et le voyageur en chemin. »",
      "statut": "valide",
      "coran": true,
-     "explication_fr": "C'est la première citation du Coran de tout ce matn : le verset 60 de la sourate al-Tawba. L'édition l'encadre de parenthèses, là où elle encadre ses citations ordinaires de deux virgules : la parenthèse marque le Coran, et c'est ainsi que nous avons reconnu le verset. Le matn s'arrête à la huitième catégorie et ne cite pas la fin du verset ; rien n'a été complété.\n\nSur « l'affranchissement des captifs » (وَفِي الرِّقَابِ) : cette catégorie servait à racheter la liberté des personnes réduites en esclavage, et c'était donc, dans son temps, un mécanisme d'émancipation financé par l'aumône. L'esclavage est aboli et pénalement interdit partout, et les juristes contemporains rattachent aujourd'hui cette catégorie à la libération des prisonniers et des personnes retenues contre leur gré. Ce segment porte une citation coranique : il n'est pas synthétisé en arabe, seule sa traduction française est lue.",
-     "audio_fr": "ghaya-wa-taqrib-ch40-s02-fr.mp3"
+     "explication_fr": "C'est la première citation du Coran de tout ce matn : le verset 60 de la sourate al-Tawba. L'édition l'encadre de parenthèses, là où elle encadre ses citations ordinaires de deux virgules : la parenthèse marque le Coran, et c'est ainsi que nous avons reconnu le verset. Le matn s'arrête à la huitième catégorie et ne cite pas la fin du verset ; rien n'a été complété.\n\nSur « l'affranchissement des captifs » (وَفِي الرِّقَابِ) : cette catégorie servait à racheter la liberté des personnes réduites en esclavage, et c'était donc, dans son temps, un mécanisme d'émancipation financé par l'aumône. L'esclavage est aboli et pénalement interdit partout, et les juristes contemporains rattachent aujourd'hui cette catégorie à la libération des prisonniers et des personnes retenues contre leur gré. Ce segment porte une citation coranique : il n'est pas synthétisé en arabe, seule sa traduction française est lue.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
+     "audio_fr": "ghaya-wa-taqrib-ch40-s02-fr.mp3",
+     "coran_refs": [
+      [
+       9,
+       60
+      ]
+     ]
     },
     {
      "id": "ghaya-wa-taqrib-ch40-s03",

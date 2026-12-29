@@ -26,64 +26,114 @@
     {
      "id": "la-revelation-le-debut-de-la-transmissio-h389e-kebpx",
      "position": 1,
-     "arabe": "Coran — Sourate Al-'Alaq (96), versets 1 à 5\nاقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ\nخَلَقَ الْإِنسَانَ مِنْ عَلَقٍ\nاقْرَأْ وَرَبُّكَ الْأَكْرَمُ\nالَّذِي عَلَّمَ بِالْقَلَمِ\nعَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ",
-     "traduction_fr": "Coran — Sourate Al-'Alaq (96), versets 1 à 5\n« Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Généreux, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »",
+     "arabe": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ\nخَلَقَ الْإِنسَانَ مِنْ عَلَقٍ\nاقْرَأْ وَرَبُّكَ الْأَكْرَمُ\nالَّذِي عَلَّمَ بِالْقَلَمِ\nعَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ",
+     "traduction_fr": "« Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Ton Seigneur est le Très Généreux, qui a enseigné par la plume, a enseigné à l'homme ce qu'il ne savait pas. »",
      "explication_fr": "Ces versets sont les premiers révélés au Prophète Muhammad ﷺ. Ils marquent le début de la Révélation du Coran. Allah commence par le mot « Lis », montrant ainsi l'importance de la science et de la transmission du savoir.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-'Alaq (96), versets 1 à 5 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "la-revelation-le-debut-de-la-transmissio-h389e-kebpx-fr.mp3"
+     "audio_fr": "la-revelation-le-debut-de-la-transmissio-h389e-kebpx-fr.mp3",
+     "coran_refs": [
+      [
+       96,
+       1
+      ],
+      [
+       96,
+       2
+      ],
+      [
+       96,
+       3
+      ],
+      [
+       96,
+       4
+      ],
+      [
+       96,
+       5
+      ]
+     ]
     },
     {
      "id": "la-revelation-le-debut-de-la-transmissio-h389e-335rt",
      "position": 2,
-     "arabe": "Coran — Sourate An-Najm (53), versets 3 et 4\nوَمَا يَنطِقُ عَنِ الْهَوَىٰ\nإِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ",
-     "traduction_fr": "Coran — Sourate An-Najm (53), versets 3 et 4\n« Il ne parle pas sous l'effet de la passion. Ce n'est rien d'autre qu'une révélation inspirée. »",
+     "arabe": "وَمَا يَنطِقُ عَنِ الْهَوَىٰ\nإِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ",
+     "traduction_fr": "« Il ne parle pas sous l'effet de la passion. Ce n'est rien d'autre qu'une révélation inspirée. »",
      "explication_fr": "Le Prophète ﷺ ne transmettait pas la religion selon son opinion personnelle. Lorsqu'il enseignait la religion par révélation, il transmettait ce qu'Allah lui avait révélé. C'est pour cette raison que les musulmans accordent une grande importance à la Sunna authentique.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Najm (53), versets 3 et 4 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "la-revelation-le-debut-de-la-transmissio-h389e-335rt-fr.mp3"
+     "audio_fr": "la-revelation-le-debut-de-la-transmissio-h389e-335rt-fr.mp3",
+     "coran_refs": [
+      [
+       53,
+       3
+      ],
+      [
+       53,
+       4
+      ]
+     ]
     },
     {
      "id": "la-revelation-le-debut-de-la-transmissio-h389e-pzdro",
      "position": 3,
-     "arabe": "Coran — Sourate Al-Mâ'idah (5), verset 67\nيَا أَيُّهَا الرَّسُولُ بَلِّغْ مَا أُنزِلَ إِلَيْكَ مِن رَّبِّكَ",
-     "traduction_fr": "Coran — Sourate Al-Mâ'idah (5), verset 67\n« Ô Messager ! Transmets ce qui t'a été révélé de la part de ton Seigneur. »",
-     "explication_fr": "La mission du Prophète ﷺ était de transmettre fidèlement la Révélation. Il n'avait pas le droit de la modifier ni d'en cacher une partie. Son rôle était d'enseigner le message reçu d'Allah.",
+     "arabe": "يَا أَيُّهَا الرَّسُولُ بَلِّغْ مَا أُنزِلَ إِلَيْكَ مِن رَّبِّكَ",
+     "traduction_fr": "« Ô Messager ! Transmets ce qui t'a été révélé de la part de ton Seigneur. »",
+     "explication_fr": "La mission du Prophète ﷺ était de transmettre fidèlement la Révélation. Il n'avait pas le droit de la modifier ni d'en cacher une partie. Son rôle était d'enseigner le message reçu d'Allah.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Mâ'idah (5), verset 67 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "la-revelation-le-debut-de-la-transmissio-h389e-pzdro-fr.mp3"
+     "audio_fr": "la-revelation-le-debut-de-la-transmissio-h389e-pzdro-fr.mp3",
+     "coran_refs": [
+      [
+       5,
+       67
+      ]
+     ]
     },
     {
      "id": "la-revelation-le-debut-de-la-transmissio-h389e-aolf3",
      "position": 4,
-     "arabe": "Coran — Sourate An-Naḥl (16), verset 44\nوَأَنزَلْنَا إِلَيْكَ الذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ",
-     "traduction_fr": "Coran — Sourate An-Naḥl (16), verset 44\n« Et Nous avons fait descendre vers toi le Rappel afin que tu expliques clairement aux gens ce qui a été révélé pour eux. »",
-     "explication_fr": "Le Coran indique que le Prophète ﷺ n'était pas seulement chargé de réciter le Coran. Il devait également l'expliquer afin que les musulmans comprennent comment appliquer ses enseignements dans leur vie quotidienne. C'est l'une des raisons pour lesquelles la Sunna occupe une place essentielle dans l'islam.",
+     "arabe": "وَأَنزَلْنَا إِلَيْكَ الذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ",
+     "traduction_fr": "« Et Nous avons fait descendre vers toi le Rappel afin que tu expliques clairement aux gens ce qui a été révélé pour eux. »",
+     "explication_fr": "Le Coran indique que le Prophète ﷺ n'était pas seulement chargé de réciter le Coran. Il devait également l'expliquer afin que les musulmans comprennent comment appliquer ses enseignements dans leur vie quotidienne. C'est l'une des raisons pour lesquelles la Sunna occupe une place essentielle dans l'islam.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Naḥl (16), verset 44 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
      "audio_fr": "la-revelation-le-debut-de-la-transmissio-h389e-aolf3-fr.mp3",
-     "traduction_fr_prononciation": "Coran — Sourate An-Nahl (16), verset 44\n« Et Nous avons fait descendre vers toi le Rappel afin que tu expliques clairement aux gens ce qui a été révélé pour eux. »"
+     "traduction_fr_prononciation": "Coran — Sourate An-Nahl (16), verset 44\n« Et Nous avons fait descendre vers toi le Rappel afin que tu expliques clairement aux gens ce qui a été révélé pour eux. »",
+     "coran_refs": [
+      [
+       16,
+       44
+      ]
+     ]
     },
     {
      "id": "la-revelation-le-debut-de-la-transmissio-h389e-jqng0",
      "position": 5,
-     "arabe": "Coran — Sourate Al-Aḥzâb (33), verset 21\nلَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ لِّمَن كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيرًا",
-     "traduction_fr": "Coran — Sourate Al-Aḥzâb (33), verset 21\n« En effet, vous avez dans le Messager d'Allah un excellent modèle à suivre, pour quiconque espère en Allah et au Jour dernier et invoque Allah fréquemment. »",
+     "arabe": "لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ لِّمَن كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيرًا",
+     "traduction_fr": "« En effet, vous avez dans le Messager d'Allah un excellent modèle à suivre, pour quiconque espère en Allah et au Jour dernier et invoque Allah fréquemment. »",
      "explication_fr": "Le Prophète ﷺ est le premier exemple pour les musulmans. Les Compagnons ont appris directement de lui, puis ils ont transmis ce qu'ils avaient vu et entendu aux générations suivantes.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Aḥzâb (33), verset 21 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
      "audio_fr": "la-revelation-le-debut-de-la-transmissio-h389e-jqng0-fr.mp3",
-     "traduction_fr_prononciation": "Coran — Sourate Al-Ahzâb (33), verset 21\n« En effet, vous avez dans le Messager d'Allah un excellent modèle à suivre, pour quiconque espère en Allah et au Jour dernier et invoque Allah fréquemment. »"
+     "traduction_fr_prononciation": "Coran — Sourate Al-Ahzâb (33), verset 21\n« En effet, vous avez dans le Messager d'Allah un excellent modèle à suivre, pour quiconque espère en Allah et au Jour dernier et invoque Allah fréquemment. »",
+     "coran_refs": [
+      [
+       33,
+       21
+      ]
+     ]
     },
     {
      "id": "la-revelation-le-debut-de-la-transmissio-h389e-l5tle",
@@ -213,39 +263,73 @@
     {
      "id": "la-preservation-du-coran-7meyi-ipm7x",
      "position": 1,
-     "arabe": "Coran — Sourate Al-Ḥijr (15), verset 9\nإِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ",
-     "traduction_fr": "Coran — Sourate Al-Ḥijr (15), verset 9\n« En vérité, c'est Nous qui avons fait descendre le Rappel (le Coran), et c'est Nous qui en sommes les gardiens. »",
+     "arabe": "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ",
+     "traduction_fr": "« En vérité, c'est Nous qui avons fait descendre le Rappel (le Coran), et c'est Nous qui en sommes les gardiens. »",
      "explication_fr": "Allah annonce Lui-même qu'Il préservera le Coran. Les musulmans considèrent ce verset comme la promesse divine que Son Livre sera protégé au fil des générations.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Ḥijr (15), verset 9 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
      "audio_fr": "la-preservation-du-coran-7meyi-ipm7x-fr.mp3",
-     "traduction_fr_prononciation": "Coran — Sourate Al-Hijr (15), verset 9\n« En vérité, c'est Nous qui avons fait descendre le Rappel (le Coran), et c'est Nous qui en sommes les gardiens. »"
+     "traduction_fr_prononciation": "Coran — Sourate Al-Hijr (15), verset 9\n« En vérité, c'est Nous qui avons fait descendre le Rappel (le Coran), et c'est Nous qui en sommes les gardiens. »",
+     "coran_refs": [
+      [
+       15,
+       9
+      ]
+     ]
     },
     {
      "id": "la-preservation-du-coran-7meyi-xzf8m",
      "position": 2,
-     "arabe": "Coran — Sourate Al-Qiyâmah (75), versets 16 à 19\nلَا تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ\nإِنَّ عَلَيْنَا جَمْعَهُ وَقُرْآنَهُ\nفَإِذَا قَرَأْنَاهُ فَاتَّبِعْ قُرْآنَهُ\nثُمَّ إِنَّ عَلَيْنَا بَيَانَهُ",
-     "traduction_fr": "Coran — Sourate Al-Qiyâmah (75), versets 16 à 19\n« Ne remue pas ta langue pour hâter sa récitation. Son rassemblement et sa récitation Nous incombent. Lorsque Nous le récitons, suis attentivement sa récitation. Puis il Nous appartient d'en donner l'explication. »",
+     "arabe": "لَا تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ\nإِنَّ عَلَيْنَا جَمْعَهُ وَقُرْآنَهُ\nفَإِذَا قَرَأْنَاهُ فَاتَّبِعْ قُرْآنَهُ\nثُمَّ إِنَّ عَلَيْنَا بَيَانَهُ",
+     "traduction_fr": "« Ne remue pas ta langue pour hâter sa récitation. Son rassemblement et sa récitation Nous incombent. Lorsque Nous le récitons, suis attentivement sa récitation. Puis il Nous appartient d'en donner l'explication. »",
      "explication_fr": "Au début de la Révélation, le Prophète ﷺ craignait d'oublier certains versets. Allah le rassure en lui promettant que le Coran sera parfaitement préservé et qu'Il facilitera sa mémorisation.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Qiyâmah (75), versets 16 à 19 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "la-preservation-du-coran-7meyi-xzf8m-fr.mp3"
+     "audio_fr": "la-preservation-du-coran-7meyi-xzf8m-fr.mp3",
+     "coran_refs": [
+      [
+       75,
+       16
+      ],
+      [
+       75,
+       17
+      ],
+      [
+       75,
+       18
+      ],
+      [
+       75,
+       19
+      ]
+     ]
     },
     {
      "id": "la-preservation-du-coran-7meyi-mjsk6",
      "position": 3,
-     "arabe": "Coran — Sourate Al-Burûj (85), versets 21 et 22\nبَلْ هُوَ قُرْآنٌ مَّجِيدٌ\nفِي لَوْحٍ مَّحْفُوظٍ",
-     "traduction_fr": "Coran — Sourate Al-Burûj (85), versets 21 et 22\n« C'est plutôt un Coran glorieux, inscrit sur une Table préservée. »",
+     "arabe": "بَلْ هُوَ قُرْآنٌ مَّجِيدٌ\nفِي لَوْحٍ مَّحْفُوظٍ",
+     "traduction_fr": "« C'est plutôt un Coran glorieux, inscrit sur une Table préservée. »",
      "explication_fr": "Le Coran est une révélation préservée auprès d'Allah. Les musulmans croient que ce Livre est protégé avant même sa révélation aux hommes.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Burûj (85), versets 21 et 22 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "la-preservation-du-coran-7meyi-mjsk6-fr.mp3"
+     "audio_fr": "la-preservation-du-coran-7meyi-mjsk6-fr.mp3",
+     "coran_refs": [
+      [
+       85,
+       21
+      ],
+      [
+       85,
+       22
+      ]
+     ]
     },
     {
      "id": "la-preservation-du-coran-7meyi-t5z4n",
@@ -272,14 +356,20 @@
     {
      "id": "la-preservation-du-coran-7meyi-dqmi1",
      "position": 6,
-     "arabe": "Coran — Sourate Al-Qamar (54), verset 17\nوَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
-     "traduction_fr": "Coran — Sourate Al-Qamar (54), verset 17\n« Nous avons certes facilité le Coran pour qu'il soit retenu. Y a-t-il quelqu'un pour réfléchir ? »",
+     "arabe": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
+     "traduction_fr": "« Nous avons certes facilité le Coran pour qu'il soit retenu. Y a-t-il quelqu'un pour réfléchir ? »",
      "explication_fr": "Depuis l'époque du Prophète ﷺ jusqu'à aujourd'hui, des millions de musulmans apprennent le Coran par cœur. Cette mémorisation constitue l'un des moyens par lesquels Allah préserve Son Livre.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Qamar (54), verset 17 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "la-preservation-du-coran-7meyi-dqmi1-fr.mp3"
+     "audio_fr": "la-preservation-du-coran-7meyi-dqmi1-fr.mp3",
+     "coran_refs": [
+      [
+       54,
+       17
+      ]
+     ]
     },
     {
      "id": "la-preservation-du-coran-7meyi-6kn1m",
@@ -409,27 +499,39 @@
     {
      "id": "la-transmission-de-la-sunna-0q8bg-oph5j",
      "position": 1,
-     "arabe": "Coran — Sourate An-Naḥl (16), verset 44\nوَأَنزَلْنَا إِلَيْكَ الذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ",
-     "traduction_fr": "Coran — Sourate An-Naḥl (16), verset 44\n« Et Nous avons fait descendre vers toi le Rappel afin que tu expliques clairement aux gens ce qui a été révélé pour eux. »",
-     "explication_fr": "Le Prophète ﷺ n'avait pas seulement pour mission de transmettre le Coran. Allah lui a également confié la mission d'en expliquer le sens et la mise en pratique. Cette explication est appelée la Sunna.",
+     "arabe": "وَأَنزَلْنَا إِلَيْكَ الذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ",
+     "traduction_fr": "« Et Nous avons fait descendre vers toi le Rappel afin que tu expliques clairement aux gens ce qui a été révélé pour eux. »",
+     "explication_fr": "Le Prophète ﷺ n'avait pas seulement pour mission de transmettre le Coran. Allah lui a également confié la mission d'en expliquer le sens et la mise en pratique. Cette explication est appelée la Sunna.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Naḥl (16), verset 44 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
      "audio_fr": "la-transmission-de-la-sunna-0q8bg-oph5j-fr.mp3",
-     "traduction_fr_prononciation": "Coran — Sourate An-Nahl (16), verset 44\n« Et Nous avons fait descendre vers toi le Rappel afin que tu expliques clairement aux gens ce qui a été révélé pour eux. »"
+     "traduction_fr_prononciation": "Coran — Sourate An-Nahl (16), verset 44\n« Et Nous avons fait descendre vers toi le Rappel afin que tu expliques clairement aux gens ce qui a été révélé pour eux. »",
+     "coran_refs": [
+      [
+       16,
+       44
+      ]
+     ]
     },
     {
      "id": "la-transmission-de-la-sunna-0q8bg-afft5",
      "position": 2,
-     "arabe": "Coran — Sourate Al-Hashr (59), verset 7\nوَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا",
-     "traduction_fr": "Coran — Sourate Al-Hashr (59), verset 7\n« Prenez ce que le Messager vous donne et abstenez-vous de ce qu'il vous interdit. »",
+     "arabe": "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا",
+     "traduction_fr": "« Prenez ce que le Messager vous donne et abstenez-vous de ce qu'il vous interdit. »",
      "explication_fr": "Ce verset montre que les musulmans doivent suivre les enseignements authentiques du Prophète ﷺ. Pour cela, il fallait préserver fidèlement ses paroles et ses actes.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Hashr (59), verset 7 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "la-transmission-de-la-sunna-0q8bg-afft5-fr.mp3"
+     "audio_fr": "la-transmission-de-la-sunna-0q8bg-afft5-fr.mp3",
+     "coran_refs": [
+      [
+       59,
+       7
+      ]
+     ]
     },
     {
      "id": "la-transmission-de-la-sunna-0q8bg-r76e2",
@@ -608,28 +710,40 @@
     {
      "id": "les-compagnons-les-premiers-transmetteur-oq3r5-r9ko2",
      "position": 1,
-     "arabe": "Coran — Sourate At-Tawbah (9), verset 100\nوَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنصَارِ وَالَّذِينَ اتَّبَعُوهُم بِإِحْسَانٍ رَّضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ...",
-     "traduction_fr": "Coran — Sourate At-Tawbah (9), verset 100\n« Les tout premiers parmi les Émigrés (Muhâjirûn) et les Auxiliaires (Anṣâr), ainsi que ceux qui les ont suivis avec excellence, Allah les agrée et ils L'agréent... »",
-     "explication_fr": "Allah fait l'éloge des premiers musulmans qui ont accompagné le Prophète ﷺ. Ils ont appris directement de lui et ont consacré leur vie à transmettre la religion.",
+     "arabe": "وَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنصَارِ وَالَّذِينَ اتَّبَعُوهُم بِإِحْسَانٍ رَّضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ...",
+     "traduction_fr": "« Les tout premiers parmi les Émigrés (Muhâjirûn) et les Auxiliaires (Anṣâr), ainsi que ceux qui les ont suivis avec excellence, Allah les agrée et ils L'agréent... »",
+     "explication_fr": "Allah fait l'éloge des premiers musulmans qui ont accompagné le Prophète ﷺ. Ils ont appris directement de lui et ont consacré leur vie à transmettre la religion.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate At-Tawbah (9), verset 100 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
      "audio_fr": "les-compagnons-les-premiers-transmetteur-oq3r5-r9ko2-fr.mp3",
-     "traduction_fr_prononciation": "Coran — Sourate At-Tawbah (9), verset 100\n« Les tout premiers parmi les Émigrés (Muhâjirûn) et les Auxiliaires (Ansâr), ainsi que ceux qui les ont suivis avec excellence, Allah les agrée et ils L'agréent... »"
+     "traduction_fr_prononciation": "Coran — Sourate At-Tawbah (9), verset 100\n« Les tout premiers parmi les Émigrés (Muhâjirûn) et les Auxiliaires (Ansâr), ainsi que ceux qui les ont suivis avec excellence, Allah les agrée et ils L'agréent... »",
+     "coran_refs": [
+      [
+       9,
+       100
+      ]
+     ]
     },
     {
      "id": "les-compagnons-les-premiers-transmetteur-oq3r5-vk4i9",
      "position": 2,
-     "arabe": "Coran — Sourate Al-Fatḥ (48), verset 29\nمُّحَمَّدٌ رَّسُولُ اللَّهِ ۚ وَالَّذِينَ مَعَهُ أَشِدَّاءُ عَلَى الْكُفَّارِ رُحَمَاءُ بَيْنَهُمْ...",
-     "traduction_fr": "Coran — Sourate Al-Fatḥ (48), verset 29\n« Muhammad est le Messager d'Allah. Ceux qui sont avec lui sont fermes envers les ennemis et miséricordieux entre eux... »",
+     "arabe": "مُّحَمَّدٌ رَّسُولُ اللَّهِ ۚ وَالَّذِينَ مَعَهُ أَشِدَّاءُ عَلَى الْكُفَّارِ رُحَمَاءُ بَيْنَهُمْ...",
+     "traduction_fr": "« Muhammad est le Messager d'Allah. Ceux qui sont avec lui sont fermes envers les ennemis et miséricordieux entre eux... »",
      "explication_fr": "Ce verset décrit les qualités des Compagnons. Ils ont vécu auprès du Prophète ﷺ, observé son comportement et mis ses enseignements en pratique avant de les transmettre aux autres musulmans.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Al-Fatḥ (48), verset 29 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
      "audio_fr": "les-compagnons-les-premiers-transmetteur-oq3r5-vk4i9-fr.mp3",
-     "traduction_fr_prononciation": "Coran — Sourate Al-Fath (48), verset 29\n« Muhammad est le Messager d'Allah. Ceux qui sont avec lui sont fermes envers les ennemis et miséricordieux entre eux... »"
+     "traduction_fr_prononciation": "Coran — Sourate Al-Fath (48), verset 29\n« Muhammad est le Messager d'Allah. Ceux qui sont avec lui sont fermes envers les ennemis et miséricordieux entre eux... »",
+     "coran_refs": [
+      [
+       48,
+       29
+      ]
+     ]
     },
     {
      "id": "les-compagnons-les-premiers-transmetteur-oq3r5-f3bd6",
@@ -664,15 +778,21 @@
     {
      "id": "les-compagnons-les-premiers-transmetteur-oq3r5-fasjq",
      "position": 6,
-     "arabe": "Coran — Sourate An-Naḥl (16), verset 43\nفَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
-     "traduction_fr": "Coran — Sourate An-Naḥl (16), verset 43\n« Interrogez les gens du rappel si vous ne savez pas. »",
-     "explication_fr": "Dès l'époque des Compagnons, les musulmans demandaient des explications à ceux qui avaient davantage de connaissances. Cette manière d'apprendre auprès de personnes qualifiées s'est poursuivie de génération en génération.",
+     "arabe": "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+     "traduction_fr": "« Interrogez les gens du rappel si vous ne savez pas. »",
+     "explication_fr": "Dès l'époque des Compagnons, les musulmans demandaient des explications à ceux qui avaient davantage de connaissances. Cette manière d'apprendre auprès de personnes qualifiées s'est poursuivie de génération en génération.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Naḥl (16), verset 43 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
      "audio_fr": "les-compagnons-les-premiers-transmetteur-oq3r5-fasjq-fr.mp3",
-     "traduction_fr_prononciation": "Coran — Sourate An-Nahl (16), verset 43\n« Interrogez les gens du rappel si vous ne savez pas. »"
+     "traduction_fr_prononciation": "Coran — Sourate An-Nahl (16), verset 43\n« Interrogez les gens du rappel si vous ne savez pas. »",
+     "coran_refs": [
+      [
+       16,
+       43
+      ]
+     ]
     },
     {
      "id": "les-compagnons-les-premiers-transmetteur-oq3r5-7jkk6",
@@ -831,14 +951,20 @@
     {
      "id": "les-tabi-in-la-transmission-continue-f2u9w-hg4f4",
      "position": 3,
-     "arabe": "Coran — Sourate At-Tawbah (9), verset 122\nفَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْهِمْ",
-     "traduction_fr": "Coran — Sourate At-Tawbah (9), verset 122\n« Pourquoi, de chaque groupe, quelques-uns ne partiraient-ils pas pour acquérir une connaissance approfondie de la religion afin d'instruire leur peuple lorsqu'ils reviendront vers eux ? »",
-     "explication_fr": "Ce verset montre que tous les musulmans n'ont pas besoin de devenir savants.\n\nUne partie de la communauté se consacre à l'étude approfondie de la religion afin de transmettre ensuite ce savoir aux autres.\n\nLes Tâbi'în ont accompli cette mission en étudiant auprès des Compagnons.",
+     "arabe": "فَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْهِمْ",
+     "traduction_fr": "« Pourquoi, de chaque groupe, quelques-uns ne partiraient-ils pas pour acquérir une connaissance approfondie de la religion afin d'instruire leur peuple lorsqu'ils reviendront vers eux ? »",
+     "explication_fr": "Ce verset montre que tous les musulmans n'ont pas besoin de devenir savants.\n\nUne partie de la communauté se consacre à l'étude approfondie de la religion afin de transmettre ensuite ce savoir aux autres.\n\nLes Tâbi'în ont accompli cette mission en étudiant auprès des Compagnons.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate At-Tawbah (9), verset 122 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "les-tabi-in-la-transmission-continue-f2u9w-hg4f4-fr.mp3"
+     "audio_fr": "les-tabi-in-la-transmission-continue-f2u9w-hg4f4-fr.mp3",
+     "coran_refs": [
+      [
+       9,
+       122
+      ]
+     ]
     },
     {
      "id": "les-tabi-in-la-transmission-continue-f2u9w-jqlk5",
@@ -995,14 +1121,20 @@
     {
      "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-jzr9n",
      "position": 1,
-     "arabe": "Coran — Sourate An-Nisâ' (4), verset 59\nيَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ ۖ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ",
-     "traduction_fr": "Coran — Sourate An-Nisâ' (4), verset 59\n« Ô vous qui avez cru ! Obéissez à Allah, obéissez au Messager et à ceux d'entre vous qui détiennent l'autorité. Puis, si vous divergez en quoi que ce soit, renvoyez-le à Allah et au Messager. »",
-     "explication_fr": "Ce verset rappelle que le Coran et la Sunna sont les références de tous les musulmans. Lorsque les savants cherchaient à résoudre une question religieuse, ils commençaient toujours par revenir à ces deux sources.",
+     "arabe": "يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ ۖ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ",
+     "traduction_fr": "« Ô vous qui avez cru ! Obéissez à Allah, obéissez au Messager et à ceux d'entre vous qui détiennent l'autorité. Puis, si vous divergez en quoi que ce soit, renvoyez-le à Allah et au Messager. »",
+     "explication_fr": "Ce verset rappelle que le Coran et la Sunna sont les références de tous les musulmans. Lorsque les savants cherchaient à résoudre une question religieuse, ils commençaient toujours par revenir à ces deux sources.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate An-Nisâ' (4), verset 59 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "la-naissance-des-ecoles-juridiques-madha-z1lcv-jzr9n-fr.mp3"
+     "audio_fr": "la-naissance-des-ecoles-juridiques-madha-z1lcv-jzr9n-fr.mp3",
+     "coran_refs": [
+      [
+       4,
+       59
+      ]
+     ]
     },
     {
      "id": "la-naissance-des-ecoles-juridiques-madha-z1lcv-v1rmn",
@@ -1186,27 +1318,39 @@
     {
      "id": "les-grands-savants-et-la-preservation-de-4o2rx-dgmll",
      "position": 1,
-     "arabe": "Coran — Sourate Fâṭir (35), verset 28\nإِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ ۗ إِنَّ اللَّهَ عَزِيزٌ غَفُورٌ",
-     "traduction_fr": "Coran — Sourate Fâṭir (35), verset 28\n« Parmi Ses serviteurs, seuls les savants craignent véritablement Allah. Certes, Allah est Puissant et Pardonneur. »",
-     "explication_fr": "Le Coran montre l'importance de la science. Les savants ne sont pas honorés simplement parce qu'ils connaissent beaucoup de choses, mais parce que leur connaissance les rapproche d'Allah et les pousse à transmettre la vérité.",
+     "arabe": "إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ ۗ إِنَّ اللَّهَ عَزِيزٌ غَفُورٌ",
+     "traduction_fr": "« Parmi Ses serviteurs, seuls les savants craignent véritablement Allah. Certes, Allah est Puissant et Pardonneur. »",
+     "explication_fr": "Le Coran montre l'importance de la science. Les savants ne sont pas honorés simplement parce qu'ils connaissent beaucoup de choses, mais parce que leur connaissance les rapproche d'Allah et les pousse à transmettre la vérité.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Fâṭir (35), verset 28 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
      "audio_fr": "les-grands-savants-et-la-preservation-de-4o2rx-dgmll-fr.mp3",
-     "traduction_fr_prononciation": "Coran — Sourate Fâtir (35), verset 28\n« Parmi Ses serviteurs, seuls les savants craignent véritablement Allah. Certes, Allah est Puissant et Pardonneur. »"
+     "traduction_fr_prononciation": "Coran — Sourate Fâtir (35), verset 28\n« Parmi Ses serviteurs, seuls les savants craignent véritablement Allah. Certes, Allah est Puissant et Pardonneur. »",
+     "coran_refs": [
+      [
+       35,
+       28
+      ]
+     ]
     },
     {
      "id": "les-grands-savants-et-la-preservation-de-4o2rx-oob08",
      "position": 2,
-     "arabe": "Coran — Sourate Az-Zumar (39), verset 9\nقُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ",
-     "traduction_fr": "Coran — Sourate Az-Zumar (39), verset 9\n« Dis : Ceux qui savent sont-ils égaux à ceux qui ne savent pas ? »",
-     "explication_fr": "Allah rappelle que la science a une grande valeur. C'est pourquoi les musulmans ont toujours cherché à apprendre auprès de personnes reconnues pour leur savoir et leur piété.",
+     "arabe": "قُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ",
+     "traduction_fr": "« Dis : Ceux qui savent sont-ils égaux à ceux qui ne savent pas ? »",
+     "explication_fr": "Allah rappelle que la science a une grande valeur. C'est pourquoi les musulmans ont toujours cherché à apprendre auprès de personnes reconnues pour leur savoir et leur piété.\n\nLa récitation donne le verset entier, dont ce passage est un extrait.",
      "statut": "valide",
      "source": "base",
      "coran": true,
      "_coran": "Citation coranique annoncée par le texte même : « Coran — Sourate Az-Zumar (39), verset 9 ». Aucune synthèse vocale arabe : il faut une récitation authentique aux droits vérifiés. La traduction française, elle, est lue — comme pour les versets du premier livre.",
-     "audio_fr": "les-grands-savants-et-la-preservation-de-4o2rx-oob08-fr.mp3"
+     "audio_fr": "les-grands-savants-et-la-preservation-de-4o2rx-oob08-fr.mp3",
+     "coran_refs": [
+      [
+       39,
+       9
+      ]
+     ]
     },
     {
      "id": "les-grands-savants-et-la-preservation-de-4o2rx-3m34a",

@@ -78,11 +78,37 @@ const publie = PUBLIER;
 const urlPublique = (chemin) => `${URL_PROJET}/storage/v1/object/public/${BUCKET}/${chemin}`;
 const TYPES = { mp3: 'audio/mpeg', m4a: 'audio/mp4', wav: 'audio/wav', ogg: 'audio/ogg',
                 png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp' };
-let televerses = 0, deja = 0;
+let televerses = 0, deja = 0, reutilises = 0;
+
+// Ce qui est déjà en place, avec la même taille, n'est pas renvoyé. Les
+// chemins étant déterministes, un fichier inchangé est déjà à son adresse :
+// le renvoyer coûterait plus de mille requêtes sur un gros livre, pour rien.
+// La liste est demandée une fois par préfixe, puis gardée.
+const dejaLa = new Map();
+async function inventaire(prefixe) {
+  if (dejaLa.has(prefixe)) return dejaLa.get(prefixe);
+  const vus = new Map();
+  for (let page = 0; ; page++) {
+    const r = await fetch(`${URL_PROJET}/storage/v1/object/list/${BUCKET}`, {
+      method: 'POST',
+      headers: { apikey: cle, Authorization: `Bearer ${cle}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ prefix: prefixe, limit: 1000, offset: page * 1000 }),
+    });
+    if (!r.ok) break;              // en cas de doute, on téléverse : jamais l'inverse
+    const lot = await r.json();
+    for (const o of lot) vus.set(o.name, Number(o.metadata?.size ?? -1));
+    if (lot.length < 1000) break;
+  }
+  dejaLa.set(prefixe, vus);
+  return vus;
+}
 
 async function televerser(fichierLocal, chemin) {
   const octets = await readFile(fichierLocal);
   if (!octets.length) throw new Error(`fichier vide : ${fichierLocal}`);
+  const coupe = chemin.lastIndexOf('/');
+  const vus = await inventaire(chemin.slice(0, coupe));
+  if (vus.get(chemin.slice(coupe + 1)) === octets.length) { reutilises++; return urlPublique(chemin); }
   const ext = path.extname(fichierLocal).slice(1).toLowerCase();
   const r = await fetch(`${URL_PROJET}/storage/v1/object/${BUCKET}/${chemin}`, {
     method: 'POST',
@@ -98,6 +124,17 @@ async function televerser(fichierLocal, chemin) {
 // Chemins déterministes, à la différence des noms aléatoires de l'espace
 // d'administration : c'est ce qui rend l'import rejouable sans doublon.
 const cheminAudio = (segmentId, suffixe, ext) => `audio/${slug}/${segmentId}-${suffixe}.${ext}`;
+
+// Récitations coraniques : la bibliothèque centrale, jamais une copie. Un
+// segment qui porte « coran_refs » reçoit l'adresse du fichier déjà en place
+// sous coran/<récitant>/, téléversé une fois pour toute la collection par
+// televerser-coran.mjs. Deux segments qui citent le même verset partagent donc
+// le même fichier, et un verset cité par trois livres ne pèse qu'une fois.
+const RECITANT = 'ghamdi';
+const num = ([s, v]) => `${String(s).padStart(3, '0')}${String(v).padStart(3, '0')}`;
+const cheminRecitation = (refs) => (refs.length === 1
+  ? `coran/${RECITANT}/${num(refs[0])}.mp3`
+  : `coran/${RECITANT}/suites/${num(refs[0])}-${num(refs[refs.length - 1])}.mp3`);
 const cheminCouverture = (ext) => `covers/${slug}.${ext}`;
 
 // ------------------------------------------------- état de publication réel
@@ -171,10 +208,14 @@ for (const ch of chapitres) {
     if (AVEC_AUDIO) {
       // Les colonnes audio ne sont touchées qu'avec --audio : sans ce drapeau,
       // un import ne peut pas effacer une URL déjà en base.
-      r.audio_url = s.audio_arabe
-        ? await televerser(path.join(DOSSIER, 'audio', s.audio_arabe),
-            cheminAudio(s.id, 'ar', path.extname(s.audio_arabe).slice(1).toLowerCase()))
-        : null;
+      // Un passage coranique n'est jamais synthétisé ni recopié : il pointe
+      // vers la récitation de la bibliothèque, à son unique adresse.
+      r.audio_url = s.coran_refs?.length
+        ? urlPublique(cheminRecitation(s.coran_refs))
+        : s.audio_arabe
+          ? await televerser(path.join(DOSSIER, 'audio', s.audio_arabe),
+              cheminAudio(s.id, 'ar', path.extname(s.audio_arabe).slice(1).toLowerCase()))
+          : null;
       r.translation_audio_fr = s.audio_fr
         ? await televerser(path.join(DOSSIER, 'audio', s.audio_fr),
             cheminAudio(s.id, 'fr', path.extname(s.audio_fr).slice(1).toLowerCase()))
@@ -350,7 +391,9 @@ for (const table of ORDRE) {
 await ecrireJson(JOURNAL, { version: 2, livre: slug, date: new Date().toISOString(), base: URL_PROJET, publie, empreintes });
 
 console.log(vert(`\n✅ Import terminé.`));
-console.log(`   ${aEcrire} ligne(s) écrite(s) · ${televerses} fichier(s) téléversé(s)${deja ? ` · ${deja} déjà présent(s)` : ''}`);
+console.log(`   ${aEcrire} ligne(s) écrite(s) · ${televerses} fichier(s) téléversé(s)`
+  + (reutilises ? ` · ${reutilises} déjà en place, non renvoyé(s)` : '')
+  + (deja ? ` · ${deja} déjà présent(s)` : ''));
 // Dire la vérité sur ce que les lecteurs voient, et non ce que les drapeaux
 // demandaient. Sans --publier, ce message annonçait « Contenu en BROUILLON —
 // visible des seuls administrateurs » même quand le livre était DÉJÀ publié et
