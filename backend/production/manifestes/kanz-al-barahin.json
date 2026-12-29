@@ -6794,7 +6794,25 @@
      "explication_fr": "Sourate al-Ikhlâs (112), première des trois récitations. La khatma s'ouvre en récitant trois fois cette sourate : une tradition bien établie veut qu'elle vaille, en récompense, le tiers du Coran, de sorte que trois fois la valent tout entier. C'est ce qui permet d'appeler khatma — « lecture complète » — une séance qui ne lit pas tout le Livre. Le livre imprime la basmala sur une ligne de rubrique avant chaque sourate. Elle est rendue ici dans le passage coranique, car l'école shâfiʿite la compte comme le premier verset de chaque sourate et la récite.",
      "_note_segmentation": "Récitation à cheval sur les pages 28 et 29.",
      "_doublon_liturgique": null,
-     "audio_fr": "kanz-al-barahin-ch15-s01-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch15-s01-fr.mp3",
+     "coran_refs": [
+      [
+       112,
+       1
+      ],
+      [
+       112,
+       2
+      ],
+      [
+       112,
+       3
+      ],
+      [
+       112,
+       4
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch15-s02",
@@ -6808,7 +6826,25 @@
      "explication_fr": "Sourate al-Ikhlâs (112), deuxième des trois récitations. Le livre imprime la basmala sur une ligne de rubrique avant chaque sourate. Elle est rendue ici dans le passage coranique, car l'école shâfiʿite la compte comme le premier verset de chaque sourate et la récite.",
      "_note_segmentation": null,
      "_doublon_liturgique": "Même texte que la récitation précédente : le rite la redemande. Segment coranique, donc silencieux.",
-     "audio_fr": "kanz-al-barahin-ch15-s02-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch15-s02-fr.mp3",
+     "coran_refs": [
+      [
+       112,
+       1
+      ],
+      [
+       112,
+       2
+      ],
+      [
+       112,
+       3
+      ],
+      [
+       112,
+       4
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch15-s03",
@@ -6822,7 +6858,25 @@
      "explication_fr": "Sourate al-Ikhlâs (112), troisième des trois récitations. Le livre imprime la basmala sur une ligne de rubrique avant chaque sourate. Elle est rendue ici dans le passage coranique, car l'école shâfiʿite la compte comme le premier verset de chaque sourate et la récite.",
      "_note_segmentation": null,
      "_doublon_liturgique": "Même texte que la récitation précédente : le rite la redemande. Segment coranique, donc silencieux.",
-     "audio_fr": "kanz-al-barahin-ch15-s03-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch15-s03-fr.mp3",
+     "coran_refs": [
+      [
+       112,
+       1
+      ],
+      [
+       112,
+       2
+      ],
+      [
+       112,
+       3
+      ],
+      [
+       112,
+       4
+      ]
+     ]
     },
     {
      "id": "kanz-al-barahin-ch15-s04",

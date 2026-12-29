@@ -3029,7 +3029,37 @@
      "coran": true,
      "_decision_coran": "DÉCISION DU PROPRIÉTAIRE, 09/12/2026 : « Garde-les sans voix, comme les versets du premier livre. » Passage coranique : pas de voix arabe de synthèse. Il attend une récitation authentique aux droits vérifiés. L'audio français de la traduction est produit — c'est une traduction, pas une récitation. Ne pas rouvrir sans un nouvel accord du propriétaire.",
      "audio_fr": "safinat-as-salat-ch11-s05-fr.mp3",
-     "_duree_audio_fr": 24.8
+     "_duree_audio_fr": 24.8,
+     "coran_refs": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       7
+      ]
+     ]
     },
     {
      "id": "safinat-as-salat-ch11-s06",
