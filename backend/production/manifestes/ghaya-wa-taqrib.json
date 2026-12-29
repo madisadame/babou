@@ -2059,7 +2059,11 @@
      "statut": "valide",
      "coran": false,
      "explication_fr": "L'auteur glisse ici une précision d'école : chez les chaféites, la basmala est comptée comme le premier verset de la Fātiḥa, et sa récitation fait donc partie du pilier. D'autres écoles ne la comptent pas ainsi et ne la récitent pas à voix haute. Ce segment porte une citation du Coran : il n'est pas synthétisé en arabe, seule sa traduction française est lue.",
-     "audio_fr": "ghaya-wa-taqrib-ch17-s02-fr.mp3"
+     "audio_fr": "ghaya-wa-taqrib-ch17-s02-fr.mp3",
+     "audio_arabe": "ghaya-wa-taqrib-ch17-s02-ar.mp3",
+     "moteur_audio_arabe": "clartts",
+     "score_audio_arabe": 1.0,
+     "debit_audio_arabe": 1.45
     },
     {
      "id": "ghaya-wa-taqrib-ch17-s03",

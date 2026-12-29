@@ -3623,7 +3623,8 @@
      "_decision_coran": "DÉCISION DU PROPRIÉTAIRE, 09/12/2026 : « Garde-les sans voix, comme les versets du premier livre. » Ce segment cite la Fâtiha mot à mot. Pas de voix arabe de synthèse : il attend une récitation authentique aux droits vérifiés. L'audio français de la traduction, lui, est produit — c'est une traduction, pas une récitation. Ne pas rouvrir sans son accord.",
      "audio_fr": "safinat-an-naja-ch15-s01-fr.mp3",
      "_duree_audio_fr": 31.2,
-     "_note_audio_fr": "20% à la relecture, sous le seuil de 80 %. Entendu : « Les redoublements de la Fatiha sont 14. sur le dad et sur le lame. ». CONTRÔLE DE TRONCATURE, 10/12/2026 : 580 caractères en 31.2 s, soit 18.6 car/s, pour une médiane de 17.4 car/s sur ce livre — NON TRONQUÉ. La note basse vient de la relecture, non de la voix : Whisper écrit les nombres en chiffres là où le texte les écrit en lettres, écorche l'arabe translittéré, et abandonne les longues énumérations de noms de lettres."
+     "_note_audio_fr": "20% à la relecture, sous le seuil de 80 %. Entendu : « Les redoublements de la Fatiha sont 14. sur le dad et sur le lame. ». CONTRÔLE DE TRONCATURE, 10/12/2026 : 580 caractères en 31.2 s, soit 18.6 car/s, pour une médiane de 17.4 car/s sur ce livre — NON TRONQUÉ. La note basse vient de la relecture, non de la voix : Whisper écrit les nombres en chiffres là où le texte les écrit en lettres, écorche l'arabe translittéré, et abandonne les longues énumérations de noms de lettres.",
+     "_voix_arabe_en_attente": "Produite le 30/12/2026, retenue à 0,638 après quatre prises : sous le seuil de 0,80. Le texte énumère les redoublements de la Fâtiha, une liste grammaticale que la réécoute automatique ne sait pas contrôler. L'audio n'est pas posé : ce livre est publié, et un audio douteux n'y a pas sa place. Le fichier attend une écoute dans etat/audios-a-ecouter/safinat-an-naja-ch15-s01-ar-064.mp3."
     }
    ],
    "questions": [

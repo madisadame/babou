@@ -25056,7 +25056,55 @@
      "coran": true,
      "explication_fr": "Quatre versets, et chacun porte : al-Hashr (59), verset 10, où des croyants demandent pardon POUR LES MORTS — c'est le verset qui fonde le livre, et sa quatrième apparition ; Muhammad (47), verset 19, où Dieu ORDONNE au Prophète de demander pardon pour les croyants ; al-Isrâʾ (17), verset 24, où un enfant demande pour ses parents ; et al-Isrâʾ (17), verset 82, sur le Coran comme guérison.\n\nL'ensemble est fort, et il n'a pas besoin de la thèse de l'abrogation : il suffit de constater que le Coran fait demander pour autrui, et ordonne de le faire.",
      "_doublon_interne": "al-Hashr 59:10 : pages 10, 38, 64, 167.",
-     "audio_fr": "kanz-al-barahin-ch75-s06-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch75-s06-fr.mp3",
+     "_citations_coraniques": {
+      "_note": "Relevé documentaire, posé le 30/12/2026. Ce champ n'est JAMAIS écrit en base : l'importateur n'écrit que les colonnes réelles. Le texte du segment n'a pas été touché. Il sert au relecteur et explique pourquoi ce segment n'a pas de récitation.",
+      "citations": [
+       {
+        "refs": [
+         [
+          59,
+          10
+         ]
+        ],
+        "etendue": "fragment de verset",
+        "incipit": "وَالَّذِينَ جَاءُوا مِنْ بَعْدِهِمْ يَقُولُونَ ر"
+       },
+       {
+        "refs": [
+         [
+          47,
+          19
+         ]
+        ],
+        "etendue": "fragment de verset",
+        "incipit": "وَاسْتَغْفِرْ لِذَنْبِكَ وَلِلْمُؤْمِنِينَ وَالْ"
+       },
+       {
+        "refs": [
+         [
+          17,
+          24
+         ]
+        ],
+        "etendue": "fragment de verset",
+        "incipit": "وَقُلْ رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِ"
+       },
+       {
+        "refs": [
+         [
+          17,
+          82
+         ]
+        ],
+        "etendue": "fragment de verset",
+        "incipit": "وَنُنَزِّلُ مِنَ الْقُرْآنِ مَا هُوَ شِفَاءٌ وَر"
+       }
+      ],
+      "versets": 4,
+      "contigus": false,
+      "recitation": "impossible en un seul fichier : les versets cités ne se suivent pas"
+     }
     },
     {
      "id": "kanz-al-barahin-ch75-s07",
@@ -25087,7 +25135,25 @@
      "_doublon_interne": "Septième et dernière citation du verset al-Ahzâb 33:56.",
      "audio_fr": "kanz-al-barahin-ch75-s08-fr.mp3",
      "traduction_fr_prononciation": "Et de même cette parole de Dieu : « En vérité, Dieu et Ses anges prient sur le Prophète. Ô vous qui croyez, priez sur lui et saluez-le d'un salut. » Sache que cet ordre de prier sur le Prophète sallâ Llâhu ʿalayhi wa sallam n'était pas pour les compagnons du Messager de Dieu de son vivant seulement : c'est un ordre donné aux musulmans à perpétuité, jusqu'au Jour de la Résurrection. Et puisque nous savons que le Messager est mort — la récompense de nos prières sur lui lui parvient-elle ? Si la réponse est OUI, alors sache en toute certitude que la récompense de l'acte qu'un homme accomplit pour un autre — vivant ou mort — lui parvient.",
-     "arabe_prononciation": "وَهٰكَذَا قَوْلُهُ تَعَالَى: ﴿إِنَّ اللهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ، يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا﴾. إِعْلَمْ أَنَّ هٰذَا الْأَمْرَ لِلصَّلَاةِ عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَيْسَ لِأَصْحَابِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي زَمَانِ حَيَاتِهِ فَقَطْ، وَلٰكِنَّهُ الْأَمْرُ لِلْمُسْلِمِينَ سَرْمَدًا إِلَى يَوْمِ الْقِيَامَةِ. وَلَمَّا عَرَفْنَا أَنَّ الرَّسُولَ قَدْ مَاتَ، فَهَلْ ثَوَابُ صَلَوَاتِنَا عَلَيْهِ تَصِلُ إِلَيْهِ؟ فَإِذَا كَانَ الْجَوَابُ «نَعَمْ»، فَاعْرِفْ حَقَّ الْمَعْرِفَةِ أَنَّ ثَوَابَ الْعَمَلِ يَعْمَلُهُ الْإِنْسَانُ لِغَيْرِهِ — حَيًّا أَوْ مَيِّتًا — يَصِلُ إِلَيْهِ."
+     "arabe_prononciation": "وَهٰكَذَا قَوْلُهُ تَعَالَى: ﴿إِنَّ اللهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ، يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا﴾. إِعْلَمْ أَنَّ هٰذَا الْأَمْرَ لِلصَّلَاةِ عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَيْسَ لِأَصْحَابِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي زَمَانِ حَيَاتِهِ فَقَطْ، وَلٰكِنَّهُ الْأَمْرُ لِلْمُسْلِمِينَ سَرْمَدًا إِلَى يَوْمِ الْقِيَامَةِ. وَلَمَّا عَرَفْنَا أَنَّ الرَّسُولَ قَدْ مَاتَ، فَهَلْ ثَوَابُ صَلَوَاتِنَا عَلَيْهِ تَصِلُ إِلَيْهِ؟ فَإِذَا كَانَ الْجَوَابُ «نَعَمْ»، فَاعْرِفْ حَقَّ الْمَعْرِفَةِ أَنَّ ثَوَابَ الْعَمَلِ يَعْمَلُهُ الْإِنْسَانُ لِغَيْرِهِ — حَيًّا أَوْ مَيِّتًا — يَصِلُ إِلَيْهِ.",
+     "_citations_coraniques": {
+      "_note": "Relevé documentaire, posé le 30/12/2026. Ce champ n'est JAMAIS écrit en base : l'importateur n'écrit que les colonnes réelles. Le texte du segment n'a pas été touché. Il sert au relecteur et explique pourquoi ce segment n'a pas de récitation.",
+      "citations": [
+       {
+        "refs": [
+         [
+          33,
+          56
+         ]
+        ],
+        "etendue": "verset entier",
+        "incipit": "إِنَّ اللهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى الن"
+       }
+      ],
+      "versets": 1,
+      "contigus": true,
+      "recitation": "possible en un fichier, mais la citation ne couvre qu'une part du segment : le reste est le commentaire de l'auteur"
+     }
     },
     {
      "id": "kanz-al-barahin-ch75-s09",
@@ -25310,7 +25376,69 @@
      "_note_typographie": "Les quatre versets sont donnés chacun sous son titre, en liste.",
      "audio_fr": "kanz-al-barahin-ch76-s01-fr.mp3",
      "traduction_fr_prononciation": "Quant au fondement de la naissance prophétique dans le Livre de Dieu : pour la commémoration du Messager sallâ Llâhu ʿalayhi wa sallam, Sa parole « et Nous avons élevé pour toi ta renommée » ; pour le rappel des qualités du Messager sallâ Llâhu ʿalayhi wa sallam, Sa parole « un messager issu de vous-mêmes vous est venu : ce qui vous accable lui est pénible, il est soucieux de vous, et plein de sollicitude et de miséricorde envers les croyants », et Sa parole « ô Prophète, Nous t'avons envoyé comme témoin, comme annonciateur et avertisseur, comme appelant à Dieu par Sa permission, et comme lampe qui éclaire » ; pour la prière et le salut sur lui sallâ Llâhu ʿalayhi wa sallam, Sa parole « en vérité, Dieu et Ses anges prient sur le Prophète » ; et pour sa vénération, Sa parole « et quiconque honore les rites de Dieu, cela procède de la piété des cœurs ».",
-     "arabe_prononciation": "أَمَّا إِسْنَادُ الْمَوْلِدِ النَّبَوِيِّ فِي كِتَابِ اللهِ: فِي ذِكْرَى الرَّسُولِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَوْلُهُ تَعَالَى ﴿وَرَفَعْنَا لَكَ ذِكْرَكَ﴾. وَفِي تَذْكِيرِ صِفَاتِ الرَّسُولِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَوْلُهُ تَعَالَى ﴿لَقَدْ جَاءَكُمْ رَسُولٌ مِنْ أَنْفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُمْ بِالْمُؤْمِنِينَ رَءُوفٌ رَحِيمٌ﴾، وَقَالَ ﴿يَا أَيُّهَا النَّبِيُّ إِنَّا أَرْسَلْنَاكَ شَاهِدًا وَمُبَشِّرًا وَنَذِيرًا وَدَاعِيًا إِلَى اللهِ بِإِذْنِهِ وَسِرَاجًا مُنِيرًا﴾. وَفِي الصَّلَاةِ وَالسَّلَامِ عَلَيْهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَوْلُهُ تَعَالَى ﴿إِنَّ اللهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ…﴾. وَفِي تَعْظِيمِهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَوْلُهُ تَعَالَى ﴿وَمَنْ يُعَظِّمْ شَعَائِرَ اللهِ فَإِنَّهَا مِنْ تَقْوَى الْقُلُوبِ﴾."
+     "arabe_prononciation": "أَمَّا إِسْنَادُ الْمَوْلِدِ النَّبَوِيِّ فِي كِتَابِ اللهِ: فِي ذِكْرَى الرَّسُولِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَوْلُهُ تَعَالَى ﴿وَرَفَعْنَا لَكَ ذِكْرَكَ﴾. وَفِي تَذْكِيرِ صِفَاتِ الرَّسُولِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَوْلُهُ تَعَالَى ﴿لَقَدْ جَاءَكُمْ رَسُولٌ مِنْ أَنْفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُمْ بِالْمُؤْمِنِينَ رَءُوفٌ رَحِيمٌ﴾، وَقَالَ ﴿يَا أَيُّهَا النَّبِيُّ إِنَّا أَرْسَلْنَاكَ شَاهِدًا وَمُبَشِّرًا وَنَذِيرًا وَدَاعِيًا إِلَى اللهِ بِإِذْنِهِ وَسِرَاجًا مُنِيرًا﴾. وَفِي الصَّلَاةِ وَالسَّلَامِ عَلَيْهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَوْلُهُ تَعَالَى ﴿إِنَّ اللهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ…﴾. وَفِي تَعْظِيمِهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَوْلُهُ تَعَالَى ﴿وَمَنْ يُعَظِّمْ شَعَائِرَ اللهِ فَإِنَّهَا مِنْ تَقْوَى الْقُلُوبِ﴾.",
+     "_citations_coraniques": {
+      "_note": "Relevé documentaire, posé le 30/12/2026. Ce champ n'est JAMAIS écrit en base : l'importateur n'écrit que les colonnes réelles. Le texte du segment n'a pas été touché. Il sert au relecteur et explique pourquoi ce segment n'a pas de récitation.",
+      "citations": [
+       {
+        "refs": [
+         [
+          94,
+          4
+         ]
+        ],
+        "etendue": "verset entier",
+        "incipit": "وَرَفَعْنَا لَكَ ذِكْرَكَ"
+       },
+       {
+        "refs": [
+         [
+          9,
+          128
+         ]
+        ],
+        "etendue": "verset entier",
+        "incipit": "لَقَدْ جَاءَكُمْ رَسُولٌ مِنْ أَنْفُسِكُمْ عَزِي"
+       },
+       {
+        "refs": [
+         [
+          33,
+          45
+         ],
+         [
+          33,
+          46
+         ]
+        ],
+        "etendue": "fragment de verset",
+        "incipit": "يَا أَيُّهَا النَّبِيُّ إِنَّا أَرْسَلْنَاكَ شَا"
+       },
+       {
+        "refs": [
+         [
+          33,
+          56
+         ]
+        ],
+        "etendue": "fragment de verset",
+        "incipit": "إِنَّ اللهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى الن"
+       },
+       {
+        "refs": [
+         [
+          22,
+          32
+         ]
+        ],
+        "etendue": "fragment de verset",
+        "incipit": "وَمَنْ يُعَظِّمْ شَعَائِرَ اللهِ فَإِنَّهَا مِنْ"
+       }
+      ],
+      "versets": 6,
+      "contigus": false,
+      "recitation": "impossible en un seul fichier : les versets cités ne se suivent pas"
+     }
     },
     {
      "id": "kanz-al-barahin-ch76-s02",
@@ -25418,7 +25546,45 @@
      "coran": true,
      "explication_fr": "Les trois versets sont Ghâfir (40) 60, al-Aʿrâf (7) 56 et al-Baqara (2) 186 — les deux premiers déjà cités en préface et page 45. La parole qui les ferme est d'une grande finesse : la permission de demander contient la promesse d'être entendu.",
      "_doublon_interne": "Ghâfir 40:60 : pages 7, 45, 171. al-Baqara 2:186 : pages 7 et 171.",
-     "audio_fr": "kanz-al-barahin-ch76-s07-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch76-s07-fr.mp3",
+     "_citations_coraniques": {
+      "_note": "Relevé documentaire, posé le 30/12/2026. Ce champ n'est JAMAIS écrit en base : l'importateur n'écrit que les colonnes réelles. Le texte du segment n'a pas été touché. Il sert au relecteur et explique pourquoi ce segment n'a pas de récitation.",
+      "citations": [
+       {
+        "refs": [
+         [
+          40,
+          60
+         ]
+        ],
+        "etendue": "fragment de verset",
+        "incipit": "ادْعُونِي أَسْتَجِبْ لَكُمْ"
+       },
+       {
+        "refs": [
+         [
+          7,
+          56
+         ]
+        ],
+        "etendue": "fragment de verset",
+        "incipit": "ادْعُوهُ خَوْفًا وَطَمَعًا"
+       },
+       {
+        "refs": [
+         [
+          2,
+          186
+         ]
+        ],
+        "etendue": "verset entier",
+        "incipit": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيب"
+       }
+      ],
+      "versets": 3,
+      "contigus": false,
+      "recitation": "impossible en un seul fichier : les versets cités ne se suivent pas"
+     }
     },
     {
      "id": "kanz-al-barahin-ch76-s08",
@@ -26047,7 +26213,35 @@
      "coran": true,
      "explication_fr": "Les deux versets sont al-Isrâʾ (17), verset 81, et al-Kahf (18), verset 29. Le second est remarquable à cette place : « que celui qui veut croie, et que celui qui veut mécroie » — l'auteur, qui vient de traiter ses contradicteurs de mécréants, cite ici le verset qui laisse chacun libre.",
      "_note_typographie": "Le livre abrège le second par الْآيَةَ.",
-     "audio_fr": "kanz-al-barahin-ch78-s06-fr.mp3"
+     "audio_fr": "kanz-al-barahin-ch78-s06-fr.mp3",
+     "_citations_coraniques": {
+      "_note": "Relevé documentaire, posé le 30/12/2026. Ce champ n'est JAMAIS écrit en base : l'importateur n'écrit que les colonnes réelles. Le texte du segment n'a pas été touché. Il sert au relecteur et explique pourquoi ce segment n'a pas de récitation.",
+      "citations": [
+       {
+        "refs": [
+         [
+          17,
+          81
+         ]
+        ],
+        "etendue": "verset entier",
+        "incipit": "وَقُلْ جَاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ، إِنَّ"
+       },
+       {
+        "refs": [
+         [
+          18,
+          29
+         ]
+        ],
+        "etendue": "fragment de verset",
+        "incipit": "وَقُلِ الْحَقُّ مِنْ رَبِّكُمْ، فَمَنْ شَاءَ فَل"
+       }
+      ],
+      "versets": 2,
+      "contigus": false,
+      "recitation": "impossible en un seul fichier : les versets cités ne se suivent pas"
+     }
     },
     {
      "id": "kanz-al-barahin-ch78-s07",
@@ -26082,7 +26276,35 @@
      "explication_fr": "Les deux versets sont al-Ahzâb (33), verset 57, et an-Nisâʾ (4), verset 115. L'auteur les emploie contre ceux qui rejettent les hadiths qu'il rapporte.\n\nLa dernière parole ne figure pas dans les grands recueils. Il faut noter ce qu'elle suppose : qu'un hadith qui « parvient » est de lui — ce qui est précisément la question que la science du hadith sert à trancher.",
      "audio_fr": "kanz-al-barahin-ch78-s08-fr.mp3",
      "traduction_fr_prononciation": "Dieu — qu'Il soit exalté — a averti par Sa parole : « Ceux qui offensent Dieu et Son messager, Dieu les a maudits en ce monde et dans l'au-delà, et Il leur a préparé un châtiment avilissant. » Et Il a dit : « Et quiconque s'oppose au Messager après que la guidance lui a été rendue claire, et suit un autre chemin que celui des croyants — Nous le laisserons à ce qu'il a choisi et Nous le jetterons dans la Géhenne : quelle détestable destination ! » Et le Messager de Dieu sallâ Llâhu ʿalayhi wa sallam a dit : « Celui à qui parvient un hadith de moi et qui le rejette, je serai son adversaire au Jour de la Résurrection. » Que Dieu nous en préserve.",
-     "arabe_prononciation": "فَقَدْ حَذَّرَ اللهُ تَعَالَى بِقَوْلِهِ: ﴿إِنَّ الَّذِينَ يُؤْذُونَ اللهَ وَرَسُولَهُ لَعَنَهُمُ اللهُ فِي الدُّنْيَا وَالْآخِرَةِ وَأَعَدَّ لَهُمْ عَذَابًا مُهِينًا﴾. وَقَالَ تَعَالَى: ﴿وَمَنْ يُشَاقِقِ الرَّسُولَ مِنْ بَعْدِ مَا تَبَيَّنَ لَهُ الْهُدَى وَيَتَّبِعْ غَيْرَ سَبِيلِ الْمُؤْمِنِينَ نُوَلِّهِ مَا تَوَلَّى وَنُصْلِهِ جَهَنَّمَ، وَسَاءَتْ مَصِيرًا﴾. وَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنْ بَلَغَهُ عَنِّي حَدِيثٌ فَرَدَّهُ فَأَنَا خَصْمُهُ يَوْمَ الْقِيَامَةِ.» فَالْعِيَاذُ بِاللهِ."
+     "arabe_prononciation": "فَقَدْ حَذَّرَ اللهُ تَعَالَى بِقَوْلِهِ: ﴿إِنَّ الَّذِينَ يُؤْذُونَ اللهَ وَرَسُولَهُ لَعَنَهُمُ اللهُ فِي الدُّنْيَا وَالْآخِرَةِ وَأَعَدَّ لَهُمْ عَذَابًا مُهِينًا﴾. وَقَالَ تَعَالَى: ﴿وَمَنْ يُشَاقِقِ الرَّسُولَ مِنْ بَعْدِ مَا تَبَيَّنَ لَهُ الْهُدَى وَيَتَّبِعْ غَيْرَ سَبِيلِ الْمُؤْمِنِينَ نُوَلِّهِ مَا تَوَلَّى وَنُصْلِهِ جَهَنَّمَ، وَسَاءَتْ مَصِيرًا﴾. وَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنْ بَلَغَهُ عَنِّي حَدِيثٌ فَرَدَّهُ فَأَنَا خَصْمُهُ يَوْمَ الْقِيَامَةِ.» فَالْعِيَاذُ بِاللهِ.",
+     "_citations_coraniques": {
+      "_note": "Relevé documentaire, posé le 30/12/2026. Ce champ n'est JAMAIS écrit en base : l'importateur n'écrit que les colonnes réelles. Le texte du segment n'a pas été touché. Il sert au relecteur et explique pourquoi ce segment n'a pas de récitation.",
+      "citations": [
+       {
+        "refs": [
+         [
+          33,
+          57
+         ]
+        ],
+        "etendue": "verset entier",
+        "incipit": "إِنَّ الَّذِينَ يُؤْذُونَ اللهَ وَرَسُولَهُ لَعَ"
+       },
+       {
+        "refs": [
+         [
+          4,
+          115
+         ]
+        ],
+        "etendue": "verset entier",
+        "incipit": "وَمَنْ يُشَاقِقِ الرَّسُولَ مِنْ بَعْدِ مَا تَبَ"
+       }
+      ],
+      "versets": 2,
+      "contigus": false,
+      "recitation": "impossible en un seul fichier : les versets cités ne se suivent pas"
+     }
     },
     {
      "id": "kanz-al-barahin-ch78-s09",
