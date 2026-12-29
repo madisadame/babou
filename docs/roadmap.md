@@ -85,6 +85,42 @@ réglage et évite une impasse.
 Android est fonctionnel mais n'est pas soumis à ce stade : pas de clé RevenueCat
 Android, pas de fiche Play Store.
 
+## Contenus pédagogiques — état au 30/12/2026
+
+**Dix-sept livres en base** : 575 chapitres, 3 270 segments, 3 321 questions.
+Sept sont publics, dix sont en brouillon — les deux matns anciens
+(`muqaddima-hadramiyya`, `ghaya-wa-taqrib`) et les huit ouvrages coraniques.
+
+Les huit ouvrages coraniques sont complets et contrôlés par programme : leurs
+1 244 textes arabes correspondent exactement au corpus Tanzil, chaque segment a
+sa récitation d'Al-Ghamdi et sa traduction lue, et les 1 521 questions ont trois
+propositions et une justification. **Aucun n'a été relu par une personne
+qualifiée** : les huit portent `validation_religieuse: non_validee`, et ce champ
+ne doit être rempli qu'après une relecture réelle.
+
+Les segments coraniques des livres anciens : **139 des 149 ont leur récitation**.
+Les dix autres sont documentés dans `EXCEPTION-SEGMENTS-MIXTES.md` — quatre
+portent un texte qui diffère du corpus et demandent une décision éditoriale, six
+mêlent commentaire et citations non contiguës.
+
+Pour consulter les brouillons et les publier :
+`consulter-et-publier-les-ouvrages.md`.
+
+### Ce qui manque encore, côté contenu
+
+- **La relecture religieuse des huit ouvrages.** C'est le seul obstacle à leur
+  publication. Un dossier de relecture de 202 pages est prêt dans l'atelier.
+- **119 questions sans justification** dans deux livres publiés (94 sur 508 pour
+  `kanz-al-barahin`, 25 sur 122 pour `babou-irchad…`). Le manifeste lui-même ne
+  les porte pas ; l'écran les masque proprement. À rédiger, pas à inventer.
+- **34 segments au texte arabe vide et 25 sans traduction** dans
+  `la-transmission-de-l-islam-zsukj`, antérieurs à la chaîne de production.
+- **110 segments `a_verifier` et 55 audios arabes `a_reecouter`**, dont celui de
+  `safinat-an-naja-ch15-s01`, retenu à 0,638 et mis de côté dans
+  `etat/audios-a-ecouter/`.
+- **Les quatre segments de Kanz dont le texte diffère du Coran** : corriger vers
+  le corpus, ou retirer le marquage coranique. Décision du propriétaire.
+
 ## Après le lancement
 
 - **Rendre le bucket `media` privé.** Les fichiers audio et les couvertures des
