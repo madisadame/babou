@@ -88,10 +88,16 @@ Modèle : `bin/chaine-d.sh`.
   `window.Audio` et `HTMLMediaElement.prototype.play`.
 - Le moniteur réseau du navigateur intégré ne capte pas les requêtes de
   l'application, seulement les navigations.
+- **La virtualisation de FlatList ne fonctionne pas sur le web** : elle s'arrête
+  au premier lot, dix éléments, et ne charge jamais la suite. Toute nouvelle
+  liste doit porter `initialNumToRender={rendusAuDepart(donnees.length)}`, de
+  `src/lib/listes.ts`. Le défaut avait rendu soixante-huit chapitres de
+  Kanz al-Barâhîn inatteignables, sur un livre publié.
 - `cd apps/mobile && npm run check` avant de déclarer une tâche finie : il
   compile iOS, Android et web. **Une compilation réussie n'est pas une recette** :
-  le débordement de la rangée de liens de l'attribution Tanzil n'a été vu qu'en
-  ouvrant l'écran à 375 points de large.
+  ni le débordement de la rangée de liens de l'attribution Tanzil, vu seulement
+  à 375 points de large, ni la troncature des listes, vue seulement en comptant
+  les chapitres à l'écran, n'auraient été trouvés autrement.
 
 ### Les dépendances
 

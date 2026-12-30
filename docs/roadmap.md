@@ -106,6 +106,10 @@ mêlent commentaire et citations non contiguës.
 Pour consulter les brouillons et les publier :
 `consulter-et-publier-les-ouvrages.md`.
 
+Un défaut du web a été corrigé le 30/12 : la virtualisation de FlatList
+tronquait toutes les listes à dix éléments — dix chapitres sur soixante-dix-huit
+dans Kanz al-Barâhîn, pourtant publié. Voir `src/lib/listes.ts`.
+
 ### Ce qui manque encore, côté contenu
 
 - **La relecture religieuse des huit ouvrages.** C'est le seul obstacle à leur
