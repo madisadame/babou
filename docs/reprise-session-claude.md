@@ -63,6 +63,11 @@ déranger l'ordre déjà visible.
 alignés, sinon un réimport déferait la réorganisation.
 `backend/production/ordonner-bibliotheque.mjs` lit l'ordre dans les manifestes
 et le reporte en base, en lecture seule tant qu'on ne passe pas `--appliquer`.
+**C'est fait** : l'outil a été appliqué le 31/12/2026 et, rejoué, annonce
+« la base est déjà à jour ». Vérifié de l'extérieur avec la clé publique : les
+sept ouvrages publics sortent aux positions 1 à 6 et 9, et les dix brouillons
+restent invisibles. Rien d'autre que `position` et les deux libellés
+harmonisés n'a été écrit.
 
 **Et ce qui l'affiche.** L'écran de bibliothèque re-triait les livres par titre
 A → Z et ignorait `position`, qui n'avait donc aucun effet visible. Le bouton de
