@@ -13,6 +13,7 @@ import { contentRepository } from '@/data/content-repository';
 import { deleteBook } from '@/data/supabase/admin-repository';
 import { useAuth } from '@/hooks/use-auth';
 import { useTranslation } from '@/hooks/use-translation';
+import { rendusAuDepart } from '@/lib/listes';
 
 export default function AdminBooksScreen() {
   const router = useRouter();
@@ -63,6 +64,7 @@ export default function AdminBooksScreen() {
           </ThemedText>
         ) : (
           <FlatList
+            initialNumToRender={rendusAuDepart(books.length)}
             data={books}
             keyExtractor={(book) => book.id}
             ListHeaderComponent={

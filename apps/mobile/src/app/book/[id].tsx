@@ -15,6 +15,7 @@ import { useDownloads } from '@/hooks/use-downloads';
 import { useFinalQuiz } from '@/hooks/use-final-quiz';
 import { useTranslation } from '@/hooks/use-translation';
 import { confirmAction } from '@/lib/dialogs';
+import { rendusAuDepart } from '@/lib/listes';
 
 // Fiche d'un livre : entête (couverture, catégorie, titre, description) puis
 // la liste de ses chapitres. Chaque chapitre mène à son écran de lecture.
@@ -156,6 +157,7 @@ export default function BookDetailScreen() {
           </ThemedText>
         ) : book ? (
           <FlatList
+            initialNumToRender={rendusAuDepart(chapters.length)}
             data={chapters}
             keyExtractor={(chapter: Chapter) => chapter.id}
             ListHeaderComponent={header}

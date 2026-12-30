@@ -17,6 +17,7 @@ import {
 import { useAuth } from '@/hooks/use-auth';
 import { useTheme } from '@/hooks/use-theme';
 import { useTranslation } from '@/hooks/use-translation';
+import { rendusAuDepart } from '@/lib/listes';
 
 // Gestion des administrateurs : lister, ajouter par e-mail, retirer.
 export default function AdminAdminsScreen() {
@@ -85,6 +86,7 @@ export default function AdminAdminsScreen() {
           </ThemedText>
         ) : (
           <FlatList
+            initialNumToRender={rendusAuDepart(admins.length)}
             data={admins}
             keyExtractor={(a) => a.userId}
             ListHeaderComponent={

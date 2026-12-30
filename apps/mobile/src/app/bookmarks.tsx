@@ -7,6 +7,7 @@ import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
 import { useBookmarks, type Bookmark } from '@/hooks/use-bookmarks';
 import { useTranslation } from '@/hooks/use-translation';
+import { rendusAuDepart } from '@/lib/listes';
 
 // Liste des marque-pages : chapitres mis de côté. Toucher ouvre le chapitre ;
 // l'étoile le retire.
@@ -33,6 +34,7 @@ export default function BookmarksScreen() {
           </ThemedText>
         ) : (
           <FlatList
+            initialNumToRender={rendusAuDepart(bookmarks.length)}
             data={bookmarks}
             keyExtractor={(b: Bookmark) => b.chapterId}
             contentContainerStyle={styles.list}

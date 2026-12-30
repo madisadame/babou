@@ -20,6 +20,7 @@ import { useStudyGoal } from '@/hooks/use-study-goal';
 import { useTheme } from '@/hooks/use-theme';
 import { useTranslation } from '@/hooks/use-translation';
 import { confirmAction } from '@/lib/dialogs';
+import { rendusAuDepart } from '@/lib/listes';
 
 // Normalise pour une recherche insensible à la casse ET aux accents :
 // « priere » retrouve « Prière ». La décomposition NFD sépare chaque
@@ -356,6 +357,7 @@ export default function LibraryScreen() {
           data={visibleBooks}
           keyExtractor={(book: Book) => book.id}
           keyboardShouldPersistTaps="handled"
+          initialNumToRender={rendusAuDepart(visibleBooks.length)}
           ListHeaderComponent={listHeader}
           renderItem={({ item }) => (
             <Link href={{ pathname: '/book/[id]', params: { id: item.id } }} asChild>

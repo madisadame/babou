@@ -10,6 +10,7 @@ import { Spacing } from '@/constants/theme';
 import { getContentStats, type ContentStat } from '@/data/supabase/admin-repository';
 import { useAuth } from '@/hooks/use-auth';
 import { useTranslation } from '@/hooks/use-translation';
+import { rendusAuDepart } from '@/lib/listes';
 
 // Statistiques de contenu : progression des lecteurs par chapitre (agrégée
 // via une fonction SQL réservée aux admins).
@@ -45,6 +46,7 @@ export default function AdminStatsScreen() {
           </ThemedText>
         ) : (
           <FlatList
+            initialNumToRender={rendusAuDepart(stats.length)}
             data={stats}
             keyExtractor={(s) => s.chapterId}
             ListHeaderComponent={
