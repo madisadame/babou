@@ -69,6 +69,7 @@ export const fr = {
   'library.discoverCta': "Voir l'abonnement",
   'library.searchPlaceholder': 'Rechercher un livre…',
   'library.categoryAll': 'Toutes',
+  'library.sortDefault': 'Ordre conseillé',
   'library.sortAsc': 'Titre A → Z',
   'library.sortDesc': 'Titre Z → A',
   'library.emptySearch': 'Aucun livre ne correspond à « {{query}} ».',

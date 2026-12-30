@@ -29,6 +29,17 @@ import { rendusAuDepart } from '@/lib/listes';
 const DIACRITIC_START = 0x0300;
 const DIACRITIC_END = 0x036f;
 
+// Les trois ordres proposés par le bouton de tri, dans l'ordre du cycle.
+// « conseille » est le défaut : c'est la progression pédagogique portée par
+// books.position, et la même sur iOS, Android et le web.
+type Ordre = 'conseille' | 'titreAsc' | 'titreDesc';
+const SUITE_ORDRES: Ordre[] = ['conseille', 'titreAsc', 'titreDesc'];
+const LIBELLE_ORDRE: Record<Ordre, 'library.sortDefault' | 'library.sortAsc' | 'library.sortDesc'> = {
+  conseille: 'library.sortDefault',
+  titreAsc: 'library.sortAsc',
+  titreDesc: 'library.sortDesc',
+};
+
 function normalize(value: string) {
   let result = '';
   for (const char of value.normalize('NFD')) {
@@ -192,7 +203,7 @@ export default function LibraryScreen() {
   // Catégorie passée en paramètre d'URL (ex. depuis le badge de l'écran détail).
   const { category: categoryParam } = useLocalSearchParams<{ category?: string }>();
   const [query, setQuery] = useState('');
-  const [sortAscending, setSortAscending] = useState(true);
+  const [ordre, setOrdre] = useState<Ordre>('conseille');
   const [selectedCategory, setSelectedCategory] = useState(categoryParam ?? ALL_CATEGORIES);
 
   // Synchronise le filtre quand on arrive avec une catégorie en paramètre.
@@ -216,17 +227,24 @@ export default function LibraryScreen() {
       return matchesCategory && matchesQuery;
     });
 
-    // Tri alphabétique par titre, insensible aux accents (via normalize).
-    const sorted = [...filtered].sort((a, b) => {
+    const parTitre = (a: Book, b: Book) => {
       const titleA = normalize(a.title);
       const titleB = normalize(b.title);
       if (titleA < titleB) return -1;
       if (titleA > titleB) return 1;
       return 0;
-    });
+    };
 
-    return sortAscending ? sorted : sorted.reverse();
-  }, [books, query, sortAscending, selectedCategory]);
+    // « Ordre conseillé » suit books.position, la progression pédagogique tenue
+    // en base. Le titre ne départage que deux livres de même position, ce qui
+    // n'arrive pas tant que les positions restent uniques.
+    const sorted =
+      ordre === 'conseille'
+        ? [...filtered].sort((a, b) => a.position - b.position || parTitre(a, b))
+        : [...filtered].sort(parTitre);
+
+    return ordre === 'titreDesc' ? sorted.reverse() : sorted;
+  }, [books, query, ordre, selectedCategory]);
 
   const handleResetAll = () => {
     confirmAction({
@@ -290,17 +308,15 @@ export default function LibraryScreen() {
       </View>
 
       <Pressable
-        onPress={() => setSortAscending((value) => !value)}
+        onPress={() => setOrdre((value) => SUITE_ORDRES[(SUITE_ORDRES.indexOf(value) + 1) % SUITE_ORDRES.length])}
         accessibilityRole="button"
-        accessibilityLabel={sortAscending ? t('library.sortAsc') : t('library.sortDesc')}
+        accessibilityLabel={t(LIBELLE_ORDRE[ordre])}
         style={({ pressed }) => [
           styles.sortButton,
           { backgroundColor: theme.backgroundElement },
           pressed && styles.pressed,
         ]}>
-        <ThemedText type="smallBold">
-          {sortAscending ? t('library.sortAsc') : t('library.sortDesc')}
-        </ThemedText>
+        <ThemedText type="smallBold">{t(LIBELLE_ORDRE[ordre])}</ThemedText>
       </Pressable>
     </View>
   );
